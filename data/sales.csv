@@ -1,0 +1,1801 @@
+transaction_id,order_date,product,category,region,customer_id,age,gender,quantity,unit_price,discount_pct,revenue
+IF-00001,2025-03-02,BrewMate Coffee Maker,Home,Northeast,C0115,75,Male,1,79.50,0.00,79.50
+IF-00002,2025-10-12,Cedar Desk Lamp,Home,Southwest,C0385,67,Male,2,42.00,0.05,79.80
+IF-00003,2025-05-03,Aurora Headphones,Electronics,Northeast,C0231,18,Male,2,89.99,0.00,179.98
+IF-00004,2025-12-17,Cedar Desk Lamp,Home,Midwest,C0179,40,Male,2,42.00,0.00,99.12
+IF-00005,2025-09-20,Summit Water Bottle,Outdoor,West,C0276,36,Female,1,24.00,0.00,24.00
+IF-00006,2025-03-14,Summit Water Bottle,Outdoor,Northeast,C0364,41,Female,2,24.00,0.05,45.60
+IF-00007,2025-08-05,Aurora Headphones,Electronics,Southwest,C0060,45,Male,1,89.99,0.05,85.49
+IF-00008,2025-11-04,Cedar Desk Lamp,Home,Southwest,C0289,48,Male,1,42.00,0.05,47.08
+IF-00009,2025-01-13,Trailblazer Backpack,Outdoor,Northeast,C0361,51,Male,1,64.95,0.00,64.95
+IF-00010,2025-02-22,Summit Water Bottle,Outdoor,Southwest,C0118,72,Male,2,24.00,0.00,48.00
+IF-00011,2025-11-17,Summit Water Bottle,Outdoor,West,C0129,53,Female,1,24.00,0.00,28.32
+IF-00012,2025-06-07,Trailblazer Backpack,Outdoor,Southwest,C0206,45,Female,2,64.95,0.00,129.90
+IF-00013,2025-05-18,Aurora Headphones,Electronics,West,C0235,69,Male,1,89.99,0.05,85.49
+IF-00014,2025-09-08,BrewMate Coffee Maker,Home,Southwest,C0239,50,Male,3,79.50,0.00,238.50
+IF-00015,2025-09-12,Cedar Desk Lamp,Home,Midwest,C0163,47,Male,1,42.00,0.15,35.70
+IF-00016,2025-02-20,Cedar Desk Lamp,Home,West,C0133,46,Male,2,42.00,0.10,75.60
+IF-00017,2025-04-04,Cedar Desk Lamp,Home,Northeast,C0333,35,Male,2,42.00,0.00,84.00
+IF-00018,2025-07-09,Aurora Headphones,Electronics,Southeast,C0231,18,Female,1,89.99,0.10,80.99
+IF-00019,2025-08-20,Trailblazer Backpack,Outdoor,West,C0102,33,Female,1,64.95,0.10,58.46
+IF-00020,2025-01-23,Trailblazer Backpack,Outdoor,Midwest,C0080,18,Female,3,64.95,0.05,185.11
+IF-00021,2025-10-26,Trailblazer Backpack,Outdoor,Southwest,C0354,64,Male,2,64.95,0.15,110.42
+IF-00022,2025-10-07,Pulse Smartwatch,Electronics,West,C0355,50,Female,1,149.99,0.00,149.99
+IF-00023,2025-08-02,Summit Water Bottle,Outdoor,West,C0157,50,Female,1,24.00,0.00,24.00
+IF-00024,2025-03-18,Trailblazer Backpack,Outdoor,Northeast,C0200,74,Female,2,64.95,0.00,129.90
+IF-00025,2025-06-27,Summit Water Bottle,Outdoor,Northeast,C0014,50,Female,1,24.00,0.10,21.60
+IF-00026,2025-12-16,BrewMate Coffee Maker,Home,Southwest,C0239,54,Male,1,79.50,0.15,79.74
+IF-00027,2025-03-29,Pulse Smartwatch,Electronics,West,C0173,47,Male,1,149.99,0.00,149.99
+IF-00028,2025-12-14,Summit Water Bottle,Outdoor,Southeast,C0332,29,Female,1,24.00,0.00,28.32
+IF-00029,2025-10-06,Aurora Headphones,Electronics,Southeast,C0248,63,Male,1,89.99,0.10,80.99
+IF-00030,2025-01-11,Pulse Smartwatch,Electronics,West,C0071,28,Male,2,149.99,0.00,299.98
+IF-00031,2025-04-06,Cedar Desk Lamp,Home,Northeast,C0197,37,Female,1,42.00,0.05,39.90
+IF-00032,2025-03-31,BrewMate Coffee Maker,Home,Southwest,C0148,47,Female,1,79.50,0.20,63.60
+IF-00033,2025-09-23,Cedar Desk Lamp,Home,West,C0141,70,Female,1,42.00,0.05,39.90
+IF-00034,2025-04-20,Pulse Smartwatch,Electronics,Southwest,C0331,39,Female,1,149.99,0.00,149.99
+IF-00035,2025-12-10,Pulse Smartwatch,Electronics,Southeast,C0181,53,Male,4,149.99,0.00,707.95
+IF-00036,2025-10-03,Pulse Smartwatch,Electronics,West,C0385,54,Male,1,149.99,0.10,134.99
+IF-00037,2025-10-19,BrewMate Coffee Maker,Home,Southeast,C0052,68,Female,1,79.50,0.05,75.52
+IF-00038,2025-08-12,Pulse Smartwatch,Electronics,Midwest,C0370,69,Female,1,149.99,0.00,149.99
+IF-00039,2025-11-19,Aurora Headphones,Electronics,Northeast,C0150,38,Female,1,89.99,0.00,106.19
+IF-00040,2025-05-12,Aurora Headphones,Electronics,Midwest,C0213,18,Female,1,89.99,0.15,76.49
+IF-00041,2025-05-01,Aurora Headphones,Electronics,West,C0296,72,Female,1,89.99,0.00,89.99
+IF-00042,2025-08-22,Trailblazer Backpack,Outdoor,Northeast,C0207,38,Male,2,64.95,0.10,116.91
+IF-00043,2025-11-01,Cedar Desk Lamp,Home,Northeast,C0352,41,Male,1,42.00,0.05,47.08
+IF-00044,2025-12-15,BrewMate Coffee Maker,Home,Midwest,C0030,65,Male,1,79.50,0.15,79.74
+IF-00045,2025-01-13,BrewMate Coffee Maker,Home,Northeast,C0153,67,Female,2,79.50,0.00,159.00
+IF-00046,2025-10-27,Aurora Headphones,Electronics,West,C0029,64,Non-binary,1,89.99,0.00,89.99
+IF-00047,2025-03-25,Trailblazer Backpack,Outdoor,West,C0182,56,Male,1,64.95,0.00,64.95
+IF-00048,2025-12-02,BrewMate Coffee Maker,Home,Midwest,C0213,42,Female,1,79.50,0.05,89.12
+IF-00049,2025-08-04,Summit Water Bottle,Outdoor,West,C0015,60,Male,1,24.00,0.00,24.00
+IF-00050,2025-10-05,Summit Water Bottle,Outdoor,Southeast,C0117,19,Female,1,24.00,0.15,20.40
+IF-00051,2025-10-05,Cedar Desk Lamp,Home,Southeast,C0321,55,Female,1,42.00,0.15,35.70
+IF-00052,2025-04-02,Trailblazer Backpack,Outdoor,West,C0136,39,Male,1,64.95,0.15,55.21
+IF-00053,2025-06-12,Aurora Headphones,Electronics,Southeast,C0241,21,Non-binary,2,89.99,0.00,179.98
+IF-00054,2025-12-14,Trailblazer Backpack,Outdoor,Southwest,C0363,41,Non-binary,3,64.95,0.15,195.43
+IF-00055,2025-04-30,Trailblazer Backpack,Outdoor,Southeast,C0192,40,Female,2,64.95,0.00,129.90
+IF-00056,2025-08-23,Trailblazer Backpack,Outdoor,West,C0160,30,Female,2,64.95,0.15,110.42
+IF-00057,2025-07-30,Pulse Smartwatch,Electronics,Midwest,C0268,62,Female,1,149.99,0.00,149.99
+IF-00058,2025-01-20,Summit Water Bottle,Outdoor,West,C0375,34,Female,1,24.00,0.00,24.00
+IF-00059,2025-02-21,Aurora Headphones,Electronics,West,C0158,54,Female,1,89.99,0.10,80.99
+IF-00060,2025-07-21,Cedar Desk Lamp,Home,Southeast,C0261,24,Female,1,42.00,0.20,33.60
+IF-00061,2025-07-19,BrewMate Coffee Maker,Home,West,C0340,68,Female,1,79.50,0.00,79.50
+IF-00062,2025-05-30,BrewMate Coffee Maker,Home,Southwest,C0097,65,Male,1,79.50,0.00,79.50
+IF-00063,2025-11-07,Summit Water Bottle,Outdoor,West,C0088,64,Male,1,24.00,0.00,28.32
+IF-00064,2025-04-02,BrewMate Coffee Maker,Home,Northeast,C0264,60,Male,1,79.50,0.00,79.50
+IF-00065,2025-11-26,Aurora Headphones,Electronics,Midwest,C0111,52,Female,2,89.99,0.00,212.38
+IF-00066,2025-11-09,Pulse Smartwatch,Electronics,Southwest,C0055,73,Male,1,149.99,0.20,141.59
+IF-00067,2025-02-07,Cedar Desk Lamp,Home,Northeast,C0179,48,Male,1,42.00,0.00,42.00
+IF-00068,2025-03-03,Trailblazer Backpack,Outdoor,Southwest,C0300,40,Female,1,64.95,0.10,58.46
+IF-00069,2025-02-14,Cedar Desk Lamp,Home,Southeast,C0087,38,Female,2,42.00,0.00,84.00
+IF-00070,2025-10-15,BrewMate Coffee Maker,Home,Southwest,C0207,38,Female,1,79.50,0.15,67.58
+IF-00071,2025-08-26,Pulse Smartwatch,Electronics,Midwest,C0210,71,Male,3,149.99,0.15,382.47
+IF-00072,2025-07-15,Pulse Smartwatch,Electronics,Southeast,C0221,35,Female,1,149.99,0.10,134.99
+IF-00073,2025-03-02,BrewMate Coffee Maker,Home,Midwest,C0075,52,Male,1,79.50,0.15,67.58
+IF-00074,2025-04-30,BrewMate Coffee Maker,Home,Northeast,C0138,36,Male,4,79.50,0.05,302.10
+IF-00075,2025-11-21,Cedar Desk Lamp,Home,Midwest,C0346,44,Female,1,42.00,0.05,47.08
+IF-00076,2025-12-14,Cedar Desk Lamp,Home,West,C0265,31,Female,3,42.00,0.10,133.81
+IF-00077,2025-11-28,BrewMate Coffee Maker,Home,Southeast,C0006,35,Male,1,79.50,0.00,93.81
+IF-00078,2025-05-10,Pulse Smartwatch,Electronics,Southwest,C0399,69,Female,1,149.99,0.05,142.49
+IF-00079,2025-09-05,BrewMate Coffee Maker,Home,Northeast,C0339,72,Male,1,79.50,0.10,71.55
+IF-00080,2025-06-17,Aurora Headphones,Electronics,West,C0142,57,Male,2,89.99,0.10,161.98
+IF-00081,2025-02-10,Trailblazer Backpack,Outdoor,Northeast,C0049,27,Female,2,64.95,0.05,123.41
+IF-00082,2025-04-23,Cedar Desk Lamp,Home,Midwest,C0044,54,Female,1,42.00,0.05,39.90
+IF-00083,2025-09-25,Summit Water Bottle,Outdoor,Northeast,C0139,44,Female,1,24.00,0.00,24.00
+IF-00084,2025-10-09,Summit Water Bottle,Outdoor,Southwest,C0337,60,Female,1,24.00,0.00,24.00
+IF-00085,2025-06-27,BrewMate Coffee Maker,Home,Midwest,C0129,20,Male,2,79.50,0.00,159.00
+IF-00086,2025-03-10,Aurora Headphones,Electronics,Southwest,C0102,41,Female,1,89.99,0.00,89.99
+IF-00087,2025-07-24,BrewMate Coffee Maker,Home,Southwest,C0034,64,Male,1,79.50,0.00,79.50
+IF-00088,2025-12-05,Trailblazer Backpack,Outdoor,Midwest,C0248,57,Female,2,64.95,0.10,137.95
+IF-00089,2025-09-18,Trailblazer Backpack,Outdoor,Midwest,C0185,29,Female,1,64.95,0.00,64.95
+IF-00090,2025-10-15,Pulse Smartwatch,Electronics,West,C0267,73,Female,2,149.99,0.20,239.98
+IF-00091,2025-02-24,Trailblazer Backpack,Outdoor,Southeast,C0108,45,Male,4,64.95,0.00,259.80
+IF-00092,2025-09-27,Pulse Smartwatch,Electronics,Midwest,C0398,73,Male,1,149.99,0.10,134.99
+IF-00093,2025-03-11,Trailblazer Backpack,Outdoor,Midwest,C0334,43,Male,2,64.95,0.10,116.91
+IF-00094,2025-10-04,Pulse Smartwatch,Electronics,Southeast,C0374,27,Female,1,149.99,0.05,142.49
+IF-00095,2025-12-03,Trailblazer Backpack,Outdoor,Northeast,C0144,68,Female,1,64.95,0.05,72.81
+IF-00096,2025-04-02,Pulse Smartwatch,Electronics,Midwest,C0066,47,Female,1,149.99,0.05,142.49
+IF-00097,2025-12-21,Aurora Headphones,Electronics,Southwest,C0329,57,Male,2,89.99,0.05,201.76
+IF-00098,2025-10-07,Aurora Headphones,Electronics,West,C0048,47,Male,1,89.99,0.00,89.99
+IF-00099,2025-07-28,Pulse Smartwatch,Electronics,West,C0021,48,Female,3,149.99,0.00,449.97
+IF-00100,2025-02-18,BrewMate Coffee Maker,Home,Midwest,C0169,66,Female,1,79.50,0.10,71.55
+IF-00101,2025-09-15,Pulse Smartwatch,Electronics,Southwest,C0103,71,Male,3,149.99,0.00,449.97
+IF-00102,2025-05-04,Pulse Smartwatch,Electronics,Midwest,C0082,52,Non-binary,2,149.99,0.00,299.98
+IF-00103,2025-08-05,Summit Water Bottle,Outdoor,Southeast,C0159,58,Male,1,24.00,0.10,21.60
+IF-00104,2025-10-14,Trailblazer Backpack,Outdoor,Southeast,C0379,30,Female,1,64.95,0.15,55.21
+IF-00105,2025-02-10,BrewMate Coffee Maker,Home,Southeast,C0059,29,Female,2,79.50,0.05,151.05
+IF-00106,2025-08-10,Pulse Smartwatch,Electronics,Southwest,C0016,53,Non-binary,3,149.99,0.20,359.98
+IF-00107,2025-11-28,Summit Water Bottle,Outdoor,Midwest,C0204,18,Female,2,24.00,0.00,56.64
+IF-00108,2025-08-24,BrewMate Coffee Maker,Home,Southeast,C0056,68,Female,2,79.50,0.00,159.00
+IF-00109,2025-04-24,BrewMate Coffee Maker,Home,West,C0025,62,Male,1,79.50,0.05,75.52
+IF-00110,2025-06-17,BrewMate Coffee Maker,Home,Southwest,C0178,52,Male,4,79.50,0.00,318.00
+IF-00111,2025-09-27,Trailblazer Backpack,Outdoor,Midwest,C0020,23,Male,3,64.95,0.10,175.37
+IF-00112,2025-02-05,Trailblazer Backpack,Outdoor,Southwest,C0331,69,Male,3,64.95,0.05,185.11
+IF-00113,2025-08-22,Trailblazer Backpack,Outdoor,Midwest,C0069,19,Female,1,64.95,0.00,64.95
+IF-00114,2025-02-17,Pulse Smartwatch,Electronics,Northeast,C0384,22,Male,1,149.99,0.00,149.99
+IF-00115,2025-09-24,Aurora Headphones,Electronics,Midwest,C0368,27,Female,2,89.99,0.10,161.98
+IF-00116,2025-08-30,Pulse Smartwatch,Electronics,Southeast,C0205,33,Male,1,149.99,0.15,127.49
+IF-00117,2025-06-10,Cedar Desk Lamp,Home,Southeast,C0225,30,Male,1,42.00,0.00,42.00
+IF-00118,2025-10-29,Cedar Desk Lamp,Home,Northeast,C0256,31,Female,1,42.00,0.00,42.00
+IF-00119,2025-01-18,Trailblazer Backpack,Outdoor,Southeast,C0267,38,Female,1,64.95,0.00,64.95
+IF-00120,2025-08-10,Summit Water Bottle,Outdoor,West,C0086,51,Female,1,24.00,0.00,24.00
+IF-00121,2025-07-08,Pulse Smartwatch,Electronics,Southwest,C0208,69,Female,1,149.99,0.05,142.49
+IF-00122,2025-02-24,Cedar Desk Lamp,Home,Southeast,C0027,34,Male,1,42.00,0.00,42.00
+IF-00123,2025-03-28,Trailblazer Backpack,Outdoor,Midwest,C0086,20,Female,1,64.95,0.00,64.95
+IF-00124,2025-11-20,Summit Water Bottle,Outdoor,West,C0342,20,Female,1,24.00,0.15,24.07
+IF-00125,2025-12-22,Cedar Desk Lamp,Home,Northeast,C0098,59,Male,2,42.00,0.00,99.12
+IF-00126,2025-09-04,Aurora Headphones,Electronics,Northeast,C0143,31,Female,1,89.99,0.00,89.99
+IF-00127,2025-11-13,Summit Water Bottle,Outdoor,Northeast,C0359,64,Male,1,24.00,0.15,24.07
+IF-00128,2025-10-08,Summit Water Bottle,Outdoor,Southwest,C0028,52,Female,1,24.00,0.05,22.80
+IF-00129,2025-10-02,Cedar Desk Lamp,Home,Northeast,C0212,42,Male,1,42.00,0.00,42.00
+IF-00130,2025-08-14,Summit Water Bottle,Outdoor,Southeast,C0287,30,Male,2,24.00,0.00,48.00
+IF-00131,2025-06-22,Cedar Desk Lamp,Home,Southeast,C0240,23,Female,1,42.00,0.05,39.90
+IF-00132,2025-02-08,Summit Water Bottle,Outdoor,West,C0265,67,Female,2,24.00,0.20,38.40
+IF-00133,2025-08-31,Summit Water Bottle,Outdoor,Southeast,C0254,53,Female,1,24.00,0.10,21.60
+IF-00134,2025-01-01,Cedar Desk Lamp,Home,Southwest,C0344,54,Female,1,42.00,0.05,39.90
+IF-00135,2025-07-02,Aurora Headphones,Electronics,Midwest,C0122,25,Female,2,89.99,0.05,170.98
+IF-00136,2025-05-06,BrewMate Coffee Maker,Home,West,C0092,37,Male,1,79.50,0.05,75.52
+IF-00137,2025-01-06,Aurora Headphones,Electronics,Southwest,C0303,24,Female,1,89.99,0.10,80.99
+IF-00138,2025-08-30,Pulse Smartwatch,Electronics,Southwest,C0058,22,Female,2,149.99,0.00,299.98
+IF-00139,2025-11-10,Trailblazer Backpack,Outdoor,Midwest,C0011,46,Male,1,64.95,0.00,76.64
+IF-00140,2025-03-19,Cedar Desk Lamp,Home,West,C0063,24,Female,2,42.00,0.00,84.00
+IF-00141,2025-06-16,Cedar Desk Lamp,Home,Midwest,C0225,67,Female,2,42.00,0.10,75.60
+IF-00142,2025-06-02,BrewMate Coffee Maker,Home,Southwest,C0152,73,Female,1,79.50,0.05,75.52
+IF-00143,2025-03-28,Aurora Headphones,Electronics,Southeast,C0358,36,Male,2,89.99,0.00,179.98
+IF-00144,2025-07-26,Pulse Smartwatch,Electronics,Southeast,C0052,32,Female,3,149.99,0.05,427.47
+IF-00145,2025-11-04,BrewMate Coffee Maker,Home,West,C0282,37,Male,2,79.50,0.00,187.62
+IF-00146,2025-10-03,Cedar Desk Lamp,Home,Southwest,C0125,29,Male,2,42.00,0.00,84.00
+IF-00147,2025-01-20,Summit Water Bottle,Outdoor,Southeast,C0221,60,Male,2,24.00,0.00,48.00
+IF-00148,2025-08-16,Cedar Desk Lamp,Home,West,C0158,65,Female,2,42.00,0.05,79.80
+IF-00149,2025-11-02,Trailblazer Backpack,Outdoor,Southwest,C0116,62,Male,1,64.95,0.00,76.64
+IF-00150,2025-10-01,Trailblazer Backpack,Outdoor,West,C0260,40,Male,1,64.95,0.05,61.70
+IF-00151,2025-06-29,Cedar Desk Lamp,Home,West,C0220,42,Male,1,42.00,0.00,42.00
+IF-00152,2025-07-06,Pulse Smartwatch,Electronics,Northeast,C0055,33,Female,1,149.99,0.00,149.99
+IF-00153,2025-09-09,Trailblazer Backpack,Outdoor,Southeast,C0223,50,Female,1,64.95,0.20,51.96
+IF-00154,2025-01-16,Trailblazer Backpack,Outdoor,Southeast,C0204,25,Female,1,64.95,0.00,64.95
+IF-00155,2025-06-27,Summit Water Bottle,Outdoor,Northeast,C0214,33,Female,1,24.00,0.15,20.40
+IF-00156,2025-01-02,Aurora Headphones,Electronics,Southeast,C0236,58,Female,3,89.99,0.10,242.97
+IF-00157,2025-11-26,Aurora Headphones,Electronics,West,C0249,39,Male,2,89.99,0.00,212.38
+IF-00158,2025-03-05,Aurora Headphones,Electronics,Southwest,C0051,53,Male,1,89.99,0.00,89.99
+IF-00159,2025-08-05,Pulse Smartwatch,Electronics,Southwest,C0033,46,Male,1,149.99,0.05,142.49
+IF-00160,2025-08-18,Cedar Desk Lamp,Home,Northeast,C0209,29,Female,1,42.00,0.00,42.00
+IF-00161,2025-02-05,BrewMate Coffee Maker,Home,Southwest,C0056,40,Non-binary,2,79.50,0.05,151.05
+IF-00162,2025-01-06,Pulse Smartwatch,Electronics,Midwest,C0398,69,Female,2,149.99,0.10,269.98
+IF-00163,2025-02-22,Summit Water Bottle,Outdoor,Northeast,C0211,74,Male,1,24.00,0.15,20.40
+IF-00164,2025-10-23,Trailblazer Backpack,Outdoor,West,C0297,37,Female,1,64.95,0.00,64.95
+IF-00165,2025-11-06,Trailblazer Backpack,Outdoor,Northeast,C0285,57,Female,1,64.95,0.00,76.64
+IF-00166,2025-08-24,BrewMate Coffee Maker,Home,Midwest,C0107,63,Male,1,79.50,0.10,71.55
+IF-00167,2025-10-30,Cedar Desk Lamp,Home,Midwest,C0136,37,Female,1,42.00,0.10,37.80
+IF-00168,2025-11-07,Pulse Smartwatch,Electronics,West,C0173,62,Female,1,149.99,0.00,176.99
+IF-00169,2025-11-23,Aurora Headphones,Electronics,Southwest,C0314,47,Male,2,89.99,0.00,212.38
+IF-00170,2025-12-12,Aurora Headphones,Electronics,Southwest,C0387,61,Female,4,89.99,0.15,361.04
+IF-00171,2025-06-16,Trailblazer Backpack,Outdoor,Midwest,C0198,65,Female,1,64.95,0.00,64.95
+IF-00172,2025-05-09,Cedar Desk Lamp,Home,Northeast,C0309,19,Male,1,42.00,0.00,42.00
+IF-00173,2025-05-31,Trailblazer Backpack,Outdoor,Northeast,C0395,39,Female,4,64.95,0.10,233.82
+IF-00174,2025-07-16,BrewMate Coffee Maker,Home,Midwest,C0002,31,Female,3,79.50,0.15,202.72
+IF-00175,2025-02-09,Pulse Smartwatch,Electronics,West,C0277,47,Female,1,149.99,0.10,134.99
+IF-00176,2025-11-10,Trailblazer Backpack,Outdoor,Midwest,C0065,24,Male,1,64.95,0.05,72.81
+IF-00177,2025-04-28,Aurora Headphones,Electronics,Northeast,C0037,55,Male,2,89.99,0.00,179.98
+IF-00178,2025-07-18,Aurora Headphones,Electronics,West,C0377,19,Male,1,89.99,0.20,71.99
+IF-00179,2025-05-27,Cedar Desk Lamp,Home,Southwest,C0098,21,Female,3,42.00,0.05,119.70
+IF-00180,2025-03-18,BrewMate Coffee Maker,Home,Southeast,C0311,43,Male,2,79.50,0.20,127.20
+IF-00181,2025-02-05,Cedar Desk Lamp,Home,Southwest,C0226,58,Male,4,42.00,0.00,168.00
+IF-00182,2025-01-01,BrewMate Coffee Maker,Home,Southeast,C0221,30,Female,2,79.50,0.00,159.00
+IF-00183,2025-08-25,Trailblazer Backpack,Outdoor,Southeast,C0391,69,Male,2,64.95,0.00,129.90
+IF-00184,2025-01-16,Aurora Headphones,Electronics,Midwest,C0201,22,Male,1,89.99,0.00,89.99
+IF-00185,2025-01-06,BrewMate Coffee Maker,Home,West,C0113,30,Female,1,79.50,0.00,79.50
+IF-00186,2025-02-17,BrewMate Coffee Maker,Home,West,C0038,62,Female,1,79.50,0.00,79.50
+IF-00187,2025-10-13,BrewMate Coffee Maker,Home,Southeast,C0077,30,Male,2,79.50,0.15,135.15
+IF-00188,2025-12-16,Aurora Headphones,Electronics,Southwest,C0186,30,Female,1,89.99,0.05,100.88
+IF-00189,2025-04-02,BrewMate Coffee Maker,Home,West,C0070,57,Non-binary,1,79.50,0.15,67.58
+IF-00190,2025-10-01,Aurora Headphones,Electronics,Southeast,C0369,35,Female,4,89.99,0.00,359.96
+IF-00191,2025-01-18,BrewMate Coffee Maker,Home,Northeast,C0107,37,Female,1,79.50,0.00,79.50
+IF-00192,2025-12-14,Cedar Desk Lamp,Home,Midwest,C0068,62,Male,1,42.00,0.00,49.56
+IF-00193,2025-01-25,Aurora Headphones,Electronics,Southeast,C0335,30,Male,1,89.99,0.00,89.99
+IF-00194,2025-01-06,Aurora Headphones,Electronics,Midwest,C0049,34,Male,4,89.99,0.00,359.96
+IF-00195,2025-09-24,Cedar Desk Lamp,Home,West,C0113,20,Female,2,42.00,0.05,79.80
+IF-00196,2025-12-13,Trailblazer Backpack,Outdoor,Southwest,C0354,45,Female,2,64.95,0.15,130.29
+IF-00197,2025-11-30,BrewMate Coffee Maker,Home,Midwest,C0285,58,Male,3,79.50,0.00,281.43
+IF-00198,2025-07-26,Trailblazer Backpack,Outdoor,Northeast,C0222,47,Male,3,64.95,0.00,194.85
+IF-00199,2025-01-27,Summit Water Bottle,Outdoor,Southwest,C0207,25,Male,1,24.00,0.00,24.00
+IF-00200,2025-11-27,BrewMate Coffee Maker,Home,Southeast,C0217,32,Male,3,79.50,0.00,281.43
+IF-00201,2025-05-23,Pulse Smartwatch,Electronics,Northeast,C0020,65,Non-binary,1,149.99,0.05,142.49
+IF-00202,2025-09-01,BrewMate Coffee Maker,Home,Southeast,C0102,62,Male,1,79.50,0.15,67.58
+IF-00203,2025-04-02,BrewMate Coffee Maker,Home,Southwest,C0285,45,Female,2,79.50,0.00,159.00
+IF-00204,2025-07-23,Cedar Desk Lamp,Home,West,C0279,65,Male,2,42.00,0.15,71.40
+IF-00205,2025-12-27,Cedar Desk Lamp,Home,Southeast,C0375,74,Male,1,42.00,0.00,49.56
+IF-00206,2025-06-19,Trailblazer Backpack,Outdoor,Midwest,C0096,23,Female,1,64.95,0.00,64.95
+IF-00207,2025-04-23,Summit Water Bottle,Outdoor,West,C0209,47,Male,2,24.00,0.15,40.80
+IF-00208,2025-01-22,BrewMate Coffee Maker,Home,Midwest,C0356,23,Male,3,79.50,0.10,214.65
+IF-00209,2025-05-22,Cedar Desk Lamp,Home,Southwest,C0269,50,Female,1,42.00,0.10,37.80
+IF-00210,2025-06-10,Cedar Desk Lamp,Home,Midwest,C0062,63,Female,1,42.00,0.05,39.90
+IF-00211,2025-03-08,Pulse Smartwatch,Electronics,Midwest,C0116,34,Male,3,149.99,0.10,404.97
+IF-00212,2025-05-19,Aurora Headphones,Electronics,West,C0141,67,Male,2,89.99,0.15,152.98
+IF-00213,2025-08-24,Trailblazer Backpack,Outdoor,Northeast,C0393,53,Female,2,64.95,0.20,103.92
+IF-00214,2025-05-17,Cedar Desk Lamp,Home,Northeast,C0317,41,Female,1,42.00,0.00,42.00
+IF-00215,2025-10-14,Summit Water Bottle,Outdoor,Northeast,C0029,74,Female,1,24.00,0.05,22.80
+IF-00216,2025-01-22,Summit Water Bottle,Outdoor,Northeast,C0251,21,Male,1,24.00,0.00,24.00
+IF-00217,2025-10-31,Aurora Headphones,Electronics,West,C0080,49,Female,1,89.99,0.00,89.99
+IF-00218,2025-04-23,Aurora Headphones,Electronics,Northeast,C0160,51,Non-binary,1,89.99,0.00,89.99
+IF-00219,2025-09-02,Cedar Desk Lamp,Home,Northeast,C0216,63,Female,2,42.00,0.05,79.80
+IF-00220,2025-02-09,Aurora Headphones,Electronics,Northeast,C0042,18,Female,1,89.99,0.00,89.99
+IF-00221,2025-05-06,Trailblazer Backpack,Outdoor,Midwest,C0003,58,Female,1,64.95,0.00,64.95
+IF-00222,2025-01-04,BrewMate Coffee Maker,Home,Southwest,C0045,74,Female,1,79.50,0.00,79.50
+IF-00223,2025-02-20,BrewMate Coffee Maker,Home,West,C0126,20,Female,3,79.50,0.00,238.50
+IF-00224,2025-03-12,Cedar Desk Lamp,Home,Northeast,C0077,67,Male,1,42.00,0.00,42.00
+IF-00225,2025-08-19,Cedar Desk Lamp,Home,Southwest,C0310,64,Female,1,42.00,0.00,42.00
+IF-00226,2025-12-30,Trailblazer Backpack,Outdoor,West,C0035,65,Male,1,64.95,0.05,72.81
+IF-00227,2025-04-08,Pulse Smartwatch,Electronics,Southwest,C0351,73,Female,1,149.99,0.10,134.99
+IF-00228,2025-08-03,Aurora Headphones,Electronics,Southeast,C0299,73,Male,1,89.99,0.15,76.49
+IF-00229,2025-11-03,Aurora Headphones,Electronics,Northeast,C0341,43,Female,3,89.99,0.20,254.85
+IF-00230,2025-06-24,BrewMate Coffee Maker,Home,Northeast,C0217,43,Non-binary,1,79.50,0.15,67.58
+IF-00231,2025-04-28,BrewMate Coffee Maker,Home,West,C0076,75,Male,1,79.50,0.00,79.50
+IF-00232,2025-10-25,Cedar Desk Lamp,Home,Northeast,C0071,35,Female,1,42.00,0.05,39.90
+IF-00233,2025-12-17,Summit Water Bottle,Outdoor,Southeast,C0384,44,Female,2,24.00,0.00,56.64
+IF-00234,2025-03-19,Trailblazer Backpack,Outdoor,West,C0090,18,Male,2,64.95,0.05,123.41
+IF-00235,2025-03-10,Summit Water Bottle,Outdoor,Southeast,C0014,65,Female,2,24.00,0.00,48.00
+IF-00236,2025-07-26,Pulse Smartwatch,Electronics,Northeast,C0350,69,Male,1,149.99,0.15,127.49
+IF-00237,2025-12-25,BrewMate Coffee Maker,Home,Northeast,C0278,51,Male,1,79.50,0.00,93.81
+IF-00238,2025-10-12,Cedar Desk Lamp,Home,Northeast,C0237,52,Female,1,42.00,0.00,42.00
+IF-00239,2025-02-23,Pulse Smartwatch,Electronics,Midwest,C0092,42,Male,1,149.99,0.05,142.49
+IF-00240,2025-08-12,Summit Water Bottle,Outdoor,Southwest,C0270,70,Male,3,24.00,0.20,57.60
+IF-00241,2025-08-28,Cedar Desk Lamp,Home,Southeast,C0049,62,Male,2,42.00,0.05,79.80
+IF-00242,2025-07-26,Summit Water Bottle,Outdoor,West,C0177,43,Female,1,24.00,0.00,24.00
+IF-00243,2025-01-22,Aurora Headphones,Electronics,Southwest,C0391,62,Male,1,89.99,0.00,89.99
+IF-00244,2025-11-04,BrewMate Coffee Maker,Home,Southwest,C0152,67,Female,1,79.50,0.00,93.81
+IF-00245,2025-06-13,BrewMate Coffee Maker,Home,Midwest,C0062,21,Male,1,79.50,0.00,79.50
+IF-00246,2025-01-28,Cedar Desk Lamp,Home,Southwest,C0037,64,Male,1,42.00,0.15,35.70
+IF-00247,2025-08-31,Aurora Headphones,Electronics,Midwest,C0116,33,Male,3,89.99,0.00,269.97
+IF-00248,2025-02-07,Cedar Desk Lamp,Home,West,C0285,59,Female,1,42.00,0.00,42.00
+IF-00249,2025-10-07,Aurora Headphones,Electronics,Southeast,C0056,42,Female,2,89.99,0.00,179.98
+IF-00250,2025-04-10,Summit Water Bottle,Outdoor,Midwest,C0001,28,Female,3,24.00,0.00,72.00
+IF-00251,2025-03-23,Aurora Headphones,Electronics,Northeast,C0140,52,Male,1,89.99,0.10,80.99
+IF-00252,2025-11-04,Summit Water Bottle,Outdoor,West,C0109,36,Female,1,24.00,0.00,28.32
+IF-00253,2025-01-10,Trailblazer Backpack,Outdoor,West,C0207,65,Male,1,64.95,0.00,64.95
+IF-00254,2025-04-27,BrewMate Coffee Maker,Home,Southeast,C0095,29,Male,2,79.50,0.10,143.10
+IF-00255,2025-12-26,Trailblazer Backpack,Outdoor,Southeast,C0251,68,Male,3,64.95,0.05,218.43
+IF-00256,2025-09-30,Cedar Desk Lamp,Home,Northeast,C0185,37,Male,1,42.00,0.00,42.00
+IF-00257,2025-05-27,Cedar Desk Lamp,Home,Southeast,C0132,26,Male,1,42.00,0.00,42.00
+IF-00258,2025-08-09,BrewMate Coffee Maker,Home,Southeast,C0315,69,Male,2,79.50,0.00,159.00
+IF-00259,2025-11-18,Cedar Desk Lamp,Home,Southwest,C0207,43,Female,1,42.00,0.10,44.60
+IF-00260,2025-08-28,Aurora Headphones,Electronics,Northeast,C0339,41,Female,1,89.99,0.00,89.99
+IF-00261,2025-05-26,Trailblazer Backpack,Outdoor,Northeast,C0293,44,Female,1,64.95,0.15,55.21
+IF-00262,2025-08-07,BrewMate Coffee Maker,Home,West,C0239,68,Male,2,79.50,0.00,159.00
+IF-00263,2025-11-05,Pulse Smartwatch,Electronics,Southwest,C0056,18,Male,1,149.99,0.10,159.29
+IF-00264,2025-11-04,Cedar Desk Lamp,Home,West,C0157,69,Male,1,42.00,0.00,49.56
+IF-00265,2025-05-05,Cedar Desk Lamp,Home,West,C0126,70,Male,1,42.00,0.00,42.00
+IF-00266,2025-03-07,Cedar Desk Lamp,Home,Northeast,C0245,39,Female,1,42.00,0.05,39.90
+IF-00267,2025-10-31,Cedar Desk Lamp,Home,Midwest,C0280,21,Male,1,42.00,0.00,42.00
+IF-00268,2025-09-26,Pulse Smartwatch,Electronics,Southeast,C0294,45,Female,1,149.99,0.15,127.49
+IF-00269,2025-04-03,Aurora Headphones,Electronics,Southwest,C0210,54,Female,1,89.99,0.05,85.49
+IF-00270,2025-11-12,Cedar Desk Lamp,Home,West,C0266,56,Male,1,42.00,0.00,49.56
+IF-00271,2025-07-28,Summit Water Bottle,Outdoor,West,C0066,28,Male,1,24.00,0.00,24.00
+IF-00272,2025-09-10,Aurora Headphones,Electronics,Southwest,C0316,27,Non-binary,3,89.99,0.05,256.47
+IF-00273,2025-09-24,BrewMate Coffee Maker,Home,West,C0074,21,Male,1,79.50,0.20,63.60
+IF-00274,2025-03-20,BrewMate Coffee Maker,Home,Southwest,C0398,46,Female,3,79.50,0.00,238.50
+IF-00275,2025-07-17,BrewMate Coffee Maker,Home,Northeast,C0222,62,Female,1,79.50,0.05,75.52
+IF-00276,2025-08-14,Cedar Desk Lamp,Home,Northeast,C0358,41,Male,1,42.00,0.00,42.00
+IF-00277,2025-04-21,BrewMate Coffee Maker,Home,West,C0337,43,Female,1,79.50,0.05,75.52
+IF-00278,2025-11-25,BrewMate Coffee Maker,Home,West,C0295,20,Male,3,79.50,0.00,281.43
+IF-00279,2025-04-21,Pulse Smartwatch,Electronics,Southwest,C0262,44,Male,1,149.99,0.10,134.99
+IF-00280,2025-03-22,Pulse Smartwatch,Electronics,West,C0097,67,Female,1,149.99,0.00,149.99
+IF-00281,2025-10-17,BrewMate Coffee Maker,Home,Midwest,C0341,19,Male,2,79.50,0.00,159.00
+IF-00282,2025-12-10,Pulse Smartwatch,Electronics,Midwest,C0077,57,Female,2,149.99,0.10,318.58
+IF-00283,2025-09-09,BrewMate Coffee Maker,Home,Midwest,C0254,54,Male,1,79.50,0.00,79.50
+IF-00284,2025-08-29,Aurora Headphones,Electronics,Midwest,C0168,27,Female,1,89.99,0.00,89.99
+IF-00285,2025-01-18,Summit Water Bottle,Outdoor,Midwest,C0002,72,Female,1,24.00,0.10,21.60
+IF-00286,2025-05-30,BrewMate Coffee Maker,Home,Southwest,C0017,70,Male,2,79.50,0.10,143.10
+IF-00287,2025-08-09,BrewMate Coffee Maker,Home,Midwest,C0379,66,Male,2,79.50,0.05,151.05
+IF-00288,2025-01-15,Cedar Desk Lamp,Home,Midwest,C0060,75,Female,2,42.00,0.10,75.60
+IF-00289,2025-03-01,Aurora Headphones,Electronics,Northeast,C0191,45,Female,1,89.99,0.10,80.99
+IF-00290,2025-12-16,Aurora Headphones,Electronics,Southwest,C0262,64,Male,1,89.99,0.10,95.57
+IF-00291,2025-11-08,BrewMate Coffee Maker,Home,West,C0216,22,Male,2,79.50,0.10,168.86
+IF-00292,2025-01-08,Aurora Headphones,Electronics,Midwest,C0365,75,Male,1,89.99,0.05,85.49
+IF-00293,2025-05-15,BrewMate Coffee Maker,Home,Midwest,C0250,40,Male,1,79.50,0.00,79.50
+IF-00294,2025-05-07,Trailblazer Backpack,Outdoor,Northeast,C0026,60,Female,2,64.95,0.00,129.90
+IF-00295,2025-05-29,Trailblazer Backpack,Outdoor,West,C0085,59,Male,3,64.95,0.00,194.85
+IF-00296,2025-10-09,Summit Water Bottle,Outdoor,Northeast,C0146,55,Male,1,24.00,0.10,21.60
+IF-00297,2025-05-08,Aurora Headphones,Electronics,Southwest,C0321,32,Female,2,89.99,0.00,179.98
+IF-00298,2025-07-15,Summit Water Bottle,Outdoor,Midwest,C0050,44,Male,1,24.00,0.00,24.00
+IF-00299,2025-05-28,Pulse Smartwatch,Electronics,West,C0006,39,Male,1,149.99,0.00,149.99
+IF-00300,2025-11-07,Trailblazer Backpack,Outdoor,Midwest,C0268,72,Female,1,64.95,0.00,76.64
+IF-00301,2025-08-12,Summit Water Bottle,Outdoor,Midwest,C0093,52,Female,2,24.00,0.00,48.00
+IF-00302,2025-08-11,Aurora Headphones,Electronics,Southwest,C0362,31,Female,4,89.99,0.10,323.96
+IF-00303,2025-11-27,BrewMate Coffee Maker,Home,Southwest,C0186,19,Female,1,79.50,0.00,93.81
+IF-00304,2025-12-25,BrewMate Coffee Maker,Home,West,C0277,60,Female,1,79.50,0.05,89.12
+IF-00305,2025-06-07,Summit Water Bottle,Outdoor,West,C0042,35,Female,1,24.00,0.00,24.00
+IF-00306,2025-01-15,Cedar Desk Lamp,Home,Southwest,C0100,61,Male,1,42.00,0.00,42.00
+IF-00307,2025-10-12,Trailblazer Backpack,Outdoor,Northeast,C0276,18,Female,2,64.95,0.05,123.41
+IF-00308,2025-12-23,BrewMate Coffee Maker,Home,Northeast,C0119,59,Non-binary,1,79.50,0.00,93.81
+IF-00309,2025-05-10,Aurora Headphones,Electronics,West,C0325,38,Female,4,89.99,0.10,323.96
+IF-00310,2025-04-27,Aurora Headphones,Electronics,West,C0352,72,Male,4,89.99,0.00,359.96
+IF-00311,2025-05-22,Summit Water Bottle,Outdoor,West,C0031,64,Female,1,24.00,0.10,21.60
+IF-00312,2025-06-29,Cedar Desk Lamp,Home,Southwest,C0075,62,Female,1,42.00,0.00,42.00
+IF-00313,2025-07-18,Cedar Desk Lamp,Home,Southeast,C0007,29,Male,1,42.00,0.00,42.00
+IF-00314,2025-05-18,Trailblazer Backpack,Outdoor,Midwest,C0284,19,Male,1,64.95,0.05,61.70
+IF-00315,2025-12-12,BrewMate Coffee Maker,Home,West,C0347,46,Male,3,79.50,0.00,281.43
+IF-00316,2025-09-06,Cedar Desk Lamp,Home,Midwest,C0293,54,Male,1,42.00,0.00,42.00
+IF-00317,2025-07-26,Summit Water Bottle,Outdoor,West,C0332,40,Female,1,24.00,0.05,22.80
+IF-00318,2025-06-23,Cedar Desk Lamp,Home,Midwest,C0391,36,Male,1,42.00,0.10,37.80
+IF-00319,2025-04-08,Summit Water Bottle,Outdoor,Southwest,C0251,21,Male,3,24.00,0.10,64.80
+IF-00320,2025-09-10,Trailblazer Backpack,Outdoor,Southeast,C0134,67,Female,1,64.95,0.00,64.95
+IF-00321,2025-09-23,Cedar Desk Lamp,Home,West,C0103,44,Male,1,42.00,0.00,42.00
+IF-00322,2025-01-22,Pulse Smartwatch,Electronics,Northeast,C0227,28,Male,1,149.99,0.00,149.99
+IF-00323,2025-11-12,Aurora Headphones,Electronics,Midwest,C0017,38,Male,1,89.99,0.00,106.19
+IF-00324,2025-09-01,Cedar Desk Lamp,Home,Midwest,C0356,37,Female,1,42.00,0.20,33.60
+IF-00325,2025-10-28,Aurora Headphones,Electronics,Southwest,C0299,75,Male,1,89.99,0.20,71.99
+IF-00326,2025-11-09,Pulse Smartwatch,Electronics,Southeast,C0072,46,Female,2,149.99,0.20,283.18
+IF-00327,2025-09-04,BrewMate Coffee Maker,Home,Midwest,C0109,38,Male,1,79.50,0.00,79.50
+IF-00328,2025-03-02,BrewMate Coffee Maker,Home,West,C0232,30,Female,1,79.50,0.00,79.50
+IF-00329,2025-09-04,Summit Water Bottle,Outdoor,Midwest,C0240,30,Female,4,24.00,0.00,96.00
+IF-00330,2025-02-16,Pulse Smartwatch,Electronics,Southeast,C0393,75,Male,4,149.99,0.00,599.96
+IF-00331,2025-09-07,Cedar Desk Lamp,Home,Southwest,C0139,34,Male,1,42.00,0.00,42.00
+IF-00332,2025-01-07,BrewMate Coffee Maker,Home,Southwest,C0143,29,Male,1,79.50,0.00,79.50
+IF-00333,2025-06-08,Pulse Smartwatch,Electronics,Southeast,C0101,39,Male,2,149.99,0.15,254.98
+IF-00334,2025-09-20,Pulse Smartwatch,Electronics,Midwest,C0357,57,Non-binary,3,149.99,0.00,449.97
+IF-00335,2025-08-31,BrewMate Coffee Maker,Home,Northeast,C0168,52,Female,3,79.50,0.15,202.72
+IF-00336,2025-03-28,Summit Water Bottle,Outdoor,Midwest,C0355,27,Female,1,24.00,0.20,19.20
+IF-00337,2025-12-30,BrewMate Coffee Maker,Home,Northeast,C0041,70,Male,2,79.50,0.00,187.62
+IF-00338,2025-07-18,Pulse Smartwatch,Electronics,Midwest,C0278,33,Female,1,149.99,0.10,134.99
+IF-00339,2025-11-10,Aurora Headphones,Electronics,Northeast,C0365,41,Female,1,89.99,0.10,95.57
+IF-00340,2025-07-23,BrewMate Coffee Maker,Home,Northeast,C0166,40,Female,2,79.50,0.00,159.00
+IF-00341,2025-11-19,Trailblazer Backpack,Outdoor,Northeast,C0232,22,Female,1,64.95,0.00,76.64
+IF-00342,2025-07-17,BrewMate Coffee Maker,Home,Southwest,C0393,29,Male,3,79.50,0.20,190.80
+IF-00343,2025-04-16,BrewMate Coffee Maker,Home,Southeast,C0025,66,Female,1,79.50,0.05,75.52
+IF-00344,2025-07-24,Summit Water Bottle,Outdoor,Northeast,C0266,55,Male,1,24.00,0.05,22.80
+IF-00345,2025-04-23,Pulse Smartwatch,Electronics,Northeast,C0175,72,Male,1,149.99,0.00,149.99
+IF-00346,2025-01-02,Summit Water Bottle,Outdoor,Southeast,C0074,69,Female,1,24.00,0.15,20.40
+IF-00347,2025-06-16,Pulse Smartwatch,Electronics,Southeast,C0135,36,Male,3,149.99,0.00,449.97
+IF-00348,2025-06-07,Summit Water Bottle,Outdoor,West,C0164,75,Male,1,24.00,0.05,22.80
+IF-00349,2025-07-04,Trailblazer Backpack,Outdoor,Southeast,C0306,75,Male,2,64.95,0.10,116.91
+IF-00350,2025-10-04,Aurora Headphones,Electronics,Southeast,C0365,44,Female,1,89.99,0.10,80.99
+IF-00351,2025-04-08,Summit Water Bottle,Outdoor,Southeast,C0230,41,Female,1,24.00,0.00,24.00
+IF-00352,2025-07-31,Trailblazer Backpack,Outdoor,Southwest,C0027,38,Male,1,64.95,0.00,64.95
+IF-00353,2025-02-28,Summit Water Bottle,Outdoor,Southwest,C0208,25,Female,2,24.00,0.05,45.60
+IF-00354,2025-05-03,Trailblazer Backpack,Outdoor,Southeast,C0176,48,Female,2,64.95,0.10,116.91
+IF-00355,2025-05-02,Cedar Desk Lamp,Home,Southeast,C0014,50,Female,1,42.00,0.10,37.80
+IF-00356,2025-01-25,Trailblazer Backpack,Outdoor,Southwest,C0116,26,Female,1,64.95,0.00,64.95
+IF-00357,2025-05-23,BrewMate Coffee Maker,Home,Southeast,C0216,58,Male,1,79.50,0.00,79.50
+IF-00358,2025-01-06,BrewMate Coffee Maker,Home,Northeast,C0251,28,Female,1,79.50,0.00,79.50
+IF-00359,2025-05-22,Summit Water Bottle,Outdoor,Northeast,C0165,27,Male,2,24.00,0.00,48.00
+IF-00360,2025-07-22,Summit Water Bottle,Outdoor,Midwest,C0339,69,Female,1,24.00,0.00,24.00
+IF-00361,2025-07-28,Aurora Headphones,Electronics,Northeast,C0269,50,Male,1,89.99,0.05,85.49
+IF-00362,2025-10-04,Trailblazer Backpack,Outdoor,Southeast,C0301,56,Male,2,64.95,0.00,129.90
+IF-00363,2025-08-17,Cedar Desk Lamp,Home,Northeast,C0230,39,Male,1,42.00,0.00,42.00
+IF-00364,2025-07-19,Aurora Headphones,Electronics,Southwest,C0198,37,Male,1,89.99,0.05,85.49
+IF-00365,2025-08-18,Trailblazer Backpack,Outdoor,Southwest,C0221,50,Male,1,64.95,0.00,64.95
+IF-00366,2025-03-02,Cedar Desk Lamp,Home,Northeast,C0097,36,Male,2,42.00,0.10,75.60
+IF-00367,2025-04-08,Cedar Desk Lamp,Home,Southwest,C0360,42,Female,1,42.00,0.10,37.80
+IF-00368,2025-08-12,Summit Water Bottle,Outdoor,Midwest,C0137,65,Female,1,24.00,0.15,20.40
+IF-00369,2025-02-21,BrewMate Coffee Maker,Home,Southeast,C0112,58,Female,4,79.50,0.00,318.00
+IF-00370,2025-05-25,Summit Water Bottle,Outdoor,Southwest,C0352,70,Female,2,24.00,0.00,48.00
+IF-00371,2025-06-06,BrewMate Coffee Maker,Home,Northeast,C0062,71,Male,1,79.50,0.05,75.52
+IF-00372,2025-05-01,Pulse Smartwatch,Electronics,Northeast,C0164,37,Female,1,149.99,0.05,142.49
+IF-00373,2025-11-24,BrewMate Coffee Maker,Home,Southeast,C0053,44,Male,1,79.50,0.00,93.81
+IF-00374,2025-09-04,Aurora Headphones,Electronics,Midwest,C0135,62,Non-binary,1,89.99,0.10,80.99
+IF-00375,2025-04-13,Summit Water Bottle,Outdoor,Southwest,C0388,48,Female,2,24.00,0.00,48.00
+IF-00376,2025-04-06,Cedar Desk Lamp,Home,Midwest,C0372,61,Female,2,42.00,0.00,84.00
+IF-00377,2025-02-27,Cedar Desk Lamp,Home,Southwest,C0021,21,Male,1,42.00,0.00,42.00
+IF-00378,2025-03-13,Aurora Headphones,Electronics,Southwest,C0096,46,Male,2,89.99,0.00,179.98
+IF-00379,2025-04-17,Cedar Desk Lamp,Home,Southwest,C0313,48,Female,1,42.00,0.00,42.00
+IF-00380,2025-07-13,Trailblazer Backpack,Outdoor,Northeast,C0220,35,Male,2,64.95,0.10,116.91
+IF-00381,2025-02-20,Trailblazer Backpack,Outdoor,Northeast,C0317,71,Male,1,64.95,0.00,64.95
+IF-00382,2025-08-30,Trailblazer Backpack,Outdoor,Southwest,C0149,57,Female,2,64.95,0.15,110.42
+IF-00383,2025-03-24,Pulse Smartwatch,Electronics,West,C0006,20,Female,1,149.99,0.10,134.99
+IF-00384,2025-02-28,Trailblazer Backpack,Outdoor,West,C0016,49,Male,1,64.95,0.10,58.46
+IF-00385,2025-03-24,Cedar Desk Lamp,Home,Midwest,C0019,37,Female,2,42.00,0.05,79.80
+IF-00386,2025-09-11,BrewMate Coffee Maker,Home,Midwest,C0086,24,Male,1,79.50,0.15,67.58
+IF-00387,2025-01-24,Cedar Desk Lamp,Home,Southwest,C0161,31,Female,1,42.00,0.00,42.00
+IF-00388,2025-12-21,Trailblazer Backpack,Outdoor,Northeast,C0271,68,Male,3,64.95,0.00,229.92
+IF-00389,2025-07-29,Aurora Headphones,Electronics,Northeast,C0130,66,Male,2,89.99,0.00,179.98
+IF-00390,2025-10-22,Cedar Desk Lamp,Home,Southwest,C0087,60,Female,2,42.00,0.05,79.80
+IF-00391,2025-07-19,Summit Water Bottle,Outdoor,Northeast,C0339,46,Male,1,24.00,0.05,22.80
+IF-00392,2025-01-14,Cedar Desk Lamp,Home,Southwest,C0153,39,Male,1,42.00,0.00,42.00
+IF-00393,2025-10-21,Summit Water Bottle,Outdoor,Midwest,C0356,38,Female,2,24.00,0.05,45.60
+IF-00394,2025-03-26,Summit Water Bottle,Outdoor,Midwest,C0119,66,Female,1,24.00,0.00,24.00
+IF-00395,2025-10-23,Cedar Desk Lamp,Home,Southeast,C0147,31,Male,1,42.00,0.00,42.00
+IF-00396,2025-08-15,Pulse Smartwatch,Electronics,West,C0099,56,Male,2,149.99,0.00,299.98
+IF-00397,2025-06-23,Cedar Desk Lamp,Home,Southwest,C0091,22,Male,1,42.00,0.15,35.70
+IF-00398,2025-05-14,Trailblazer Backpack,Outdoor,Midwest,C0096,36,Female,1,64.95,0.00,64.95
+IF-00399,2025-08-19,BrewMate Coffee Maker,Home,Northeast,C0094,73,Male,1,79.50,0.00,79.50
+IF-00400,2025-09-09,Summit Water Bottle,Outdoor,Midwest,C0232,37,Male,4,24.00,0.10,86.40
+IF-00401,2025-09-05,Trailblazer Backpack,Outdoor,Northeast,C0259,24,Female,1,64.95,0.05,61.70
+IF-00402,2025-04-13,Pulse Smartwatch,Electronics,Southeast,C0031,45,Female,1,149.99,0.15,127.49
+IF-00403,2025-05-18,Cedar Desk Lamp,Home,Southeast,C0121,49,Male,3,42.00,0.00,126.00
+IF-00404,2025-03-23,Trailblazer Backpack,Outdoor,Southeast,C0019,62,Female,2,64.95,0.10,116.91
+IF-00405,2025-05-08,Pulse Smartwatch,Electronics,Northeast,C0271,53,Female,3,149.99,0.00,449.97
+IF-00406,2025-06-09,Pulse Smartwatch,Electronics,Northeast,C0017,23,Male,1,149.99,0.00,149.99
+IF-00407,2025-02-12,Pulse Smartwatch,Electronics,Southwest,C0197,75,Female,3,149.99,0.00,449.97
+IF-00408,2025-03-17,Aurora Headphones,Electronics,West,C0325,67,Male,2,89.99,0.20,143.98
+IF-00409,2025-12-28,Pulse Smartwatch,Electronics,Northeast,C0253,61,Male,1,149.99,0.00,176.99
+IF-00410,2025-01-25,Aurora Headphones,Electronics,Southwest,C0033,26,Non-binary,1,89.99,0.00,89.99
+IF-00411,2025-08-06,BrewMate Coffee Maker,Home,Northeast,C0104,60,Male,2,79.50,0.00,159.00
+IF-00412,2025-02-21,Aurora Headphones,Electronics,Southwest,C0338,75,Male,1,89.99,0.20,71.99
+IF-00413,2025-03-30,Aurora Headphones,Electronics,Midwest,C0394,59,Non-binary,1,89.99,0.10,80.99
+IF-00414,2025-10-04,Pulse Smartwatch,Electronics,Southwest,C0382,70,Female,2,149.99,0.00,299.98
+IF-00415,2025-10-24,Pulse Smartwatch,Electronics,Northeast,C0087,54,Female,1,149.99,0.00,149.99
+IF-00416,2025-11-09,Pulse Smartwatch,Electronics,Northeast,C0143,33,Female,4,149.99,0.00,707.95
+IF-00417,2025-04-28,BrewMate Coffee Maker,Home,Southeast,C0054,18,Male,3,79.50,0.10,214.65
+IF-00418,2025-10-09,Pulse Smartwatch,Electronics,Southwest,C0380,66,Male,3,149.99,0.10,404.97
+IF-00419,2025-10-22,Trailblazer Backpack,Outdoor,West,C0359,38,Female,3,64.95,0.00,194.85
+IF-00420,2025-11-03,BrewMate Coffee Maker,Home,Northeast,C0395,23,Male,1,79.50,0.20,75.05
+IF-00421,2025-07-30,Trailblazer Backpack,Outdoor,Midwest,C0135,20,Female,1,64.95,0.00,64.95
+IF-00422,2025-06-14,Cedar Desk Lamp,Home,Southwest,C0057,22,Male,1,42.00,0.00,42.00
+IF-00423,2025-12-14,Aurora Headphones,Electronics,Southwest,C0282,34,Female,3,89.99,0.10,286.71
+IF-00424,2025-06-28,Trailblazer Backpack,Outdoor,Midwest,C0325,22,Male,2,64.95,0.05,123.41
+IF-00425,2025-09-08,Aurora Headphones,Electronics,Northeast,C0317,52,Female,1,89.99,0.00,89.99
+IF-00426,2025-10-30,BrewMate Coffee Maker,Home,Midwest,C0320,22,Male,1,79.50,0.20,63.60
+IF-00427,2025-02-22,Trailblazer Backpack,Outdoor,Midwest,C0246,52,Female,1,64.95,0.00,64.95
+IF-00428,2025-10-24,Summit Water Bottle,Outdoor,Midwest,C0016,67,Male,1,24.00,0.15,20.40
+IF-00429,2025-10-30,Aurora Headphones,Electronics,Southeast,C0174,74,Male,4,89.99,0.00,359.96
+IF-00430,2025-02-03,Trailblazer Backpack,Outdoor,Southwest,C0162,27,Female,1,64.95,0.05,61.70
+IF-00431,2025-05-07,Summit Water Bottle,Outdoor,Southeast,C0002,30,Female,1,24.00,0.05,22.80
+IF-00432,2025-08-24,Cedar Desk Lamp,Home,Midwest,C0297,48,Male,1,42.00,0.00,42.00
+IF-00433,2025-01-12,BrewMate Coffee Maker,Home,Southwest,C0075,61,Male,1,79.50,0.00,79.50
+IF-00434,2025-02-01,Aurora Headphones,Electronics,West,C0227,38,Non-binary,1,89.99,0.00,89.99
+IF-00435,2025-01-23,Cedar Desk Lamp,Home,Northeast,C0368,59,Female,3,42.00,0.10,113.40
+IF-00436,2025-12-20,Pulse Smartwatch,Electronics,Northeast,C0007,24,Female,1,149.99,0.15,150.44
+IF-00437,2025-09-03,Aurora Headphones,Electronics,Midwest,C0377,38,Male,2,89.99,0.00,179.98
+IF-00438,2025-10-22,BrewMate Coffee Maker,Home,Midwest,C0192,27,Male,1,79.50,0.10,71.55
+IF-00439,2025-05-06,Summit Water Bottle,Outdoor,Southeast,C0295,19,Female,1,24.00,0.00,24.00
+IF-00440,2025-11-27,Summit Water Bottle,Outdoor,Midwest,C0020,58,Male,1,24.00,0.00,28.32
+IF-00441,2025-09-25,Cedar Desk Lamp,Home,Southwest,C0019,42,Male,2,42.00,0.05,79.80
+IF-00442,2025-03-02,Pulse Smartwatch,Electronics,Southwest,C0323,40,Male,1,149.99,0.00,149.99
+IF-00443,2025-08-02,Summit Water Bottle,Outdoor,West,C0185,58,Female,2,24.00,0.00,48.00
+IF-00444,2025-10-17,BrewMate Coffee Maker,Home,Southeast,C0057,64,Female,1,79.50,0.00,79.50
+IF-00445,2025-08-28,Pulse Smartwatch,Electronics,Southwest,C0166,68,Female,2,149.99,0.00,299.98
+IF-00446,2025-12-16,Aurora Headphones,Electronics,West,C0127,20,Male,1,89.99,0.00,106.19
+IF-00447,2025-05-29,BrewMate Coffee Maker,Home,Southeast,C0317,75,Non-binary,1,79.50,0.00,79.50
+IF-00448,2025-06-25,Aurora Headphones,Electronics,West,C0139,35,Male,1,89.99,0.00,89.99
+IF-00449,2025-07-04,Aurora Headphones,Electronics,Northeast,C0175,54,Female,1,89.99,0.00,89.99
+IF-00450,2025-12-25,Summit Water Bottle,Outdoor,Midwest,C0373,20,Female,1,24.00,0.00,28.32
+IF-00451,2025-02-21,Pulse Smartwatch,Electronics,Northeast,C0271,64,Female,1,149.99,0.15,127.49
+IF-00452,2025-08-09,Summit Water Bottle,Outdoor,Southeast,C0194,73,Female,2,24.00,0.10,43.20
+IF-00453,2025-07-08,BrewMate Coffee Maker,Home,Southwest,C0257,39,Male,1,79.50,0.00,79.50
+IF-00454,2025-12-03,Summit Water Bottle,Outdoor,Northeast,C0192,24,Female,1,24.00,0.00,28.32
+IF-00455,2025-11-28,Aurora Headphones,Electronics,Midwest,C0004,39,Male,1,89.99,0.00,106.19
+IF-00456,2025-07-28,BrewMate Coffee Maker,Home,Northeast,C0115,33,Male,3,79.50,0.10,214.65
+IF-00457,2025-08-07,Trailblazer Backpack,Outdoor,Midwest,C0100,51,Female,2,64.95,0.05,123.41
+IF-00458,2025-10-10,Pulse Smartwatch,Electronics,West,C0170,70,Male,1,149.99,0.15,127.49
+IF-00459,2025-04-21,BrewMate Coffee Maker,Home,Midwest,C0186,43,Female,2,79.50,0.10,143.10
+IF-00460,2025-12-18,Pulse Smartwatch,Electronics,Southwest,C0360,20,Male,2,149.99,0.00,353.98
+IF-00461,2025-03-23,Pulse Smartwatch,Electronics,West,C0197,72,Male,1,149.99,0.00,149.99
+IF-00462,2025-05-01,Aurora Headphones,Electronics,Southwest,C0040,75,Female,1,89.99,0.00,89.99
+IF-00463,2025-05-15,Pulse Smartwatch,Electronics,West,C0138,49,Male,1,149.99,0.00,149.99
+IF-00464,2025-06-22,Summit Water Bottle,Outdoor,Southeast,C0396,51,Female,1,24.00,0.10,21.60
+IF-00465,2025-04-07,Trailblazer Backpack,Outdoor,West,C0101,63,Female,1,64.95,0.20,51.96
+IF-00466,2025-07-13,Trailblazer Backpack,Outdoor,West,C0175,24,Male,2,64.95,0.00,129.90
+IF-00467,2025-08-16,Trailblazer Backpack,Outdoor,Southeast,C0233,49,Male,4,64.95,0.00,259.80
+IF-00468,2025-03-14,Aurora Headphones,Electronics,Northeast,C0139,74,Female,3,89.99,0.20,215.98
+IF-00469,2025-08-04,Aurora Headphones,Electronics,Southeast,C0357,69,Male,1,89.99,0.10,80.99
+IF-00470,2025-12-17,Trailblazer Backpack,Outdoor,West,C0163,63,Male,2,64.95,0.05,145.62
+IF-00471,2025-06-23,BrewMate Coffee Maker,Home,Northeast,C0185,38,Male,2,79.50,0.00,159.00
+IF-00472,2025-10-09,Trailblazer Backpack,Outdoor,Southwest,C0137,58,Female,1,64.95,0.10,58.46
+IF-00473,2025-04-23,Summit Water Bottle,Outdoor,Southwest,C0345,69,Female,2,24.00,0.00,48.00
+IF-00474,2025-09-26,Trailblazer Backpack,Outdoor,Midwest,C0374,55,Male,1,64.95,0.00,64.95
+IF-00475,2025-01-06,Cedar Desk Lamp,Home,Southeast,C0185,33,Male,3,42.00,0.10,113.40
+IF-00476,2025-06-08,Trailblazer Backpack,Outdoor,West,C0208,32,Female,2,64.95,0.00,129.90
+IF-00477,2025-08-22,Summit Water Bottle,Outdoor,Northeast,C0218,37,Female,3,24.00,0.15,61.20
+IF-00478,2025-05-03,Summit Water Bottle,Outdoor,Midwest,C0262,40,Female,3,24.00,0.05,68.40
+IF-00479,2025-12-29,Trailblazer Backpack,Outdoor,Northeast,C0071,19,Male,1,64.95,0.00,76.64
+IF-00480,2025-12-05,BrewMate Coffee Maker,Home,Northeast,C0014,18,Female,1,79.50,0.00,93.81
+IF-00481,2025-03-17,BrewMate Coffee Maker,Home,Midwest,C0393,25,Female,1,79.50,0.00,79.50
+IF-00482,2025-03-21,Trailblazer Backpack,Outdoor,Southeast,C0146,23,Female,1,64.95,0.05,61.70
+IF-00483,2025-01-07,BrewMate Coffee Maker,Home,Midwest,C0152,36,Male,1,79.50,0.00,79.50
+IF-00484,2025-09-29,Cedar Desk Lamp,Home,Northeast,C0300,42,Female,1,42.00,0.15,35.70
+IF-00485,2025-08-21,Trailblazer Backpack,Outdoor,Midwest,C0185,33,Male,2,64.95,0.00,129.90
+IF-00486,2025-12-21,Aurora Headphones,Electronics,Northeast,C0079,39,Female,1,89.99,0.00,106.19
+IF-00487,2025-02-11,Summit Water Bottle,Outdoor,Southwest,C0326,66,Female,1,24.00,0.10,21.60
+IF-00488,2025-07-09,BrewMate Coffee Maker,Home,Southeast,C0005,36,Female,1,79.50,0.05,75.52
+IF-00489,2025-01-21,BrewMate Coffee Maker,Home,West,C0323,18,Female,1,79.50,0.00,79.50
+IF-00490,2025-03-04,Pulse Smartwatch,Electronics,Midwest,C0245,72,Male,1,149.99,0.05,142.49
+IF-00491,2025-08-26,Summit Water Bottle,Outdoor,Midwest,C0258,42,Male,2,24.00,0.05,45.60
+IF-00492,2025-01-26,Pulse Smartwatch,Electronics,West,C0385,63,Male,2,149.99,0.00,299.98
+IF-00493,2025-10-11,BrewMate Coffee Maker,Home,West,C0192,56,Female,4,79.50,0.05,302.10
+IF-00494,2025-12-30,Aurora Headphones,Electronics,Midwest,C0264,57,Male,1,89.99,0.15,90.26
+IF-00495,2025-11-04,Cedar Desk Lamp,Home,Northeast,C0374,40,Female,1,42.00,0.00,49.56
+IF-00496,2025-06-16,Trailblazer Backpack,Outdoor,Midwest,C0280,37,Male,3,64.95,0.10,175.37
+IF-00497,2025-12-22,Cedar Desk Lamp,Home,Southeast,C0129,51,Female,1,42.00,0.00,49.56
+IF-00498,2025-03-14,Cedar Desk Lamp,Home,West,C0059,71,Female,1,42.00,0.00,42.00
+IF-00499,2025-07-27,Pulse Smartwatch,Electronics,West,C0276,42,Female,1,149.99,0.00,149.99
+IF-00500,2025-01-31,Summit Water Bottle,Outdoor,Midwest,C0263,44,Male,2,24.00,0.10,43.20
+IF-00501,2025-12-18,Pulse Smartwatch,Electronics,Northeast,C0187,66,Non-binary,1,149.99,0.10,159.29
+IF-00502,2025-05-19,Pulse Smartwatch,Electronics,West,C0017,31,Female,2,149.99,0.20,239.98
+IF-00503,2025-09-11,Aurora Headphones,Electronics,Midwest,C0059,57,Female,1,89.99,0.00,89.99
+IF-00504,2025-03-30,Cedar Desk Lamp,Home,Southwest,C0084,72,Female,3,42.00,0.05,119.70
+IF-00505,2025-04-30,Summit Water Bottle,Outdoor,West,C0266,62,Male,1,24.00,0.20,19.20
+IF-00506,2025-11-24,Summit Water Bottle,Outdoor,Southeast,C0336,68,Female,1,24.00,0.00,28.32
+IF-00507,2025-03-08,Summit Water Bottle,Outdoor,Midwest,C0167,35,Female,1,24.00,0.00,24.00
+IF-00508,2025-02-14,Trailblazer Backpack,Outdoor,Northeast,C0254,32,Male,2,64.95,0.00,129.90
+IF-00509,2025-03-31,Trailblazer Backpack,Outdoor,West,C0064,25,Female,2,64.95,0.00,129.90
+IF-00510,2025-02-06,Cedar Desk Lamp,Home,West,C0025,72,Male,2,42.00,0.10,75.60
+IF-00511,2025-09-06,BrewMate Coffee Maker,Home,Northeast,C0295,44,Male,2,79.50,0.00,159.00
+IF-00512,2025-10-09,Pulse Smartwatch,Electronics,West,C0177,18,Male,1,149.99,0.05,142.49
+IF-00513,2025-04-18,BrewMate Coffee Maker,Home,Northeast,C0146,19,Male,2,79.50,0.15,135.15
+IF-00514,2025-06-04,Aurora Headphones,Electronics,Southeast,C0184,57,Female,1,89.99,0.05,85.49
+IF-00515,2025-05-31,Cedar Desk Lamp,Home,Southeast,C0231,61,Male,1,42.00,0.00,42.00
+IF-00516,2025-10-28,Pulse Smartwatch,Electronics,Northeast,C0044,49,Female,1,149.99,0.00,149.99
+IF-00517,2025-12-10,BrewMate Coffee Maker,Home,Northeast,C0087,62,Female,1,79.50,0.10,84.43
+IF-00518,2025-03-22,BrewMate Coffee Maker,Home,West,C0044,47,Female,2,79.50,0.05,151.05
+IF-00519,2025-07-18,Pulse Smartwatch,Electronics,Northeast,C0394,75,Female,1,149.99,0.00,149.99
+IF-00520,2025-06-15,BrewMate Coffee Maker,Home,Northeast,C0376,52,Female,1,79.50,0.10,71.55
+IF-00521,2025-12-08,Pulse Smartwatch,Electronics,Southeast,C0101,29,Male,2,149.99,0.10,318.58
+IF-00522,2025-05-19,BrewMate Coffee Maker,Home,Northeast,C0162,34,Female,3,79.50,0.00,238.50
+IF-00523,2025-05-15,BrewMate Coffee Maker,Home,Southeast,C0004,25,Non-binary,1,79.50,0.00,79.50
+IF-00524,2025-12-26,BrewMate Coffee Maker,Home,West,C0140,31,Female,2,79.50,0.00,187.62
+IF-00525,2025-02-17,BrewMate Coffee Maker,Home,Midwest,C0099,71,Male,1,79.50,0.10,71.55
+IF-00526,2025-12-27,Trailblazer Backpack,Outdoor,Southeast,C0264,75,Male,3,64.95,0.00,229.92
+IF-00527,2025-09-08,Cedar Desk Lamp,Home,Midwest,C0026,71,Female,1,42.00,0.20,33.60
+IF-00528,2025-04-02,Trailblazer Backpack,Outdoor,West,C0147,55,Male,1,64.95,0.00,64.95
+IF-00529,2025-08-23,Summit Water Bottle,Outdoor,Southwest,C0391,59,Female,1,24.00,0.00,24.00
+IF-00530,2025-04-27,Trailblazer Backpack,Outdoor,West,C0007,66,Male,1,64.95,0.00,64.95
+IF-00531,2025-06-17,Summit Water Bottle,Outdoor,West,C0157,40,Female,1,24.00,0.05,22.80
+IF-00532,2025-04-20,Trailblazer Backpack,Outdoor,Northeast,C0261,69,Female,2,64.95,0.05,123.41
+IF-00533,2025-08-11,BrewMate Coffee Maker,Home,Midwest,C0037,63,Female,3,79.50,0.20,190.80
+IF-00534,2025-04-02,Aurora Headphones,Electronics,Southeast,C0199,34,Female,1,89.99,0.00,89.99
+IF-00535,2025-06-01,Trailblazer Backpack,Outdoor,Northeast,C0246,71,Male,1,64.95,0.05,61.70
+IF-00536,2025-01-20,BrewMate Coffee Maker,Home,Midwest,C0195,21,Male,3,79.50,0.05,226.57
+IF-00537,2025-07-09,BrewMate Coffee Maker,Home,Southwest,C0100,40,Female,1,79.50,0.00,79.50
+IF-00538,2025-07-16,Aurora Headphones,Electronics,West,C0062,25,Male,2,89.99,0.15,152.98
+IF-00539,2025-06-22,Aurora Headphones,Electronics,Southeast,C0044,74,Female,2,89.99,0.00,179.98
+IF-00540,2025-02-21,Aurora Headphones,Electronics,Midwest,C0319,71,Female,1,89.99,0.00,89.99
+IF-00541,2025-06-16,Summit Water Bottle,Outdoor,Southwest,C0051,52,Female,1,24.00,0.05,22.80
+IF-00542,2025-05-30,Cedar Desk Lamp,Home,West,C0204,57,Male,4,42.00,0.00,168.00
+IF-00543,2025-04-15,Pulse Smartwatch,Electronics,Midwest,C0130,42,Female,1,149.99,0.00,149.99
+IF-00544,2025-05-02,Cedar Desk Lamp,Home,Southwest,C0079,72,Male,1,42.00,0.00,42.00
+IF-00545,2025-02-18,Pulse Smartwatch,Electronics,Midwest,C0052,26,Male,1,149.99,0.10,134.99
+IF-00546,2025-03-21,Summit Water Bottle,Outdoor,Southwest,C0266,33,Male,1,24.00,0.00,24.00
+IF-00547,2025-07-16,Summit Water Bottle,Outdoor,Southwest,C0286,70,Female,2,24.00,0.20,38.40
+IF-00548,2025-11-22,Cedar Desk Lamp,Home,Northeast,C0242,68,Female,2,42.00,0.10,89.21
+IF-00549,2025-02-08,Pulse Smartwatch,Electronics,Southwest,C0225,60,Non-binary,3,149.99,0.00,449.97
+IF-00550,2025-10-23,BrewMate Coffee Maker,Home,Midwest,C0255,26,Male,1,79.50,0.00,79.50
+IF-00551,2025-05-23,Cedar Desk Lamp,Home,Southwest,C0225,42,Male,1,42.00,0.05,39.90
+IF-00552,2025-05-23,BrewMate Coffee Maker,Home,Southeast,C0383,31,Male,1,79.50,0.00,79.50
+IF-00553,2025-04-23,BrewMate Coffee Maker,Home,West,C0330,44,Female,2,79.50,0.10,143.10
+IF-00554,2025-07-11,BrewMate Coffee Maker,Home,Southeast,C0104,29,Male,1,79.50,0.00,79.50
+IF-00555,2025-04-24,Summit Water Bottle,Outdoor,West,C0157,72,Female,1,24.00,0.00,24.00
+IF-00556,2025-09-11,Pulse Smartwatch,Electronics,Southwest,C0333,60,Female,4,149.99,0.00,599.96
+IF-00557,2025-08-30,Aurora Headphones,Electronics,Southeast,C0199,28,Male,1,89.99,0.05,85.49
+IF-00558,2025-04-13,Aurora Headphones,Electronics,Northeast,C0383,66,Male,2,89.99,0.00,179.98
+IF-00559,2025-09-28,Cedar Desk Lamp,Home,Midwest,C0179,68,Male,1,42.00,0.00,42.00
+IF-00560,2025-04-12,Summit Water Bottle,Outdoor,Southeast,C0173,37,Male,2,24.00,0.00,48.00
+IF-00561,2025-08-12,BrewMate Coffee Maker,Home,Southwest,C0088,72,Female,1,79.50,0.05,75.52
+IF-00562,2025-06-10,BrewMate Coffee Maker,Home,Northeast,C0385,26,Male,1,79.50,0.00,79.50
+IF-00563,2025-12-12,Summit Water Bottle,Outdoor,Southeast,C0074,25,Female,1,24.00,0.20,22.66
+IF-00564,2025-03-07,Trailblazer Backpack,Outdoor,West,C0277,51,Male,2,64.95,0.10,116.91
+IF-00565,2025-06-29,Aurora Headphones,Electronics,West,C0126,27,Male,1,89.99,0.05,85.49
+IF-00566,2025-10-20,BrewMate Coffee Maker,Home,West,C0123,61,Male,3,79.50,0.05,226.57
+IF-00567,2025-06-10,BrewMate Coffee Maker,Home,Midwest,C0076,39,Non-binary,1,79.50,0.00,79.50
+IF-00568,2025-04-14,Pulse Smartwatch,Electronics,Southwest,C0114,22,Male,1,149.99,0.00,149.99
+IF-00569,2025-06-06,Summit Water Bottle,Outdoor,West,C0130,28,Female,1,24.00,0.00,24.00
+IF-00570,2025-02-03,BrewMate Coffee Maker,Home,West,C0354,23,Male,2,79.50,0.10,143.10
+IF-00571,2025-02-03,Trailblazer Backpack,Outdoor,Southwest,C0115,61,Male,4,64.95,0.20,207.84
+IF-00572,2025-12-09,Cedar Desk Lamp,Home,West,C0363,60,Male,1,42.00,0.00,49.56
+IF-00573,2025-03-16,BrewMate Coffee Maker,Home,West,C0116,30,Female,1,79.50,0.00,79.50
+IF-00574,2025-05-13,BrewMate Coffee Maker,Home,Southeast,C0003,66,Male,1,79.50,0.15,67.58
+IF-00575,2025-08-25,Pulse Smartwatch,Electronics,Southwest,C0131,38,Male,2,149.99,0.20,239.98
+IF-00576,2025-03-11,Cedar Desk Lamp,Home,Southeast,C0081,39,Male,1,42.00,0.05,39.90
+IF-00577,2025-10-07,BrewMate Coffee Maker,Home,Southeast,C0129,74,Male,1,79.50,0.10,71.55
+IF-00578,2025-03-11,Trailblazer Backpack,Outdoor,Midwest,C0085,64,Male,1,64.95,0.05,61.70
+IF-00579,2025-06-08,Pulse Smartwatch,Electronics,Southwest,C0117,73,Female,1,149.99,0.15,127.49
+IF-00580,2025-04-07,Cedar Desk Lamp,Home,Northeast,C0085,27,Male,1,42.00,0.10,37.80
+IF-00581,2025-01-18,Aurora Headphones,Electronics,Southwest,C0286,23,Female,2,89.99,0.05,170.98
+IF-00582,2025-09-03,Trailblazer Backpack,Outdoor,Southeast,C0047,70,Female,1,64.95,0.05,61.70
+IF-00583,2025-04-08,Cedar Desk Lamp,Home,Southwest,C0127,55,Male,1,42.00,0.00,42.00
+IF-00584,2025-08-26,Aurora Headphones,Electronics,Northeast,C0339,25,Male,4,89.99,0.10,323.96
+IF-00585,2025-03-05,BrewMate Coffee Maker,Home,Southwest,C0265,63,Female,3,79.50,0.00,238.50
+IF-00586,2025-07-02,Summit Water Bottle,Outdoor,Northeast,C0346,44,Female,3,24.00,0.00,72.00
+IF-00587,2025-09-29,Cedar Desk Lamp,Home,Northeast,C0215,63,Male,1,42.00,0.00,42.00
+IF-00588,2025-05-02,Summit Water Bottle,Outdoor,West,C0134,39,Female,1,24.00,0.00,24.00
+IF-00589,2025-02-13,Aurora Headphones,Electronics,Northeast,C0100,36,Female,1,89.99,0.00,89.99
+IF-00590,2025-01-24,Pulse Smartwatch,Electronics,Southeast,C0151,56,Male,3,149.99,0.00,449.97
+IF-00591,2025-04-27,Pulse Smartwatch,Electronics,Northeast,C0098,21,Male,1,149.99,0.00,149.99
+IF-00592,2025-06-30,Cedar Desk Lamp,Home,Southeast,C0100,74,Female,1,42.00,0.15,35.70
+IF-00593,2025-07-04,Cedar Desk Lamp,Home,Northeast,C0077,52,Female,1,42.00,0.05,39.90
+IF-00594,2025-11-21,Pulse Smartwatch,Electronics,Southeast,C0389,35,Male,1,149.99,0.00,176.99
+IF-00595,2025-06-03,Aurora Headphones,Electronics,Southeast,C0152,69,Female,2,89.99,0.00,179.98
+IF-00596,2025-02-18,BrewMate Coffee Maker,Home,Southeast,C0227,50,Male,2,79.50,0.00,159.00
+IF-00597,2025-07-08,BrewMate Coffee Maker,Home,Southwest,C0106,48,Male,1,79.50,0.00,79.50
+IF-00598,2025-05-15,Aurora Headphones,Electronics,Northeast,C0308,67,Male,2,89.99,0.00,179.98
+IF-00599,2025-11-18,BrewMate Coffee Maker,Home,Southwest,C0144,24,Female,3,79.50,0.10,253.29
+IF-00600,2025-10-24,Cedar Desk Lamp,Home,Northeast,C0328,38,Male,3,42.00,0.00,126.00
+IF-00601,2025-03-04,Cedar Desk Lamp,Home,Southwest,C0210,39,Non-binary,2,42.00,0.00,84.00
+IF-00602,2025-12-09,Trailblazer Backpack,Outdoor,Northeast,C0134,34,Male,2,64.95,0.00,153.28
+IF-00603,2025-03-26,BrewMate Coffee Maker,Home,Southwest,C0315,68,Female,1,79.50,0.05,75.52
+IF-00604,2025-08-02,Trailblazer Backpack,Outdoor,Northeast,C0393,65,Male,4,64.95,0.10,233.82
+IF-00605,2025-10-27,Cedar Desk Lamp,Home,West,C0074,52,Female,1,42.00,0.05,39.90
+IF-00606,2025-12-26,Summit Water Bottle,Outdoor,West,C0298,40,Male,2,24.00,0.20,45.31
+IF-00607,2025-05-31,Cedar Desk Lamp,Home,Southwest,C0171,37,Female,2,42.00,0.10,75.60
+IF-00608,2025-03-09,BrewMate Coffee Maker,Home,Midwest,C0252,42,Female,1,79.50,0.00,79.50
+IF-00609,2025-11-05,Cedar Desk Lamp,Home,Southwest,C0232,73,Male,1,42.00,0.15,42.13
+IF-00610,2025-06-27,Aurora Headphones,Electronics,Southwest,C0356,35,Female,1,89.99,0.05,85.49
+IF-00611,2025-04-01,Cedar Desk Lamp,Home,West,C0115,27,Female,1,42.00,0.00,42.00
+IF-00612,2025-08-03,Trailblazer Backpack,Outdoor,West,C0393,32,Female,3,64.95,0.00,194.85
+IF-00613,2025-09-26,BrewMate Coffee Maker,Home,Southeast,C0258,47,Female,1,79.50,0.10,71.55
+IF-00614,2025-12-31,Pulse Smartwatch,Electronics,Midwest,C0117,37,Female,2,149.99,0.10,318.58
+IF-00615,2025-03-07,Summit Water Bottle,Outdoor,West,C0024,29,Male,2,24.00,0.00,48.00
+IF-00616,2025-03-08,Trailblazer Backpack,Outdoor,Southwest,C0298,46,Female,4,64.95,0.00,259.80
+IF-00617,2025-07-27,BrewMate Coffee Maker,Home,Southeast,C0084,61,Male,2,79.50,0.00,159.00
+IF-00618,2025-08-10,Summit Water Bottle,Outdoor,Southwest,C0265,59,Male,1,24.00,0.00,24.00
+IF-00619,2025-01-12,Aurora Headphones,Electronics,Northeast,C0080,72,Male,3,89.99,0.10,242.97
+IF-00620,2025-04-09,Summit Water Bottle,Outdoor,Midwest,C0054,46,Male,2,24.00,0.20,38.40
+IF-00621,2025-10-02,Cedar Desk Lamp,Home,Southwest,C0169,70,Male,1,42.00,0.05,39.90
+IF-00622,2025-01-14,Aurora Headphones,Electronics,West,C0246,42,Male,1,89.99,0.00,89.99
+IF-00623,2025-11-07,Trailblazer Backpack,Outdoor,West,C0044,58,Non-binary,1,64.95,0.10,68.98
+IF-00624,2025-12-26,Pulse Smartwatch,Electronics,Northeast,C0322,39,Female,1,149.99,0.05,168.14
+IF-00625,2025-03-05,Pulse Smartwatch,Electronics,Northeast,C0242,52,Female,1,149.99,0.10,134.99
+IF-00626,2025-11-26,Summit Water Bottle,Outdoor,Northeast,C0198,45,Female,2,24.00,0.00,56.64
+IF-00627,2025-04-12,Pulse Smartwatch,Electronics,Northeast,C0096,61,Female,2,149.99,0.00,299.98
+IF-00628,2025-03-22,Aurora Headphones,Electronics,Southeast,C0070,39,Male,1,89.99,0.15,76.49
+IF-00629,2025-01-25,Trailblazer Backpack,Outdoor,Midwest,C0009,48,Female,3,64.95,0.15,165.62
+IF-00630,2025-08-16,Trailblazer Backpack,Outdoor,West,C0065,73,Male,2,64.95,0.00,129.90
+IF-00631,2025-06-13,Cedar Desk Lamp,Home,Southeast,C0121,23,Female,1,42.00,0.05,39.90
+IF-00632,2025-11-01,Cedar Desk Lamp,Home,Midwest,C0007,36,Male,3,42.00,0.00,148.68
+IF-00633,2025-07-02,Cedar Desk Lamp,Home,West,C0187,35,Male,1,42.00,0.00,42.00
+IF-00634,2025-01-31,Summit Water Bottle,Outdoor,Northeast,C0180,47,Female,1,24.00,0.00,24.00
+IF-00635,2025-05-09,Aurora Headphones,Electronics,Southeast,C0159,56,Male,1,89.99,0.20,71.99
+IF-00636,2025-08-23,Cedar Desk Lamp,Home,Midwest,C0216,59,Male,2,42.00,0.00,84.00
+IF-00637,2025-03-01,BrewMate Coffee Maker,Home,Northeast,C0366,47,Non-binary,1,79.50,0.15,67.58
+IF-00638,2025-08-15,Pulse Smartwatch,Electronics,Midwest,C0104,65,Female,1,149.99,0.10,134.99
+IF-00639,2025-07-25,Cedar Desk Lamp,Home,Northeast,C0341,53,Female,1,42.00,0.00,42.00
+IF-00640,2025-03-30,Trailblazer Backpack,Outdoor,Southeast,C0265,22,Female,1,64.95,0.00,64.95
+IF-00641,2025-07-31,Summit Water Bottle,Outdoor,West,C0338,49,Female,1,24.00,0.05,22.80
+IF-00642,2025-11-22,Cedar Desk Lamp,Home,Southwest,C0122,46,Male,1,42.00,0.10,44.60
+IF-00643,2025-09-24,Summit Water Bottle,Outdoor,Northeast,C0133,28,Female,2,24.00,0.00,48.00
+IF-00644,2025-03-14,Aurora Headphones,Electronics,Southeast,C0070,69,Female,1,89.99,0.20,71.99
+IF-00645,2025-05-20,Aurora Headphones,Electronics,Midwest,C0047,49,Male,3,89.99,0.00,269.97
+IF-00646,2025-06-07,Pulse Smartwatch,Electronics,Southeast,C0264,66,Male,1,149.99,0.00,149.99
+IF-00647,2025-01-09,Trailblazer Backpack,Outdoor,Northeast,C0356,60,Female,1,64.95,0.05,61.70
+IF-00648,2025-01-22,Aurora Headphones,Electronics,Northeast,C0288,26,Male,1,89.99,0.00,89.99
+IF-00649,2025-09-20,Trailblazer Backpack,Outdoor,Northeast,C0188,27,Non-binary,1,64.95,0.00,64.95
+IF-00650,2025-05-02,Summit Water Bottle,Outdoor,Southeast,C0378,33,Female,2,24.00,0.00,48.00
+IF-00651,2025-10-11,Aurora Headphones,Electronics,Midwest,C0030,48,Female,1,89.99,0.15,76.49
+IF-00652,2025-05-21,Pulse Smartwatch,Electronics,Southwest,C0216,47,Male,1,149.99,0.00,149.99
+IF-00653,2025-04-04,Summit Water Bottle,Outdoor,Northeast,C0255,60,Female,1,24.00,0.00,24.00
+IF-00654,2025-02-06,Aurora Headphones,Electronics,Southwest,C0118,62,Male,2,89.99,0.00,179.98
+IF-00655,2025-02-27,BrewMate Coffee Maker,Home,Southwest,C0080,64,Male,1,79.50,0.00,79.50
+IF-00656,2025-07-28,BrewMate Coffee Maker,Home,Southwest,C0310,75,Female,2,79.50,0.00,159.00
+IF-00657,2025-03-06,Trailblazer Backpack,Outdoor,Southwest,C0228,48,Male,2,64.95,0.15,110.42
+IF-00658,2025-03-07,Trailblazer Backpack,Outdoor,Southwest,C0087,20,Female,1,64.95,0.00,64.95
+IF-00659,2025-05-09,BrewMate Coffee Maker,Home,Northeast,C0063,58,Female,3,79.50,0.00,238.50
+IF-00660,2025-06-30,Summit Water Bottle,Outdoor,Northeast,C0228,62,Female,1,24.00,0.10,21.60
+IF-00661,2025-06-28,BrewMate Coffee Maker,Home,Northeast,C0271,20,Male,2,79.50,0.00,159.00
+IF-00662,2025-10-10,Pulse Smartwatch,Electronics,Southeast,C0120,22,Male,1,149.99,0.00,149.99
+IF-00663,2025-07-13,Cedar Desk Lamp,Home,Midwest,C0022,24,Male,1,42.00,0.05,39.90
+IF-00664,2025-10-05,BrewMate Coffee Maker,Home,Southeast,C0358,56,Male,1,79.50,0.00,79.50
+IF-00665,2025-05-22,Aurora Headphones,Electronics,West,C0092,62,Male,1,89.99,0.05,85.49
+IF-00666,2025-10-09,Summit Water Bottle,Outdoor,Southwest,C0393,45,Female,4,24.00,0.05,91.20
+IF-00667,2025-04-28,BrewMate Coffee Maker,Home,Northeast,C0201,35,Male,1,79.50,0.00,79.50
+IF-00668,2025-08-26,Summit Water Bottle,Outdoor,Southwest,C0318,19,Female,2,24.00,0.00,48.00
+IF-00669,2025-11-07,Pulse Smartwatch,Electronics,Southwest,C0009,50,Female,4,149.99,0.00,707.95
+IF-00670,2025-10-29,BrewMate Coffee Maker,Home,Northeast,C0362,74,Male,2,79.50,0.00,159.00
+IF-00671,2025-06-20,Pulse Smartwatch,Electronics,Northeast,C0281,60,Male,3,149.99,0.00,449.97
+IF-00672,2025-08-31,Aurora Headphones,Electronics,Southeast,C0125,65,Male,3,89.99,0.20,215.98
+IF-00673,2025-04-04,Aurora Headphones,Electronics,Northeast,C0222,43,Female,3,89.99,0.00,269.97
+IF-00674,2025-05-14,Cedar Desk Lamp,Home,Southeast,C0308,36,Male,1,42.00,0.00,42.00
+IF-00675,2025-07-14,Aurora Headphones,Electronics,Northeast,C0321,54,Non-binary,1,89.99,0.00,89.99
+IF-00676,2025-03-09,BrewMate Coffee Maker,Home,Southwest,C0166,66,Male,2,79.50,0.05,151.05
+IF-00677,2025-05-10,Cedar Desk Lamp,Home,West,C0152,27,Male,2,42.00,0.00,84.00
+IF-00678,2025-12-01,Cedar Desk Lamp,Home,West,C0190,57,Female,1,42.00,0.00,49.56
+IF-00679,2025-12-11,BrewMate Coffee Maker,Home,Midwest,C0363,22,Male,1,79.50,0.05,89.12
+IF-00680,2025-12-09,Summit Water Bottle,Outdoor,Northeast,C0371,58,Male,3,24.00,0.00,84.96
+IF-00681,2025-10-26,BrewMate Coffee Maker,Home,Northeast,C0053,39,Male,2,79.50,0.00,159.00
+IF-00682,2025-07-29,Aurora Headphones,Electronics,Midwest,C0070,47,Male,1,89.99,0.15,76.49
+IF-00683,2025-05-13,Aurora Headphones,Electronics,Midwest,C0132,56,Male,1,89.99,0.05,85.49
+IF-00684,2025-06-05,Aurora Headphones,Electronics,Northeast,C0173,34,Non-binary,1,89.99,0.05,85.49
+IF-00685,2025-04-21,Aurora Headphones,Electronics,Southeast,C0339,70,Non-binary,1,89.99,0.00,89.99
+IF-00686,2025-03-22,Trailblazer Backpack,Outdoor,Southwest,C0360,57,Female,3,64.95,0.00,194.85
+IF-00687,2025-07-10,Cedar Desk Lamp,Home,Southwest,C0308,62,Female,1,42.00,0.05,39.90
+IF-00688,2025-03-11,Pulse Smartwatch,Electronics,Southwest,C0020,71,Male,2,149.99,0.00,299.98
+IF-00689,2025-08-12,BrewMate Coffee Maker,Home,Midwest,C0327,55,Female,4,79.50,0.05,302.10
+IF-00690,2025-02-23,BrewMate Coffee Maker,Home,Southwest,C0312,22,Female,2,79.50,0.15,135.15
+IF-00691,2025-10-12,Trailblazer Backpack,Outdoor,Midwest,C0224,47,Male,2,64.95,0.00,129.90
+IF-00692,2025-03-06,BrewMate Coffee Maker,Home,Southwest,C0056,50,Female,2,79.50,0.00,159.00
+IF-00693,2025-02-15,Aurora Headphones,Electronics,Southeast,C0064,25,Female,1,89.99,0.05,85.49
+IF-00694,2025-11-30,Aurora Headphones,Electronics,Southeast,C0348,62,Male,1,89.99,0.10,95.57
+IF-00695,2025-03-05,Summit Water Bottle,Outdoor,Midwest,C0156,68,Male,3,24.00,0.00,72.00
+IF-00696,2025-08-21,Summit Water Bottle,Outdoor,Southeast,C0121,59,Female,2,24.00,0.00,48.00
+IF-00697,2025-10-22,BrewMate Coffee Maker,Home,Southwest,C0258,75,Female,1,79.50,0.00,79.50
+IF-00698,2025-02-01,Summit Water Bottle,Outdoor,Southeast,C0307,64,Female,1,24.00,0.00,24.00
+IF-00699,2025-02-18,Trailblazer Backpack,Outdoor,West,C0209,22,Female,3,64.95,0.00,194.85
+IF-00700,2025-09-15,Cedar Desk Lamp,Home,Midwest,C0333,55,Female,1,42.00,0.00,42.00
+IF-00701,2025-07-06,BrewMate Coffee Maker,Home,West,C0096,24,Male,1,79.50,0.10,71.55
+IF-00702,2025-11-28,Aurora Headphones,Electronics,West,C0036,59,Female,2,89.99,0.10,191.14
+IF-00703,2025-10-09,Trailblazer Backpack,Outdoor,Northeast,C0046,28,Female,3,64.95,0.00,194.85
+IF-00704,2025-05-06,BrewMate Coffee Maker,Home,Northeast,C0261,70,Female,1,79.50,0.00,79.50
+IF-00705,2025-07-20,Pulse Smartwatch,Electronics,Southwest,C0363,62,Male,2,149.99,0.00,299.98
+IF-00706,2025-12-20,Summit Water Bottle,Outdoor,Northeast,C0035,54,Male,1,24.00,0.10,25.49
+IF-00707,2025-11-27,Summit Water Bottle,Outdoor,Southeast,C0370,71,Female,1,24.00,0.10,25.49
+IF-00708,2025-07-09,Cedar Desk Lamp,Home,Southwest,C0159,59,Female,1,42.00,0.00,42.00
+IF-00709,2025-04-05,BrewMate Coffee Maker,Home,West,C0213,54,Female,1,79.50,0.10,71.55
+IF-00710,2025-07-07,Pulse Smartwatch,Electronics,Southeast,C0057,34,Male,1,149.99,0.00,149.99
+IF-00711,2025-06-24,Summit Water Bottle,Outdoor,Southeast,C0020,52,Male,4,24.00,0.00,96.00
+IF-00712,2025-11-03,Trailblazer Backpack,Outdoor,Northeast,C0041,74,Female,1,64.95,0.00,76.64
+IF-00713,2025-11-22,Aurora Headphones,Electronics,Midwest,C0290,44,Male,4,89.99,0.00,424.75
+IF-00714,2025-10-18,Trailblazer Backpack,Outdoor,Northeast,C0101,52,Female,3,64.95,0.05,185.11
+IF-00715,2025-12-15,BrewMate Coffee Maker,Home,Midwest,C0020,67,Female,2,79.50,0.00,187.62
+IF-00716,2025-11-22,BrewMate Coffee Maker,Home,Northeast,C0216,58,Female,1,79.50,0.00,93.81
+IF-00717,2025-10-08,Pulse Smartwatch,Electronics,West,C0359,41,Female,1,149.99,0.00,149.99
+IF-00718,2025-06-15,Trailblazer Backpack,Outdoor,Midwest,C0139,20,Male,2,64.95,0.00,129.90
+IF-00719,2025-06-13,BrewMate Coffee Maker,Home,Southeast,C0123,40,Female,1,79.50,0.00,79.50
+IF-00720,2025-10-10,Summit Water Bottle,Outdoor,Northeast,C0329,69,Female,2,24.00,0.00,48.00
+IF-00721,2025-06-13,BrewMate Coffee Maker,Home,Southeast,C0359,31,Female,1,79.50,0.00,79.50
+IF-00722,2025-07-20,Cedar Desk Lamp,Home,Southeast,C0044,56,Female,1,42.00,0.00,42.00
+IF-00723,2025-04-03,Cedar Desk Lamp,Home,Midwest,C0106,51,Female,1,42.00,0.05,39.90
+IF-00724,2025-08-20,Aurora Headphones,Electronics,Midwest,C0248,48,Non-binary,2,89.99,0.05,170.98
+IF-00725,2025-01-21,Trailblazer Backpack,Outdoor,Northeast,C0364,26,Male,1,64.95,0.05,61.70
+IF-00726,2025-03-02,Cedar Desk Lamp,Home,Southwest,C0004,40,Female,1,42.00,0.00,42.00
+IF-00727,2025-01-28,Aurora Headphones,Electronics,Southwest,C0063,37,Male,1,89.99,0.05,85.49
+IF-00728,2025-05-29,Aurora Headphones,Electronics,Midwest,C0141,20,Female,2,89.99,0.00,179.98
+IF-00729,2025-05-10,Pulse Smartwatch,Electronics,Southeast,C0144,50,Male,2,149.99,0.10,269.98
+IF-00730,2025-10-27,Pulse Smartwatch,Electronics,Midwest,C0036,28,Male,1,149.99,0.05,142.49
+IF-00731,2025-03-22,Summit Water Bottle,Outdoor,West,C0383,46,Male,1,24.00,0.00,24.00
+IF-00732,2025-11-13,Trailblazer Backpack,Outdoor,Southwest,C0127,42,Male,2,64.95,0.00,153.28
+IF-00733,2025-07-03,Cedar Desk Lamp,Home,Midwest,C0360,75,Male,1,42.00,0.00,42.00
+IF-00734,2025-12-08,Aurora Headphones,Electronics,Southeast,C0192,71,Female,2,89.99,0.00,212.38
+IF-00735,2025-12-12,Aurora Headphones,Electronics,Southwest,C0122,23,Male,2,89.99,0.05,201.76
+IF-00736,2025-04-27,Pulse Smartwatch,Electronics,Midwest,C0136,28,Male,1,149.99,0.10,134.99
+IF-00737,2025-08-30,BrewMate Coffee Maker,Home,Northeast,C0248,22,Male,1,79.50,0.00,79.50
+IF-00738,2025-11-28,Aurora Headphones,Electronics,Northeast,C0354,21,Female,2,89.99,0.10,191.14
+IF-00739,2025-11-17,Cedar Desk Lamp,Home,Midwest,C0028,42,Male,1,42.00,0.00,49.56
+IF-00740,2025-01-23,Trailblazer Backpack,Outdoor,Northeast,C0273,59,Male,1,64.95,0.10,58.46
+IF-00741,2025-03-14,Pulse Smartwatch,Electronics,Midwest,C0328,66,Female,1,149.99,0.00,149.99
+IF-00742,2025-05-01,Summit Water Bottle,Outdoor,Southwest,C0183,41,Female,3,24.00,0.05,68.40
+IF-00743,2025-06-03,Pulse Smartwatch,Electronics,West,C0383,25,Female,1,149.99,0.05,142.49
+IF-00744,2025-05-27,Cedar Desk Lamp,Home,Northeast,C0310,72,Female,3,42.00,0.05,119.70
+IF-00745,2025-04-12,Cedar Desk Lamp,Home,Southwest,C0008,20,Male,1,42.00,0.05,39.90
+IF-00746,2025-03-05,Cedar Desk Lamp,Home,Southwest,C0285,24,Female,1,42.00,0.00,42.00
+IF-00747,2025-10-28,Summit Water Bottle,Outdoor,West,C0214,21,Non-binary,2,24.00,0.10,43.20
+IF-00748,2025-01-07,BrewMate Coffee Maker,Home,Midwest,C0307,61,Male,1,79.50,0.00,79.50
+IF-00749,2025-01-08,Trailblazer Backpack,Outdoor,Midwest,C0093,63,Male,1,64.95,0.00,64.95
+IF-00750,2025-07-16,BrewMate Coffee Maker,Home,Midwest,C0026,25,Male,1,79.50,0.05,75.52
+IF-00751,2025-08-20,Aurora Headphones,Electronics,Southeast,C0299,38,Male,1,89.99,0.05,85.49
+IF-00752,2025-02-27,Summit Water Bottle,Outdoor,Midwest,C0397,22,Male,1,24.00,0.00,24.00
+IF-00753,2025-01-31,BrewMate Coffee Maker,Home,Northeast,C0361,35,Female,1,79.50,0.05,75.52
+IF-00754,2025-11-15,Cedar Desk Lamp,Home,Southeast,C0314,50,Male,1,42.00,0.10,44.60
+IF-00755,2025-10-03,Pulse Smartwatch,Electronics,Southeast,C0003,59,Female,1,149.99,0.10,134.99
+IF-00756,2025-03-17,Cedar Desk Lamp,Home,Northeast,C0225,66,Female,1,42.00,0.10,37.80
+IF-00757,2025-09-17,Summit Water Bottle,Outdoor,Southwest,C0122,71,Female,1,24.00,0.05,22.80
+IF-00758,2025-08-06,Pulse Smartwatch,Electronics,West,C0208,49,Male,1,149.99,0.00,149.99
+IF-00759,2025-10-18,Aurora Headphones,Electronics,Southwest,C0330,63,Male,1,89.99,0.00,89.99
+IF-00760,2025-03-14,Aurora Headphones,Electronics,Southeast,C0095,72,Female,1,89.99,0.00,89.99
+IF-00761,2025-07-17,Cedar Desk Lamp,Home,Northeast,C0061,52,Female,2,42.00,0.00,84.00
+IF-00762,2025-09-18,Aurora Headphones,Electronics,Midwest,C0140,73,Female,3,89.99,0.10,242.97
+IF-00763,2025-10-07,Summit Water Bottle,Outdoor,Northeast,C0146,35,Female,3,24.00,0.00,72.00
+IF-00764,2025-12-08,BrewMate Coffee Maker,Home,Northeast,C0355,19,Male,1,79.50,0.10,84.43
+IF-00765,2025-08-08,Pulse Smartwatch,Electronics,Southeast,C0145,67,Female,3,149.99,0.00,449.97
+IF-00766,2025-05-17,Pulse Smartwatch,Electronics,Southeast,C0025,75,Male,4,149.99,0.05,569.96
+IF-00767,2025-01-10,Pulse Smartwatch,Electronics,West,C0282,59,Male,3,149.99,0.00,449.97
+IF-00768,2025-12-28,Trailblazer Backpack,Outdoor,West,C0243,48,Female,1,64.95,0.10,68.98
+IF-00769,2025-08-16,Pulse Smartwatch,Electronics,Midwest,C0108,73,Male,2,149.99,0.00,299.98
+IF-00770,2025-11-01,Pulse Smartwatch,Electronics,Southeast,C0022,37,Female,2,149.99,0.00,353.98
+IF-00771,2025-11-20,Pulse Smartwatch,Electronics,Northeast,C0047,71,Male,1,149.99,0.10,159.29
+IF-00772,2025-12-18,Trailblazer Backpack,Outdoor,Southeast,C0382,60,Male,2,64.95,0.15,130.29
+IF-00773,2025-07-09,Trailblazer Backpack,Outdoor,Southeast,C0341,75,Male,2,64.95,0.00,129.90
+IF-00774,2025-07-14,Aurora Headphones,Electronics,Southwest,C0233,64,Female,1,89.99,0.10,80.99
+IF-00775,2025-12-10,Aurora Headphones,Electronics,Southeast,C0046,26,Male,1,89.99,0.00,106.19
+IF-00776,2025-06-12,Aurora Headphones,Electronics,Southwest,C0066,51,Male,3,89.99,0.05,256.47
+IF-00777,2025-06-12,BrewMate Coffee Maker,Home,Northeast,C0141,54,Male,4,79.50,0.00,318.00
+IF-00778,2025-07-01,Trailblazer Backpack,Outdoor,West,C0212,57,Female,1,64.95,0.00,64.95
+IF-00779,2025-07-18,Summit Water Bottle,Outdoor,West,C0338,43,Female,1,24.00,0.00,24.00
+IF-00780,2025-05-06,Summit Water Bottle,Outdoor,Southeast,C0082,26,Male,2,24.00,0.00,48.00
+IF-00781,2025-01-31,Pulse Smartwatch,Electronics,West,C0238,30,Male,3,149.99,0.00,449.97
+IF-00782,2025-02-13,Pulse Smartwatch,Electronics,Southeast,C0357,63,Male,2,149.99,0.05,284.98
+IF-00783,2025-10-26,Aurora Headphones,Electronics,Southwest,C0082,40,Female,1,89.99,0.00,89.99
+IF-00784,2025-11-18,Summit Water Bottle,Outdoor,Southeast,C0242,21,Female,1,24.00,0.05,26.90
+IF-00785,2025-11-04,Aurora Headphones,Electronics,Northeast,C0272,32,Female,4,89.99,0.10,382.28
+IF-00786,2025-11-05,BrewMate Coffee Maker,Home,Southwest,C0187,57,Male,1,79.50,0.00,93.81
+IF-00787,2025-08-18,BrewMate Coffee Maker,Home,Midwest,C0029,70,Female,1,79.50,0.00,79.50
+IF-00788,2025-08-29,Trailblazer Backpack,Outdoor,Southwest,C0116,25,Female,1,64.95,0.00,64.95
+IF-00789,2025-07-26,BrewMate Coffee Maker,Home,Northeast,C0087,67,Female,4,79.50,0.00,318.00
+IF-00790,2025-06-03,Pulse Smartwatch,Electronics,Midwest,C0055,57,Male,1,149.99,0.00,149.99
+IF-00791,2025-04-13,Summit Water Bottle,Outdoor,Northeast,C0014,31,Female,1,24.00,0.00,24.00
+IF-00792,2025-02-05,Pulse Smartwatch,Electronics,Southwest,C0342,19,Female,1,149.99,0.15,127.49
+IF-00793,2025-07-19,Summit Water Bottle,Outdoor,Southwest,C0279,32,Male,3,24.00,0.00,72.00
+IF-00794,2025-08-09,BrewMate Coffee Maker,Home,Southeast,C0377,61,Male,3,79.50,0.00,238.50
+IF-00795,2025-06-17,Summit Water Bottle,Outdoor,Northeast,C0066,25,Male,3,24.00,0.00,72.00
+IF-00796,2025-08-28,Pulse Smartwatch,Electronics,Midwest,C0296,51,Female,1,149.99,0.05,142.49
+IF-00797,2025-06-29,Cedar Desk Lamp,Home,Southwest,C0259,69,Female,1,42.00,0.15,35.70
+IF-00798,2025-09-06,Trailblazer Backpack,Outdoor,Midwest,C0127,29,Female,3,64.95,0.15,165.62
+IF-00799,2025-04-25,Trailblazer Backpack,Outdoor,Midwest,C0162,46,Female,1,64.95,0.00,64.95
+IF-00800,2025-07-23,Aurora Headphones,Electronics,Midwest,C0052,50,Female,1,89.99,0.10,80.99
+IF-00801,2025-02-05,Pulse Smartwatch,Electronics,Midwest,C0147,69,Non-binary,1,149.99,0.00,149.99
+IF-00802,2025-05-28,Aurora Headphones,Electronics,West,C0345,19,Male,1,89.99,0.00,89.99
+IF-00803,2025-11-19,Trailblazer Backpack,Outdoor,Southeast,C0163,25,Female,2,64.95,0.05,145.62
+IF-00804,2025-12-16,Pulse Smartwatch,Electronics,Northeast,C0197,48,Non-binary,2,149.99,0.00,353.98
+IF-00805,2025-10-28,Trailblazer Backpack,Outdoor,Southeast,C0100,45,Female,4,64.95,0.10,233.82
+IF-00806,2025-01-17,Cedar Desk Lamp,Home,Southeast,C0094,21,Female,1,42.00,0.15,35.70
+IF-00807,2025-05-28,Aurora Headphones,Electronics,West,C0106,66,Male,1,89.99,0.00,89.99
+IF-00808,2025-06-19,BrewMate Coffee Maker,Home,Southeast,C0236,36,Male,2,79.50,0.20,127.20
+IF-00809,2025-08-24,Cedar Desk Lamp,Home,West,C0158,29,Male,4,42.00,0.00,168.00
+IF-00810,2025-04-17,Cedar Desk Lamp,Home,Northeast,C0184,51,Male,1,42.00,0.10,37.80
+IF-00811,2025-04-03,Trailblazer Backpack,Outdoor,Southwest,C0289,42,Female,2,64.95,0.10,116.91
+IF-00812,2025-04-27,Cedar Desk Lamp,Home,Southwest,C0300,64,Male,2,42.00,0.10,75.60
+IF-00813,2025-12-20,Aurora Headphones,Electronics,Southwest,C0149,75,Male,1,89.99,0.00,106.19
+IF-00814,2025-03-01,Trailblazer Backpack,Outdoor,Northeast,C0342,54,Male,1,64.95,0.00,64.95
+IF-00815,2025-09-07,Summit Water Bottle,Outdoor,Southeast,C0213,27,Male,3,24.00,0.00,72.00
+IF-00816,2025-08-26,Summit Water Bottle,Outdoor,Southwest,C0155,64,Female,2,24.00,0.00,48.00
+IF-00817,2025-01-18,BrewMate Coffee Maker,Home,West,C0177,40,Male,4,79.50,0.05,302.10
+IF-00818,2025-01-25,Trailblazer Backpack,Outdoor,Midwest,C0398,57,Male,3,64.95,0.20,155.88
+IF-00819,2025-04-13,Trailblazer Backpack,Outdoor,Midwest,C0269,35,Male,3,64.95,0.00,194.85
+IF-00820,2025-06-19,BrewMate Coffee Maker,Home,Midwest,C0077,29,Female,3,79.50,0.00,238.50
+IF-00821,2025-09-28,Pulse Smartwatch,Electronics,Midwest,C0354,25,Male,2,149.99,0.10,269.98
+IF-00822,2025-07-04,BrewMate Coffee Maker,Home,Southeast,C0011,74,Female,1,79.50,0.00,79.50
+IF-00823,2025-12-26,BrewMate Coffee Maker,Home,Southeast,C0006,52,Female,1,79.50,0.15,79.74
+IF-00824,2025-05-31,Aurora Headphones,Electronics,Northeast,C0231,30,Male,1,89.99,0.00,89.99
+IF-00825,2025-08-17,Cedar Desk Lamp,Home,Midwest,C0193,71,Male,2,42.00,0.15,71.40
+IF-00826,2025-03-27,BrewMate Coffee Maker,Home,Southeast,C0119,69,Male,2,79.50,0.15,135.15
+IF-00827,2025-01-07,Pulse Smartwatch,Electronics,Midwest,C0233,21,Female,1,149.99,0.00,149.99
+IF-00828,2025-08-23,Trailblazer Backpack,Outdoor,West,C0193,19,Male,1,64.95,0.10,58.46
+IF-00829,2025-05-10,Aurora Headphones,Electronics,Southeast,C0340,39,Female,1,89.99,0.00,89.99
+IF-00830,2025-06-26,Aurora Headphones,Electronics,Southeast,C0178,68,Female,2,89.99,0.10,161.98
+IF-00831,2025-10-08,Trailblazer Backpack,Outdoor,West,C0315,18,Male,1,64.95,0.10,58.46
+IF-00832,2025-05-17,Pulse Smartwatch,Electronics,Southwest,C0324,26,Male,2,149.99,0.00,299.98
+IF-00833,2025-04-28,BrewMate Coffee Maker,Home,Southeast,C0190,20,Female,2,79.50,0.00,159.00
+IF-00834,2025-09-09,Cedar Desk Lamp,Home,Southeast,C0058,41,Female,2,42.00,0.00,84.00
+IF-00835,2025-06-28,BrewMate Coffee Maker,Home,West,C0312,40,Male,1,79.50,0.00,79.50
+IF-00836,2025-06-25,BrewMate Coffee Maker,Home,Southeast,C0119,67,Male,1,79.50,0.00,79.50
+IF-00837,2025-02-07,Trailblazer Backpack,Outdoor,Midwest,C0085,35,Female,3,64.95,0.05,185.11
+IF-00838,2025-07-01,Summit Water Bottle,Outdoor,Southwest,C0310,71,Female,1,24.00,0.00,24.00
+IF-00839,2025-01-19,Cedar Desk Lamp,Home,Northeast,C0222,29,Female,1,42.00,0.10,37.80
+IF-00840,2025-06-15,Pulse Smartwatch,Electronics,Southeast,C0288,68,Male,1,149.99,0.05,142.49
+IF-00841,2025-05-18,Summit Water Bottle,Outdoor,Southeast,C0157,56,Female,3,24.00,0.10,64.80
+IF-00842,2025-10-05,Cedar Desk Lamp,Home,Southeast,C0189,71,Male,1,42.00,0.00,42.00
+IF-00843,2025-01-29,Summit Water Bottle,Outdoor,Midwest,C0336,63,Female,1,24.00,0.00,24.00
+IF-00844,2025-07-27,Pulse Smartwatch,Electronics,Southeast,C0264,45,Female,2,149.99,0.15,254.98
+IF-00845,2025-10-23,Aurora Headphones,Electronics,Southwest,C0125,56,Female,4,89.99,0.15,305.97
+IF-00846,2025-06-21,Aurora Headphones,Electronics,Midwest,C0389,48,Female,1,89.99,0.10,80.99
+IF-00847,2025-03-07,Trailblazer Backpack,Outdoor,Midwest,C0348,40,Male,1,64.95,0.00,64.95
+IF-00848,2025-07-05,Trailblazer Backpack,Outdoor,Northeast,C0366,39,Female,2,64.95,0.00,129.90
+IF-00849,2025-11-26,Aurora Headphones,Electronics,Northeast,C0034,52,Male,3,89.99,0.15,270.78
+IF-00850,2025-02-05,Pulse Smartwatch,Electronics,West,C0289,36,Male,1,149.99,0.00,149.99
+IF-00851,2025-04-15,Trailblazer Backpack,Outdoor,Northeast,C0056,61,Male,2,64.95,0.00,129.90
+IF-00852,2025-02-28,Summit Water Bottle,Outdoor,Southeast,C0233,53,Female,1,24.00,0.10,21.60
+IF-00853,2025-05-01,Trailblazer Backpack,Outdoor,Southeast,C0190,41,Female,1,64.95,0.00,64.95
+IF-00854,2025-07-25,Cedar Desk Lamp,Home,Southwest,C0268,29,Female,3,42.00,0.00,126.00
+IF-00855,2025-03-27,Aurora Headphones,Electronics,Southeast,C0356,54,Female,2,89.99,0.05,170.98
+IF-00856,2025-11-09,Summit Water Bottle,Outdoor,West,C0032,26,Male,1,24.00,0.05,26.90
+IF-00857,2025-08-11,Aurora Headphones,Electronics,West,C0335,68,Female,1,89.99,0.00,89.99
+IF-00858,2025-08-07,Pulse Smartwatch,Electronics,Southeast,C0078,75,Female,1,149.99,0.05,142.49
+IF-00859,2025-02-15,Trailblazer Backpack,Outdoor,Southeast,C0066,73,Female,2,64.95,0.15,110.42
+IF-00860,2025-04-09,Trailblazer Backpack,Outdoor,West,C0044,48,Male,1,64.95,0.00,64.95
+IF-00861,2025-06-09,Aurora Headphones,Electronics,Southeast,C0112,47,Male,2,89.99,0.05,170.98
+IF-00862,2025-01-14,Cedar Desk Lamp,Home,Northeast,C0158,18,Female,3,42.00,0.00,126.00
+IF-00863,2025-11-10,Cedar Desk Lamp,Home,Southeast,C0376,73,Male,1,42.00,0.00,49.56
+IF-00864,2025-01-16,Cedar Desk Lamp,Home,West,C0042,56,Male,1,42.00,0.05,39.90
+IF-00865,2025-09-06,Trailblazer Backpack,Outdoor,Northeast,C0024,55,Male,2,64.95,0.15,110.42
+IF-00866,2025-07-20,BrewMate Coffee Maker,Home,Midwest,C0020,71,Female,3,79.50,0.05,226.57
+IF-00867,2025-05-19,Aurora Headphones,Electronics,Southwest,C0079,46,Male,3,89.99,0.05,256.47
+IF-00868,2025-11-10,BrewMate Coffee Maker,Home,Southwest,C0063,19,Male,1,79.50,0.15,79.74
+IF-00869,2025-10-08,Summit Water Bottle,Outdoor,Midwest,C0338,34,Female,2,24.00,0.10,43.20
+IF-00870,2025-08-05,Summit Water Bottle,Outdoor,Midwest,C0166,64,Male,1,24.00,0.05,22.80
+IF-00871,2025-11-25,Summit Water Bottle,Outdoor,Midwest,C0243,59,Female,1,24.00,0.10,25.49
+IF-00872,2025-08-28,Summit Water Bottle,Outdoor,Midwest,C0384,65,Male,1,24.00,0.10,21.60
+IF-00873,2025-08-16,Summit Water Bottle,Outdoor,Southeast,C0248,37,Male,2,24.00,0.00,48.00
+IF-00874,2025-11-20,Trailblazer Backpack,Outdoor,Northeast,C0257,49,Male,3,64.95,0.00,229.92
+IF-00875,2025-07-16,Aurora Headphones,Electronics,Midwest,C0213,26,Female,1,89.99,0.10,80.99
+IF-00876,2025-12-12,Summit Water Bottle,Outdoor,Midwest,C0124,67,Male,2,24.00,0.00,56.64
+IF-00877,2025-03-22,Aurora Headphones,Electronics,Southwest,C0306,40,Female,2,89.99,0.10,161.98
+IF-00878,2025-07-25,BrewMate Coffee Maker,Home,Northeast,C0096,42,Non-binary,2,79.50,0.05,151.05
+IF-00879,2025-05-20,Trailblazer Backpack,Outdoor,Midwest,C0397,34,Female,1,64.95,0.00,64.95
+IF-00880,2025-09-07,Summit Water Bottle,Outdoor,Northeast,C0106,53,Non-binary,1,24.00,0.10,21.60
+IF-00881,2025-10-31,Aurora Headphones,Electronics,Northeast,C0331,25,Female,1,89.99,0.05,85.49
+IF-00882,2025-07-05,Cedar Desk Lamp,Home,Southwest,C0228,48,Female,1,42.00,0.20,33.60
+IF-00883,2025-12-03,Summit Water Bottle,Outdoor,Southeast,C0034,25,Female,1,24.00,0.10,25.49
+IF-00884,2025-10-18,Trailblazer Backpack,Outdoor,Northeast,C0255,55,Female,1,64.95,0.00,64.95
+IF-00885,2025-10-27,Pulse Smartwatch,Electronics,West,C0030,32,Female,1,149.99,0.00,149.99
+IF-00886,2025-07-29,Pulse Smartwatch,Electronics,West,C0146,73,Male,1,149.99,0.10,134.99
+IF-00887,2025-10-11,Pulse Smartwatch,Electronics,Midwest,C0290,48,Female,1,149.99,0.05,142.49
+IF-00888,2025-03-06,Aurora Headphones,Electronics,Southeast,C0027,25,Female,1,89.99,0.05,85.49
+IF-00889,2025-03-23,Summit Water Bottle,Outdoor,Southeast,C0178,29,Female,2,24.00,0.00,48.00
+IF-00890,2025-03-22,Trailblazer Backpack,Outdoor,Southwest,C0049,69,Female,1,64.95,0.15,55.21
+IF-00891,2025-04-18,Cedar Desk Lamp,Home,Midwest,C0131,68,Female,1,42.00,0.15,35.70
+IF-00892,2025-03-02,Summit Water Bottle,Outdoor,Northeast,C0051,24,Female,1,24.00,0.20,19.20
+IF-00893,2025-09-29,Summit Water Bottle,Outdoor,Southeast,C0245,28,Male,3,24.00,0.00,72.00
+IF-00894,2025-09-21,Cedar Desk Lamp,Home,Northeast,C0174,51,Female,2,42.00,0.00,84.00
+IF-00895,2025-11-22,BrewMate Coffee Maker,Home,Midwest,C0319,62,Female,2,79.50,0.00,187.62
+IF-00896,2025-12-06,Aurora Headphones,Electronics,Southeast,C0051,64,Male,1,89.99,0.00,106.19
+IF-00897,2025-04-06,Cedar Desk Lamp,Home,Northeast,C0325,49,Non-binary,2,42.00,0.00,84.00
+IF-00898,2025-02-12,Summit Water Bottle,Outdoor,West,C0278,70,Female,1,24.00,0.00,24.00
+IF-00899,2025-09-14,BrewMate Coffee Maker,Home,Midwest,C0180,58,Female,2,79.50,0.20,127.20
+IF-00900,2025-12-14,Summit Water Bottle,Outdoor,Southwest,C0198,52,Female,1,24.00,0.00,28.32
+IF-00901,2025-04-06,Aurora Headphones,Electronics,Midwest,C0327,35,Female,4,89.99,0.00,359.96
+IF-00902,2025-02-28,Aurora Headphones,Electronics,Midwest,C0117,74,Male,1,89.99,0.15,76.49
+IF-00903,2025-02-07,Pulse Smartwatch,Electronics,West,C0246,56,Male,4,149.99,0.05,569.96
+IF-00904,2025-07-24,Trailblazer Backpack,Outdoor,Northeast,C0004,67,Female,3,64.95,0.15,165.62
+IF-00905,2025-08-03,Cedar Desk Lamp,Home,West,C0017,70,Female,3,42.00,0.00,126.00
+IF-00906,2025-11-24,Aurora Headphones,Electronics,West,C0093,70,Female,1,89.99,0.15,90.26
+IF-00907,2025-06-29,Trailblazer Backpack,Outdoor,Northeast,C0180,25,Female,1,64.95,0.00,64.95
+IF-00908,2025-12-16,Pulse Smartwatch,Electronics,West,C0104,21,Male,2,149.99,0.00,353.98
+IF-00909,2025-08-05,BrewMate Coffee Maker,Home,Northeast,C0064,59,Female,1,79.50,0.20,63.60
+IF-00910,2025-06-14,Cedar Desk Lamp,Home,Southeast,C0232,32,Female,1,42.00,0.05,39.90
+IF-00911,2025-12-16,Summit Water Bottle,Outdoor,Southeast,C0338,40,Female,2,24.00,0.10,50.98
+IF-00912,2025-07-12,Summit Water Bottle,Outdoor,Southwest,C0125,26,Male,1,24.00,0.05,22.80
+IF-00913,2025-06-25,Aurora Headphones,Electronics,West,C0214,66,Female,1,89.99,0.10,80.99
+IF-00914,2025-04-23,Pulse Smartwatch,Electronics,Southeast,C0097,55,Male,2,149.99,0.00,299.98
+IF-00915,2025-06-01,BrewMate Coffee Maker,Home,Northeast,C0281,40,Female,2,79.50,0.00,159.00
+IF-00916,2025-06-14,Cedar Desk Lamp,Home,Southwest,C0067,19,Female,2,42.00,0.05,79.80
+IF-00917,2025-03-28,Summit Water Bottle,Outdoor,West,C0222,73,Male,1,24.00,0.10,21.60
+IF-00918,2025-06-21,Aurora Headphones,Electronics,Southeast,C0019,39,Male,1,89.99,0.00,89.99
+IF-00919,2025-03-03,Cedar Desk Lamp,Home,Southwest,C0256,65,Female,3,42.00,0.10,113.40
+IF-00920,2025-08-07,Cedar Desk Lamp,Home,Midwest,C0135,65,Female,1,42.00,0.10,37.80
+IF-00921,2025-08-19,Aurora Headphones,Electronics,Midwest,C0030,29,Male,3,89.99,0.05,256.47
+IF-00922,2025-04-07,Summit Water Bottle,Outdoor,West,C0129,31,Female,1,24.00,0.20,19.20
+IF-00923,2025-01-28,Pulse Smartwatch,Electronics,Southwest,C0140,28,Female,2,149.99,0.20,239.98
+IF-00924,2025-10-01,BrewMate Coffee Maker,Home,West,C0328,57,Female,2,79.50,0.00,159.00
+IF-00925,2025-02-04,Aurora Headphones,Electronics,Midwest,C0029,49,Female,1,89.99,0.00,89.99
+IF-00926,2025-11-16,Cedar Desk Lamp,Home,Midwest,C0277,34,Male,2,42.00,0.05,94.16
+IF-00927,2025-06-01,Summit Water Bottle,Outdoor,Midwest,C0114,42,Female,4,24.00,0.15,81.60
+IF-00928,2025-08-15,Cedar Desk Lamp,Home,Northeast,C0361,43,Male,2,42.00,0.10,75.60
+IF-00929,2025-03-17,Summit Water Bottle,Outdoor,Northeast,C0391,58,Male,2,24.00,0.00,48.00
+IF-00930,2025-05-29,Aurora Headphones,Electronics,Midwest,C0074,37,Female,1,89.99,0.00,89.99
+IF-00931,2025-08-06,Trailblazer Backpack,Outdoor,Midwest,C0085,41,Female,2,64.95,0.15,110.42
+IF-00932,2025-11-26,BrewMate Coffee Maker,Home,Northeast,C0380,75,Male,1,79.50,0.20,75.05
+IF-00933,2025-09-09,BrewMate Coffee Maker,Home,West,C0257,74,Male,4,79.50,0.00,318.00
+IF-00934,2025-12-06,Cedar Desk Lamp,Home,Southwest,C0163,58,Female,2,42.00,0.00,99.12
+IF-00935,2025-03-12,BrewMate Coffee Maker,Home,Northeast,C0346,31,Female,1,79.50,0.10,71.55
+IF-00936,2025-03-03,Cedar Desk Lamp,Home,Northeast,C0074,37,Non-binary,2,42.00,0.00,84.00
+IF-00937,2025-06-13,BrewMate Coffee Maker,Home,Southwest,C0388,64,Male,2,79.50,0.00,159.00
+IF-00938,2025-11-23,BrewMate Coffee Maker,Home,Southeast,C0033,42,Female,1,79.50,0.00,93.81
+IF-00939,2025-05-12,BrewMate Coffee Maker,Home,Northeast,C0161,39,Female,1,79.50,0.20,63.60
+IF-00940,2025-08-28,Summit Water Bottle,Outdoor,Northeast,C0083,31,Male,1,24.00,0.10,21.60
+IF-00941,2025-10-11,Cedar Desk Lamp,Home,Southwest,C0369,28,Male,3,42.00,0.00,126.00
+IF-00942,2025-10-03,Trailblazer Backpack,Outdoor,Southeast,C0183,26,Non-binary,1,64.95,0.05,61.70
+IF-00943,2025-08-26,Pulse Smartwatch,Electronics,Southeast,C0003,42,Female,1,149.99,0.10,134.99
+IF-00944,2025-03-25,Trailblazer Backpack,Outdoor,Southwest,C0234,55,Male,2,64.95,0.05,123.41
+IF-00945,2025-12-29,Trailblazer Backpack,Outdoor,Northeast,C0213,52,Female,1,64.95,0.15,65.14
+IF-00946,2025-02-23,Pulse Smartwatch,Electronics,Midwest,C0381,56,Male,1,149.99,0.05,142.49
+IF-00947,2025-02-08,Cedar Desk Lamp,Home,Northeast,C0085,30,Male,1,42.00,0.00,42.00
+IF-00948,2025-01-03,Cedar Desk Lamp,Home,West,C0018,75,Male,1,42.00,0.10,37.80
+IF-00949,2025-01-20,Pulse Smartwatch,Electronics,Northeast,C0333,21,Female,2,149.99,0.10,269.98
+IF-00950,2025-01-01,Pulse Smartwatch,Electronics,Southeast,C0386,61,Male,3,149.99,0.00,449.97
+IF-00951,2025-03-25,Summit Water Bottle,Outdoor,Southwest,C0269,36,Male,1,24.00,0.20,19.20
+IF-00952,2025-12-02,Summit Water Bottle,Outdoor,Northeast,C0092,31,Male,2,24.00,0.00,56.64
+IF-00953,2025-03-09,Summit Water Bottle,Outdoor,West,C0170,18,Female,3,24.00,0.00,72.00
+IF-00954,2025-07-10,Cedar Desk Lamp,Home,Southeast,C0078,40,Female,3,42.00,0.10,113.40
+IF-00955,2025-03-27,Aurora Headphones,Electronics,West,C0131,57,Female,1,89.99,0.00,89.99
+IF-00956,2025-06-24,BrewMate Coffee Maker,Home,Southeast,C0328,43,Female,3,79.50,0.10,214.65
+IF-00957,2025-10-10,Trailblazer Backpack,Outdoor,Midwest,C0179,35,Male,2,64.95,0.10,116.91
+IF-00958,2025-12-29,Aurora Headphones,Electronics,Southwest,C0185,67,Female,2,89.99,0.00,212.38
+IF-00959,2025-04-01,Trailblazer Backpack,Outdoor,Northeast,C0218,54,Female,3,64.95,0.00,194.85
+IF-00960,2025-03-29,BrewMate Coffee Maker,Home,Southwest,C0211,66,Female,2,79.50,0.05,151.05
+IF-00961,2025-05-07,BrewMate Coffee Maker,Home,Southeast,C0219,49,Female,2,79.50,0.05,151.05
+IF-00962,2025-08-17,Trailblazer Backpack,Outdoor,Northeast,C0179,62,Male,2,64.95,0.00,129.90
+IF-00963,2025-09-03,Summit Water Bottle,Outdoor,Northeast,C0271,47,Male,1,24.00,0.00,24.00
+IF-00964,2025-03-25,BrewMate Coffee Maker,Home,Southeast,C0394,26,Female,1,79.50,0.10,71.55
+IF-00965,2025-08-31,Trailblazer Backpack,Outdoor,Midwest,C0280,46,Female,2,64.95,0.00,129.90
+IF-00966,2025-02-09,Cedar Desk Lamp,Home,Northeast,C0135,58,Female,1,42.00,0.20,33.60
+IF-00967,2025-05-02,Aurora Headphones,Electronics,Midwest,C0325,37,Female,1,89.99,0.20,71.99
+IF-00968,2025-01-18,Pulse Smartwatch,Electronics,Midwest,C0310,55,Male,1,149.99,0.00,149.99
+IF-00969,2025-06-28,BrewMate Coffee Maker,Home,Southwest,C0378,29,Male,1,79.50,0.05,75.52
+IF-00970,2025-03-16,Trailblazer Backpack,Outdoor,Southeast,C0167,47,Male,1,64.95,0.05,61.70
+IF-00971,2025-10-29,Aurora Headphones,Electronics,West,C0131,18,Male,1,89.99,0.10,80.99
+IF-00972,2025-04-02,BrewMate Coffee Maker,Home,Northeast,C0313,75,Male,2,79.50,0.00,159.00
+IF-00973,2025-04-20,Summit Water Bottle,Outdoor,Southwest,C0289,69,Male,3,24.00,0.00,72.00
+IF-00974,2025-05-05,Pulse Smartwatch,Electronics,Southeast,C0208,70,Female,1,149.99,0.10,134.99
+IF-00975,2025-07-28,Trailblazer Backpack,Outdoor,Southeast,C0161,46,Female,2,64.95,0.15,110.42
+IF-00976,2025-04-26,Cedar Desk Lamp,Home,West,C0258,67,Female,2,42.00,0.00,84.00
+IF-00977,2025-11-24,Pulse Smartwatch,Electronics,Southeast,C0242,29,Male,1,149.99,0.00,176.99
+IF-00978,2025-12-24,Summit Water Bottle,Outdoor,Southeast,C0078,25,Female,1,24.00,0.00,28.32
+IF-00979,2025-08-26,Summit Water Bottle,Outdoor,Midwest,C0146,42,Male,1,24.00,0.00,24.00
+IF-00980,2025-01-22,BrewMate Coffee Maker,Home,Northeast,C0085,58,Female,4,79.50,0.00,318.00
+IF-00981,2025-10-22,Cedar Desk Lamp,Home,Southeast,C0358,45,Male,2,42.00,0.00,84.00
+IF-00982,2025-07-31,Pulse Smartwatch,Electronics,Midwest,C0078,75,Male,1,149.99,0.05,142.49
+IF-00983,2025-08-19,Trailblazer Backpack,Outdoor,Northeast,C0293,21,Female,1,64.95,0.10,58.46
+IF-00984,2025-05-16,Aurora Headphones,Electronics,Midwest,C0178,60,Male,1,89.99,0.05,85.49
+IF-00985,2025-02-11,Aurora Headphones,Electronics,Southeast,C0387,54,Male,1,89.99,0.05,85.49
+IF-00986,2025-10-19,BrewMate Coffee Maker,Home,Midwest,C0029,55,Female,1,79.50,0.00,79.50
+IF-00987,2025-07-30,BrewMate Coffee Maker,Home,Northeast,C0196,55,Female,2,79.50,0.00,159.00
+IF-00988,2025-11-10,Cedar Desk Lamp,Home,Midwest,C0111,72,Female,1,42.00,0.10,44.60
+IF-00989,2025-06-12,BrewMate Coffee Maker,Home,Southeast,C0332,31,Male,1,79.50,0.00,79.50
+IF-00990,2025-03-05,BrewMate Coffee Maker,Home,Southeast,C0151,38,Male,2,79.50,0.00,159.00
+IF-00991,2025-12-25,BrewMate Coffee Maker,Home,Southwest,C0198,40,Female,1,79.50,0.00,93.81
+IF-00992,2025-08-28,Cedar Desk Lamp,Home,Midwest,C0042,21,Female,2,42.00,0.10,75.60
+IF-00993,2025-05-01,Summit Water Bottle,Outdoor,Southeast,C0037,34,Female,1,24.00,0.10,21.60
+IF-00994,2025-02-06,Summit Water Bottle,Outdoor,Northeast,C0229,60,Female,3,24.00,0.00,72.00
+IF-00995,2025-01-12,Cedar Desk Lamp,Home,Northeast,C0090,64,Female,3,42.00,0.00,126.00
+IF-00996,2025-05-29,BrewMate Coffee Maker,Home,Southwest,C0003,49,Female,1,79.50,0.00,79.50
+IF-00997,2025-12-08,Pulse Smartwatch,Electronics,Southwest,C0370,35,Female,1,149.99,0.05,168.14
+IF-00998,2025-08-10,BrewMate Coffee Maker,Home,Southwest,C0214,74,Male,2,79.50,0.05,151.05
+IF-00999,2025-07-15,Trailblazer Backpack,Outdoor,West,C0157,37,Female,2,64.95,0.10,116.91
+IF-01000,2025-11-30,Pulse Smartwatch,Electronics,Southeast,C0351,45,Male,1,149.99,0.15,150.44
+IF-01001,2025-12-23,Summit Water Bottle,Outdoor,Southeast,C0165,37,Female,1,24.00,0.00,28.32
+IF-01002,2025-02-17,Pulse Smartwatch,Electronics,Southwest,C0351,51,Male,1,149.99,0.05,142.49
+IF-01003,2025-07-26,BrewMate Coffee Maker,Home,Southwest,C0347,50,Female,2,79.50,0.00,159.00
+IF-01004,2025-05-28,Summit Water Bottle,Outdoor,West,C0146,40,Male,1,24.00,0.05,22.80
+IF-01005,2025-07-24,Cedar Desk Lamp,Home,Northeast,C0098,39,Male,2,42.00,0.00,84.00
+IF-01006,2025-05-27,Cedar Desk Lamp,Home,Northeast,C0205,35,Male,2,42.00,0.00,84.00
+IF-01007,2025-03-12,Pulse Smartwatch,Electronics,Northeast,C0196,22,Male,1,149.99,0.00,149.99
+IF-01008,2025-11-20,Pulse Smartwatch,Electronics,Northeast,C0036,54,Male,1,149.99,0.00,176.99
+IF-01009,2025-03-24,Summit Water Bottle,Outdoor,Southwest,C0087,50,Female,1,24.00,0.05,22.80
+IF-01010,2025-10-08,BrewMate Coffee Maker,Home,Northeast,C0236,70,Female,1,79.50,0.00,79.50
+IF-01011,2025-10-28,Trailblazer Backpack,Outdoor,West,C0182,33,Male,3,64.95,0.15,165.62
+IF-01012,2025-08-02,Pulse Smartwatch,Electronics,Southwest,C0264,66,Male,1,149.99,0.10,134.99
+IF-01013,2025-02-16,Aurora Headphones,Electronics,Midwest,C0117,50,Female,2,89.99,0.00,179.98
+IF-01014,2025-11-17,Trailblazer Backpack,Outdoor,West,C0202,56,Male,1,64.95,0.00,76.64
+IF-01015,2025-04-12,Cedar Desk Lamp,Home,Southeast,C0219,61,Male,1,42.00,0.05,39.90
+IF-01016,2025-02-16,Pulse Smartwatch,Electronics,West,C0033,28,Female,1,149.99,0.00,149.99
+IF-01017,2025-10-17,Cedar Desk Lamp,Home,West,C0339,53,Female,2,42.00,0.05,79.80
+IF-01018,2025-12-22,Trailblazer Backpack,Outdoor,West,C0207,50,Male,1,64.95,0.00,76.64
+IF-01019,2025-10-08,Pulse Smartwatch,Electronics,West,C0258,20,Non-binary,1,149.99,0.00,149.99
+IF-01020,2025-05-26,Summit Water Bottle,Outdoor,Southwest,C0142,63,Male,1,24.00,0.00,24.00
+IF-01021,2025-10-21,Cedar Desk Lamp,Home,Northeast,C0319,65,Non-binary,3,42.00,0.00,126.00
+IF-01022,2025-01-14,BrewMate Coffee Maker,Home,Southeast,C0374,18,Male,2,79.50,0.05,151.05
+IF-01023,2025-10-15,Pulse Smartwatch,Electronics,West,C0004,23,Female,1,149.99,0.00,149.99
+IF-01024,2025-01-10,BrewMate Coffee Maker,Home,West,C0114,61,Male,1,79.50,0.15,67.58
+IF-01025,2025-05-09,Aurora Headphones,Electronics,Southwest,C0390,39,Female,1,89.99,0.05,85.49
+IF-01026,2025-08-14,Cedar Desk Lamp,Home,Southwest,C0197,44,Male,1,42.00,0.05,39.90
+IF-01027,2025-05-09,Cedar Desk Lamp,Home,Midwest,C0119,33,Female,2,42.00,0.05,79.80
+IF-01028,2025-09-01,Aurora Headphones,Electronics,West,C0347,29,Male,2,89.99,0.00,179.98
+IF-01029,2025-12-16,Cedar Desk Lamp,Home,West,C0353,25,Female,1,42.00,0.10,44.60
+IF-01030,2025-11-09,Trailblazer Backpack,Outdoor,Northeast,C0346,30,Male,2,64.95,0.00,153.28
+IF-01031,2025-09-01,Pulse Smartwatch,Electronics,Northeast,C0024,75,Male,2,149.99,0.20,239.98
+IF-01032,2025-10-31,Pulse Smartwatch,Electronics,Midwest,C0392,60,Female,1,149.99,0.15,127.49
+IF-01033,2025-03-04,Trailblazer Backpack,Outdoor,Northeast,C0193,41,Male,3,64.95,0.05,185.11
+IF-01034,2025-12-27,Cedar Desk Lamp,Home,West,C0041,41,Male,3,42.00,0.00,148.68
+IF-01035,2025-02-05,Cedar Desk Lamp,Home,West,C0316,60,Female,2,42.00,0.00,84.00
+IF-01036,2025-01-02,Cedar Desk Lamp,Home,Midwest,C0256,57,Male,2,42.00,0.00,84.00
+IF-01037,2025-05-04,Pulse Smartwatch,Electronics,Midwest,C0329,27,Male,1,149.99,0.10,134.99
+IF-01038,2025-11-11,Aurora Headphones,Electronics,Southwest,C0132,31,Male,2,89.99,0.00,212.38
+IF-01039,2025-05-18,Pulse Smartwatch,Electronics,Northeast,C0011,18,Male,4,149.99,0.05,569.96
+IF-01040,2025-05-27,Aurora Headphones,Electronics,Southeast,C0229,18,Female,4,89.99,0.20,287.97
+IF-01041,2025-09-06,Cedar Desk Lamp,Home,Southeast,C0051,42,Male,1,42.00,0.15,35.70
+IF-01042,2025-04-19,Summit Water Bottle,Outdoor,Southeast,C0380,39,Male,1,24.00,0.00,24.00
+IF-01043,2025-01-03,Trailblazer Backpack,Outdoor,West,C0045,40,Male,1,64.95,0.00,64.95
+IF-01044,2025-10-07,Trailblazer Backpack,Outdoor,Southwest,C0098,39,Female,1,64.95,0.00,64.95
+IF-01045,2025-02-08,BrewMate Coffee Maker,Home,Midwest,C0145,45,Male,2,79.50,0.05,151.05
+IF-01046,2025-03-27,Cedar Desk Lamp,Home,Midwest,C0263,66,Female,1,42.00,0.10,37.80
+IF-01047,2025-08-19,BrewMate Coffee Maker,Home,Southeast,C0336,33,Male,1,79.50,0.10,71.55
+IF-01048,2025-09-26,Summit Water Bottle,Outdoor,West,C0151,52,Female,1,24.00,0.00,24.00
+IF-01049,2025-02-15,BrewMate Coffee Maker,Home,West,C0077,42,Female,2,79.50,0.10,143.10
+IF-01050,2025-10-12,Aurora Headphones,Electronics,Southeast,C0234,58,Male,1,89.99,0.00,89.99
+IF-01051,2025-05-22,BrewMate Coffee Maker,Home,Midwest,C0385,51,Female,1,79.50,0.15,67.58
+IF-01052,2025-12-09,Summit Water Bottle,Outdoor,Southeast,C0179,47,Male,1,24.00,0.10,25.49
+IF-01053,2025-05-07,Trailblazer Backpack,Outdoor,Southeast,C0352,65,Female,2,64.95,0.15,110.42
+IF-01054,2025-07-15,Trailblazer Backpack,Outdoor,Midwest,C0249,38,Male,1,64.95,0.15,55.21
+IF-01055,2025-02-24,BrewMate Coffee Maker,Home,Midwest,C0396,22,Non-binary,1,79.50,0.05,75.52
+IF-01056,2025-12-07,Aurora Headphones,Electronics,Midwest,C0241,57,Male,1,89.99,0.00,106.19
+IF-01057,2025-06-26,Summit Water Bottle,Outdoor,Northeast,C0239,75,Female,1,24.00,0.05,22.80
+IF-01058,2025-08-02,Aurora Headphones,Electronics,Midwest,C0084,23,Male,1,89.99,0.00,89.99
+IF-01059,2025-04-16,Trailblazer Backpack,Outdoor,West,C0325,37,Female,2,64.95,0.05,123.41
+IF-01060,2025-01-22,Cedar Desk Lamp,Home,Southwest,C0233,34,Male,2,42.00,0.05,79.80
+IF-01061,2025-12-25,Trailblazer Backpack,Outdoor,Southeast,C0226,64,Male,3,64.95,0.10,206.93
+IF-01062,2025-04-15,Trailblazer Backpack,Outdoor,Southeast,C0232,39,Female,2,64.95,0.05,123.41
+IF-01063,2025-07-17,Summit Water Bottle,Outdoor,Midwest,C0167,59,Female,1,24.00,0.20,19.20
+IF-01064,2025-02-25,Aurora Headphones,Electronics,West,C0363,26,Male,1,89.99,0.05,85.49
+IF-01065,2025-04-08,BrewMate Coffee Maker,Home,Southeast,C0138,69,Female,2,79.50,0.10,143.10
+IF-01066,2025-08-11,Pulse Smartwatch,Electronics,Northeast,C0244,48,Female,1,149.99,0.00,149.99
+IF-01067,2025-12-24,BrewMate Coffee Maker,Home,Northeast,C0170,24,Male,4,79.50,0.10,337.72
+IF-01068,2025-08-04,Aurora Headphones,Electronics,Northeast,C0190,23,Male,1,89.99,0.00,89.99
+IF-01069,2025-01-22,BrewMate Coffee Maker,Home,Midwest,C0110,68,Male,1,79.50,0.00,79.50
+IF-01070,2025-04-26,Aurora Headphones,Electronics,West,C0037,70,Female,1,89.99,0.00,89.99
+IF-01071,2025-11-17,Cedar Desk Lamp,Home,Midwest,C0048,56,Male,1,42.00,0.00,49.56
+IF-01072,2025-02-22,BrewMate Coffee Maker,Home,West,C0221,58,Male,1,79.50,0.00,79.50
+IF-01073,2025-10-04,Summit Water Bottle,Outdoor,West,C0278,49,Male,1,24.00,0.10,21.60
+IF-01074,2025-09-09,Cedar Desk Lamp,Home,Southeast,C0368,43,Male,1,42.00,0.00,42.00
+IF-01075,2025-07-30,Summit Water Bottle,Outdoor,Southwest,C0376,71,Female,1,24.00,0.05,22.80
+IF-01076,2025-03-29,Summit Water Bottle,Outdoor,Northeast,C0348,49,Female,2,24.00,0.00,48.00
+IF-01077,2025-07-26,Aurora Headphones,Electronics,Southwest,C0178,30,Female,1,89.99,0.00,89.99
+IF-01078,2025-03-07,Aurora Headphones,Electronics,Northeast,C0074,67,Female,3,89.99,0.00,269.97
+IF-01079,2025-06-07,Aurora Headphones,Electronics,Southeast,C0136,55,Female,2,89.99,0.00,179.98
+IF-01080,2025-07-29,Trailblazer Backpack,Outdoor,Midwest,C0102,62,Male,1,64.95,0.00,64.95
+IF-01081,2025-10-29,Aurora Headphones,Electronics,Midwest,C0348,54,Male,1,89.99,0.15,76.49
+IF-01082,2025-04-03,Trailblazer Backpack,Outdoor,Southwest,C0067,72,Female,1,64.95,0.10,58.46
+IF-01083,2025-08-14,Trailblazer Backpack,Outdoor,West,C0200,42,Female,2,64.95,0.15,110.42
+IF-01084,2025-08-14,Cedar Desk Lamp,Home,Midwest,C0179,43,Male,1,42.00,0.10,37.80
+IF-01085,2025-11-21,Aurora Headphones,Electronics,Southwest,C0048,25,Male,1,89.99,0.05,100.88
+IF-01086,2025-10-06,Pulse Smartwatch,Electronics,Northeast,C0322,35,Male,2,149.99,0.00,299.98
+IF-01087,2025-10-24,Aurora Headphones,Electronics,West,C0195,18,Male,1,89.99,0.00,89.99
+IF-01088,2025-02-11,BrewMate Coffee Maker,Home,Northeast,C0285,30,Male,1,79.50,0.15,67.58
+IF-01089,2025-07-19,Cedar Desk Lamp,Home,Southeast,C0005,38,Female,1,42.00,0.00,42.00
+IF-01090,2025-08-29,Cedar Desk Lamp,Home,Southwest,C0073,46,Male,1,42.00,0.05,39.90
+IF-01091,2025-03-15,Cedar Desk Lamp,Home,Southwest,C0247,20,Female,3,42.00,0.00,126.00
+IF-01092,2025-05-28,Summit Water Bottle,Outdoor,Southwest,C0153,20,Non-binary,1,24.00,0.00,24.00
+IF-01093,2025-03-15,Trailblazer Backpack,Outdoor,Southeast,C0006,29,Female,1,64.95,0.10,58.46
+IF-01094,2025-07-04,Trailblazer Backpack,Outdoor,Midwest,C0310,27,Female,1,64.95,0.05,61.70
+IF-01095,2025-10-26,Summit Water Bottle,Outdoor,Southwest,C0232,56,Female,3,24.00,0.00,72.00
+IF-01096,2025-04-30,Trailblazer Backpack,Outdoor,Southeast,C0042,37,Female,1,64.95,0.00,64.95
+IF-01097,2025-01-25,Trailblazer Backpack,Outdoor,Midwest,C0391,21,Non-binary,2,64.95,0.00,129.90
+IF-01098,2025-11-03,Trailblazer Backpack,Outdoor,Northeast,C0121,62,Male,4,64.95,0.00,306.56
+IF-01099,2025-11-10,Aurora Headphones,Electronics,Southwest,C0221,65,Male,2,89.99,0.00,212.38
+IF-01100,2025-08-16,Pulse Smartwatch,Electronics,Southeast,C0193,43,Female,2,149.99,0.10,269.98
+IF-01101,2025-12-07,Summit Water Bottle,Outdoor,Midwest,C0023,27,Female,2,24.00,0.00,56.64
+IF-01102,2025-08-31,Pulse Smartwatch,Electronics,West,C0346,41,Male,2,149.99,0.00,299.98
+IF-01103,2025-07-20,Summit Water Bottle,Outdoor,Northeast,C0219,37,Female,1,24.00,0.05,22.80
+IF-01104,2025-07-17,Aurora Headphones,Electronics,Southeast,C0390,59,Female,1,89.99,0.00,89.99
+IF-01105,2025-11-14,Pulse Smartwatch,Electronics,Northeast,C0352,47,Male,3,149.99,0.10,477.87
+IF-01106,2025-11-23,Summit Water Bottle,Outdoor,Southeast,C0322,61,Male,3,24.00,0.20,67.97
+IF-01107,2025-08-04,Cedar Desk Lamp,Home,Midwest,C0224,51,Female,1,42.00,0.00,42.00
+IF-01108,2025-12-23,Trailblazer Backpack,Outdoor,Southeast,C0123,34,Male,1,64.95,0.00,76.64
+IF-01109,2025-11-19,Aurora Headphones,Electronics,West,C0055,48,Female,3,89.99,0.00,318.56
+IF-01110,2025-07-22,BrewMate Coffee Maker,Home,West,C0322,30,Male,1,79.50,0.10,71.55
+IF-01111,2025-05-02,Pulse Smartwatch,Electronics,Northeast,C0218,71,Male,1,149.99,0.15,127.49
+IF-01112,2025-06-12,Cedar Desk Lamp,Home,Southeast,C0304,52,Female,1,42.00,0.00,42.00
+IF-01113,2025-08-11,Cedar Desk Lamp,Home,Southwest,C0125,40,Female,1,42.00,0.05,39.90
+IF-01114,2025-12-03,Pulse Smartwatch,Electronics,Midwest,C0141,57,Male,1,149.99,0.15,150.44
+IF-01115,2025-03-17,Summit Water Bottle,Outdoor,Midwest,C0205,22,Male,2,24.00,0.00,48.00
+IF-01116,2025-10-09,Aurora Headphones,Electronics,Midwest,C0115,34,Female,1,89.99,0.00,89.99
+IF-01117,2025-01-12,Trailblazer Backpack,Outdoor,Southwest,C0154,43,Male,1,64.95,0.00,64.95
+IF-01118,2025-06-22,BrewMate Coffee Maker,Home,West,C0028,63,Male,1,79.50,0.10,71.55
+IF-01119,2025-04-09,Aurora Headphones,Electronics,Southwest,C0272,21,Female,1,89.99,0.20,71.99
+IF-01120,2025-11-17,Pulse Smartwatch,Electronics,Midwest,C0387,60,Female,2,149.99,0.20,283.18
+IF-01121,2025-12-08,Cedar Desk Lamp,Home,Southeast,C0278,35,Male,1,42.00,0.20,39.65
+IF-01122,2025-12-18,Summit Water Bottle,Outdoor,Southwest,C0115,71,Female,3,24.00,0.15,72.22
+IF-01123,2025-06-01,BrewMate Coffee Maker,Home,Midwest,C0345,49,Male,1,79.50,0.05,75.52
+IF-01124,2025-06-17,Summit Water Bottle,Outdoor,Northeast,C0229,61,Female,3,24.00,0.00,72.00
+IF-01125,2025-03-14,Aurora Headphones,Electronics,West,C0252,32,Male,1,89.99,0.15,76.49
+IF-01126,2025-11-13,BrewMate Coffee Maker,Home,West,C0287,28,Female,2,79.50,0.00,187.62
+IF-01127,2025-09-01,BrewMate Coffee Maker,Home,Southwest,C0353,35,Female,1,79.50,0.00,79.50
+IF-01128,2025-02-15,BrewMate Coffee Maker,Home,Southeast,C0343,71,Male,1,79.50,0.00,79.50
+IF-01129,2025-12-13,Pulse Smartwatch,Electronics,Northeast,C0297,57,Male,1,149.99,0.05,168.14
+IF-01130,2025-06-29,BrewMate Coffee Maker,Home,Southeast,C0061,56,Female,2,79.50,0.10,143.10
+IF-01131,2025-12-26,Aurora Headphones,Electronics,Northeast,C0141,35,Female,1,89.99,0.10,95.57
+IF-01132,2025-06-30,Summit Water Bottle,Outdoor,Southeast,C0026,42,Male,1,24.00,0.10,21.60
+IF-01133,2025-09-22,BrewMate Coffee Maker,Home,Midwest,C0146,74,Female,1,79.50,0.00,79.50
+IF-01134,2025-10-19,Pulse Smartwatch,Electronics,Southwest,C0385,51,Female,1,149.99,0.00,149.99
+IF-01135,2025-08-15,Aurora Headphones,Electronics,Midwest,C0275,27,Female,2,89.99,0.00,179.98
+IF-01136,2025-01-24,Cedar Desk Lamp,Home,Southwest,C0263,18,Male,1,42.00,0.00,42.00
+IF-01137,2025-11-09,Pulse Smartwatch,Electronics,Midwest,C0242,61,Female,3,149.99,0.00,530.96
+IF-01138,2025-10-07,Summit Water Bottle,Outdoor,West,C0216,61,Female,1,24.00,0.00,24.00
+IF-01139,2025-02-07,Summit Water Bottle,Outdoor,Midwest,C0059,54,Female,2,24.00,0.05,45.60
+IF-01140,2025-05-28,Pulse Smartwatch,Electronics,Northeast,C0339,61,Female,1,149.99,0.15,127.49
+IF-01141,2025-08-26,BrewMate Coffee Maker,Home,Midwest,C0400,46,Female,2,79.50,0.15,135.15
+IF-01142,2025-12-20,Aurora Headphones,Electronics,Southeast,C0069,32,Male,2,89.99,0.00,212.38
+IF-01143,2025-09-07,Pulse Smartwatch,Electronics,Southwest,C0048,43,Male,1,149.99,0.15,127.49
+IF-01144,2025-06-12,Summit Water Bottle,Outdoor,Midwest,C0108,47,Male,4,24.00,0.00,96.00
+IF-01145,2025-02-18,BrewMate Coffee Maker,Home,Southwest,C0244,24,Female,3,79.50,0.00,238.50
+IF-01146,2025-09-12,Aurora Headphones,Electronics,Midwest,C0211,64,Male,1,89.99,0.10,80.99
+IF-01147,2025-07-09,Summit Water Bottle,Outdoor,West,C0178,73,Female,2,24.00,0.00,48.00
+IF-01148,2025-08-24,Pulse Smartwatch,Electronics,Southwest,C0257,24,Female,1,149.99,0.05,142.49
+IF-01149,2025-05-25,Aurora Headphones,Electronics,Southwest,C0034,21,Non-binary,2,89.99,0.05,170.98
+IF-01150,2025-11-25,Trailblazer Backpack,Outdoor,West,C0059,61,Male,1,64.95,0.10,68.98
+IF-01151,2025-09-22,Aurora Headphones,Electronics,Southwest,C0063,51,Male,2,89.99,0.05,170.98
+IF-01152,2025-11-26,BrewMate Coffee Maker,Home,Midwest,C0218,49,Male,4,79.50,0.10,337.72
+IF-01153,2025-05-09,Pulse Smartwatch,Electronics,Southeast,C0153,37,Female,1,149.99,0.00,149.99
+IF-01154,2025-11-07,Cedar Desk Lamp,Home,Southeast,C0152,25,Male,2,42.00,0.05,94.16
+IF-01155,2025-05-17,Pulse Smartwatch,Electronics,West,C0108,22,Female,1,149.99,0.10,134.99
+IF-01156,2025-09-12,Pulse Smartwatch,Electronics,Northeast,C0004,73,Male,2,149.99,0.00,299.98
+IF-01157,2025-11-19,Cedar Desk Lamp,Home,Midwest,C0151,49,Male,1,42.00,0.05,47.08
+IF-01158,2025-07-12,Pulse Smartwatch,Electronics,Midwest,C0087,22,Male,1,149.99,0.00,149.99
+IF-01159,2025-10-01,Aurora Headphones,Electronics,West,C0170,70,Female,2,89.99,0.00,179.98
+IF-01160,2025-10-18,Summit Water Bottle,Outdoor,Southwest,C0312,24,Non-binary,1,24.00,0.05,22.80
+IF-01161,2025-03-13,Trailblazer Backpack,Outdoor,West,C0031,36,Female,2,64.95,0.00,129.90
+IF-01162,2025-11-10,Trailblazer Backpack,Outdoor,Southwest,C0123,44,Female,4,64.95,0.05,291.24
+IF-01163,2025-10-31,Aurora Headphones,Electronics,West,C0347,71,Male,1,89.99,0.05,85.49
+IF-01164,2025-05-16,Summit Water Bottle,Outdoor,Northeast,C0356,36,Male,2,24.00,0.00,48.00
+IF-01165,2025-04-09,Aurora Headphones,Electronics,Southeast,C0238,43,Female,1,89.99,0.00,89.99
+IF-01166,2025-06-17,Aurora Headphones,Electronics,West,C0391,67,Male,3,89.99,0.00,269.97
+IF-01167,2025-07-25,Aurora Headphones,Electronics,West,C0274,50,Female,1,89.99,0.00,89.99
+IF-01168,2025-03-03,Pulse Smartwatch,Electronics,Northeast,C0278,44,Male,1,149.99,0.10,134.99
+IF-01169,2025-03-24,Pulse Smartwatch,Electronics,Southeast,C0336,53,Male,1,149.99,0.20,119.99
+IF-01170,2025-03-05,Aurora Headphones,Electronics,Southwest,C0176,41,Female,1,89.99,0.00,89.99
+IF-01171,2025-11-05,Pulse Smartwatch,Electronics,Northeast,C0155,49,Female,2,149.99,0.00,353.98
+IF-01172,2025-11-30,Cedar Desk Lamp,Home,West,C0224,40,Female,1,42.00,0.00,49.56
+IF-01173,2025-01-18,Summit Water Bottle,Outdoor,Northeast,C0192,45,Female,2,24.00,0.00,48.00
+IF-01174,2025-10-14,Summit Water Bottle,Outdoor,West,C0397,56,Female,3,24.00,0.10,64.80
+IF-01175,2025-07-04,Summit Water Bottle,Outdoor,West,C0229,28,Female,1,24.00,0.00,24.00
+IF-01176,2025-09-03,Cedar Desk Lamp,Home,Midwest,C0200,46,Female,1,42.00,0.05,39.90
+IF-01177,2025-04-23,Cedar Desk Lamp,Home,Southeast,C0023,69,Female,3,42.00,0.05,119.70
+IF-01178,2025-09-30,BrewMate Coffee Maker,Home,Southeast,C0077,21,Female,1,79.50,0.15,67.58
+IF-01179,2025-11-12,Pulse Smartwatch,Electronics,Midwest,C0277,31,Male,1,149.99,0.00,176.99
+IF-01180,2025-05-01,Aurora Headphones,Electronics,Southwest,C0254,40,Female,1,89.99,0.00,89.99
+IF-01181,2025-01-18,Summit Water Bottle,Outdoor,West,C0197,59,Male,1,24.00,0.00,24.00
+IF-01182,2025-01-19,Summit Water Bottle,Outdoor,Northeast,C0092,48,Female,3,24.00,0.05,68.40
+IF-01183,2025-02-15,Trailblazer Backpack,Outdoor,Southwest,C0313,27,Male,1,64.95,0.00,64.95
+IF-01184,2025-11-05,BrewMate Coffee Maker,Home,Southwest,C0236,29,Female,1,79.50,0.00,93.81
+IF-01185,2025-10-18,Aurora Headphones,Electronics,West,C0294,41,Male,2,89.99,0.05,170.98
+IF-01186,2025-04-25,BrewMate Coffee Maker,Home,Southeast,C0373,25,Male,2,79.50,0.15,135.15
+IF-01187,2025-12-30,Pulse Smartwatch,Electronics,West,C0138,30,Non-binary,1,149.99,0.05,168.14
+IF-01188,2025-11-14,BrewMate Coffee Maker,Home,Midwest,C0081,46,Male,1,79.50,0.10,84.43
+IF-01189,2025-11-03,Summit Water Bottle,Outdoor,Midwest,C0017,50,Male,1,24.00,0.00,28.32
+IF-01190,2025-11-22,Pulse Smartwatch,Electronics,Northeast,C0365,52,Male,2,149.99,0.20,283.18
+IF-01191,2025-08-28,Trailblazer Backpack,Outdoor,West,C0135,18,Female,1,64.95,0.00,64.95
+IF-01192,2025-02-27,Summit Water Bottle,Outdoor,Midwest,C0116,50,Male,1,24.00,0.00,24.00
+IF-01193,2025-11-08,BrewMate Coffee Maker,Home,Southwest,C0318,25,Female,2,79.50,0.05,178.24
+IF-01194,2025-08-17,Pulse Smartwatch,Electronics,Northeast,C0155,58,Male,1,149.99,0.05,142.49
+IF-01195,2025-07-19,Summit Water Bottle,Outdoor,Southwest,C0068,18,Male,1,24.00,0.05,22.80
+IF-01196,2025-08-29,Cedar Desk Lamp,Home,Southwest,C0164,20,Female,1,42.00,0.10,37.80
+IF-01197,2025-03-09,Cedar Desk Lamp,Home,Southwest,C0284,43,Female,2,42.00,0.00,84.00
+IF-01198,2025-01-18,Aurora Headphones,Electronics,Southeast,C0399,40,Male,2,89.99,0.00,179.98
+IF-01199,2025-05-31,BrewMate Coffee Maker,Home,Southeast,C0391,44,Male,1,79.50,0.00,79.50
+IF-01200,2025-10-14,Summit Water Bottle,Outdoor,Southwest,C0030,33,Female,1,24.00,0.10,21.60
+IF-01201,2025-02-14,Pulse Smartwatch,Electronics,Southeast,C0300,60,Female,2,149.99,0.10,269.98
+IF-01202,2025-07-18,BrewMate Coffee Maker,Home,Southeast,C0307,30,Male,1,79.50,0.00,79.50
+IF-01203,2025-09-10,Aurora Headphones,Electronics,Southeast,C0313,57,Male,1,89.99,0.05,85.49
+IF-01204,2025-10-24,Pulse Smartwatch,Electronics,Southwest,C0135,25,Male,2,149.99,0.00,299.98
+IF-01205,2025-10-19,BrewMate Coffee Maker,Home,Northeast,C0219,36,Female,2,79.50,0.00,159.00
+IF-01206,2025-07-04,Aurora Headphones,Electronics,Southwest,C0181,52,Female,2,89.99,0.00,179.98
+IF-01207,2025-02-12,Trailblazer Backpack,Outdoor,Northeast,C0130,67,Male,1,64.95,0.00,64.95
+IF-01208,2025-08-13,Trailblazer Backpack,Outdoor,West,C0118,36,Female,2,64.95,0.00,129.90
+IF-01209,2025-10-02,Aurora Headphones,Electronics,Northeast,C0007,22,Male,1,89.99,0.00,89.99
+IF-01210,2025-11-27,Summit Water Bottle,Outdoor,Midwest,C0223,31,Female,1,24.00,0.00,28.32
+IF-01211,2025-03-20,BrewMate Coffee Maker,Home,Northeast,C0262,27,Non-binary,1,79.50,0.00,79.50
+IF-01212,2025-02-17,Trailblazer Backpack,Outdoor,Northeast,C0142,39,Female,1,64.95,0.00,64.95
+IF-01213,2025-11-17,Aurora Headphones,Electronics,Northeast,C0134,21,Female,2,89.99,0.05,201.76
+IF-01214,2025-05-23,Pulse Smartwatch,Electronics,West,C0208,73,Female,4,149.99,0.05,569.96
+IF-01215,2025-05-06,Cedar Desk Lamp,Home,Southwest,C0262,42,Female,3,42.00,0.00,126.00
+IF-01216,2025-03-26,Summit Water Bottle,Outdoor,West,C0009,26,Non-binary,1,24.00,0.05,22.80
+IF-01217,2025-08-11,Pulse Smartwatch,Electronics,Northeast,C0156,31,Non-binary,1,149.99,0.00,149.99
+IF-01218,2025-12-30,Trailblazer Backpack,Outdoor,Southwest,C0003,62,Female,2,64.95,0.10,137.95
+IF-01219,2025-04-08,Pulse Smartwatch,Electronics,Northeast,C0134,41,Male,1,149.99,0.10,134.99
+IF-01220,2025-03-11,BrewMate Coffee Maker,Home,West,C0116,66,Female,2,79.50,0.05,151.05
+IF-01221,2025-06-03,Aurora Headphones,Electronics,Northeast,C0176,47,Male,1,89.99,0.15,76.49
+IF-01222,2025-10-11,BrewMate Coffee Maker,Home,Northeast,C0240,44,Male,4,79.50,0.05,302.10
+IF-01223,2025-08-02,Trailblazer Backpack,Outdoor,Midwest,C0343,28,Male,1,64.95,0.05,61.70
+IF-01224,2025-02-11,Trailblazer Backpack,Outdoor,West,C0099,56,Female,1,64.95,0.00,64.95
+IF-01225,2025-07-02,Trailblazer Backpack,Outdoor,West,C0392,66,Male,1,64.95,0.10,58.46
+IF-01226,2025-10-27,BrewMate Coffee Maker,Home,Southwest,C0289,34,Female,2,79.50,0.05,151.05
+IF-01227,2025-09-11,Pulse Smartwatch,Electronics,Southeast,C0293,49,Non-binary,1,149.99,0.10,134.99
+IF-01228,2025-03-31,BrewMate Coffee Maker,Home,Southeast,C0237,33,Female,1,79.50,0.00,79.50
+IF-01229,2025-10-08,Aurora Headphones,Electronics,Southeast,C0246,61,Male,1,89.99,0.05,85.49
+IF-01230,2025-01-28,Aurora Headphones,Electronics,Midwest,C0149,53,Male,1,89.99,0.00,89.99
+IF-01231,2025-02-21,Pulse Smartwatch,Electronics,Northeast,C0246,62,Male,1,149.99,0.00,149.99
+IF-01232,2025-05-12,Cedar Desk Lamp,Home,West,C0067,21,Male,1,42.00,0.00,42.00
+IF-01233,2025-11-29,Summit Water Bottle,Outdoor,Southeast,C0133,56,Female,1,24.00,0.00,28.32
+IF-01234,2025-02-03,Trailblazer Backpack,Outdoor,West,C0267,36,Female,4,64.95,0.05,246.81
+IF-01235,2025-08-28,Trailblazer Backpack,Outdoor,Southwest,C0309,49,Female,2,64.95,0.00,129.90
+IF-01236,2025-09-29,Trailblazer Backpack,Outdoor,Southwest,C0332,22,Female,2,64.95,0.15,110.42
+IF-01237,2025-02-05,Trailblazer Backpack,Outdoor,Southeast,C0107,58,Male,1,64.95,0.00,64.95
+IF-01238,2025-06-20,BrewMate Coffee Maker,Home,Southeast,C0262,55,Female,1,79.50,0.00,79.50
+IF-01239,2025-04-18,Summit Water Bottle,Outdoor,Southeast,C0066,44,Male,2,24.00,0.00,48.00
+IF-01240,2025-12-24,Summit Water Bottle,Outdoor,Northeast,C0250,27,Female,2,24.00,0.10,50.98
+IF-01241,2025-06-15,BrewMate Coffee Maker,Home,Southeast,C0257,43,Female,3,79.50,0.00,238.50
+IF-01242,2025-04-24,Summit Water Bottle,Outdoor,Southwest,C0130,47,Male,1,24.00,0.00,24.00
+IF-01243,2025-10-09,Summit Water Bottle,Outdoor,Southeast,C0023,75,Male,1,24.00,0.00,24.00
+IF-01244,2025-08-27,Cedar Desk Lamp,Home,West,C0294,31,Female,2,42.00,0.00,84.00
+IF-01245,2025-06-30,Cedar Desk Lamp,Home,West,C0252,30,Male,2,42.00,0.05,79.80
+IF-01246,2025-02-27,Summit Water Bottle,Outdoor,Midwest,C0019,26,Male,1,24.00,0.05,22.80
+IF-01247,2025-10-10,BrewMate Coffee Maker,Home,Midwest,C0091,63,Male,1,79.50,0.00,79.50
+IF-01248,2025-07-19,Pulse Smartwatch,Electronics,Northeast,C0236,68,Female,2,149.99,0.00,299.98
+IF-01249,2025-06-13,Trailblazer Backpack,Outdoor,Northeast,C0190,37,Female,1,64.95,0.10,58.46
+IF-01250,2025-10-17,BrewMate Coffee Maker,Home,Northeast,C0074,43,Male,4,79.50,0.00,318.00
+IF-01251,2025-02-17,Aurora Headphones,Electronics,West,C0088,40,Male,1,89.99,0.00,89.99
+IF-01252,2025-03-16,Pulse Smartwatch,Electronics,Northeast,C0355,53,Female,1,149.99,0.00,149.99
+IF-01253,2025-04-03,Pulse Smartwatch,Electronics,Southeast,C0190,71,Male,4,149.99,0.00,599.96
+IF-01254,2025-03-18,Pulse Smartwatch,Electronics,Northeast,C0171,63,Female,1,149.99,0.00,149.99
+IF-01255,2025-03-16,Pulse Smartwatch,Electronics,Southwest,C0143,27,Female,1,149.99,0.10,134.99
+IF-01256,2025-09-15,Aurora Headphones,Electronics,Southwest,C0275,21,Male,1,89.99,0.00,89.99
+IF-01257,2025-08-27,BrewMate Coffee Maker,Home,West,C0342,34,Female,1,79.50,0.05,75.52
+IF-01258,2025-08-24,Cedar Desk Lamp,Home,Northeast,C0381,54,Female,1,42.00,0.00,42.00
+IF-01259,2025-03-14,BrewMate Coffee Maker,Home,Southeast,C0223,69,Female,1,79.50,0.00,79.50
+IF-01260,2025-12-11,Trailblazer Backpack,Outdoor,Midwest,C0116,30,Male,1,64.95,0.05,72.81
+IF-01261,2025-12-23,Summit Water Bottle,Outdoor,Southeast,C0218,59,Female,1,24.00,0.05,26.90
+IF-01262,2025-01-06,Trailblazer Backpack,Outdoor,Southeast,C0211,65,Non-binary,3,64.95,0.00,194.85
+IF-01263,2025-08-27,Cedar Desk Lamp,Home,Southeast,C0260,42,Male,4,42.00,0.10,151.20
+IF-01264,2025-04-17,Summit Water Bottle,Outdoor,West,C0286,66,Female,2,24.00,0.10,43.20
+IF-01265,2025-05-17,Pulse Smartwatch,Electronics,Northeast,C0118,49,Male,1,149.99,0.00,149.99
+IF-01266,2025-06-22,Pulse Smartwatch,Electronics,Southeast,C0385,24,Female,2,149.99,0.00,299.98
+IF-01267,2025-01-07,Aurora Headphones,Electronics,Southeast,C0001,29,Male,2,89.99,0.15,152.98
+IF-01268,2025-07-13,Aurora Headphones,Electronics,Southwest,C0044,28,Female,3,89.99,0.00,269.97
+IF-01269,2025-07-18,Trailblazer Backpack,Outdoor,Southwest,C0283,58,Female,2,64.95,0.20,103.92
+IF-01270,2025-01-30,BrewMate Coffee Maker,Home,Southeast,C0004,60,Female,1,79.50,0.00,79.50
+IF-01271,2025-06-12,Aurora Headphones,Electronics,Southeast,C0056,67,Male,2,89.99,0.00,179.98
+IF-01272,2025-08-02,BrewMate Coffee Maker,Home,Southwest,C0366,33,Male,1,79.50,0.00,79.50
+IF-01273,2025-12-18,Trailblazer Backpack,Outdoor,Northeast,C0140,33,Male,3,64.95,0.15,195.43
+IF-01274,2025-09-09,Trailblazer Backpack,Outdoor,Northeast,C0189,39,Male,1,64.95,0.15,55.21
+IF-01275,2025-02-25,Aurora Headphones,Electronics,Midwest,C0155,70,Female,1,89.99,0.00,89.99
+IF-01276,2025-02-09,Cedar Desk Lamp,Home,Midwest,C0036,34,Female,1,42.00,0.10,37.80
+IF-01277,2025-07-25,Trailblazer Backpack,Outdoor,Southeast,C0231,21,Female,2,64.95,0.00,129.90
+IF-01278,2025-04-26,Aurora Headphones,Electronics,Northeast,C0095,35,Male,2,89.99,0.10,161.98
+IF-01279,2025-01-05,Summit Water Bottle,Outdoor,West,C0391,43,Female,2,24.00,0.00,48.00
+IF-01280,2025-06-08,Aurora Headphones,Electronics,Southeast,C0022,28,Male,1,89.99,0.05,85.49
+IF-01281,2025-01-12,BrewMate Coffee Maker,Home,West,C0338,51,Female,1,79.50,0.10,71.55
+IF-01282,2025-12-14,Summit Water Bottle,Outdoor,Northeast,C0220,24,Male,1,24.00,0.00,28.32
+IF-01283,2025-11-10,Pulse Smartwatch,Electronics,Southwest,C0036,25,Male,1,149.99,0.00,176.99
+IF-01284,2025-11-20,Aurora Headphones,Electronics,Southeast,C0289,72,Male,1,89.99,0.00,106.19
+IF-01285,2025-05-23,BrewMate Coffee Maker,Home,Northeast,C0012,31,Male,1,79.50,0.00,79.50
+IF-01286,2025-03-23,Aurora Headphones,Electronics,Midwest,C0393,45,Male,3,89.99,0.20,215.98
+IF-01287,2025-04-09,Pulse Smartwatch,Electronics,Southeast,C0015,32,Female,1,149.99,0.05,142.49
+IF-01288,2025-04-30,Trailblazer Backpack,Outdoor,West,C0393,47,Male,3,64.95,0.05,185.11
+IF-01289,2025-06-15,Cedar Desk Lamp,Home,Midwest,C0245,64,Female,3,42.00,0.00,126.00
+IF-01290,2025-07-25,Cedar Desk Lamp,Home,Northeast,C0292,33,Male,1,42.00,0.05,39.90
+IF-01291,2025-11-14,Cedar Desk Lamp,Home,Southwest,C0171,46,Female,1,42.00,0.00,49.56
+IF-01292,2025-02-13,Pulse Smartwatch,Electronics,Northeast,C0235,45,Male,1,149.99,0.05,142.49
+IF-01293,2025-04-10,Aurora Headphones,Electronics,Midwest,C0138,28,Female,4,89.99,0.00,359.96
+IF-01294,2025-04-11,Pulse Smartwatch,Electronics,Northeast,C0061,48,Female,1,149.99,0.15,127.49
+IF-01295,2025-10-11,Aurora Headphones,Electronics,Southwest,C0188,52,Non-binary,1,89.99,0.00,89.99
+IF-01296,2025-04-22,Pulse Smartwatch,Electronics,Southwest,C0341,72,Female,2,149.99,0.00,299.98
+IF-01297,2025-09-18,BrewMate Coffee Maker,Home,Southeast,C0201,20,Male,1,79.50,0.10,71.55
+IF-01298,2025-09-26,Summit Water Bottle,Outdoor,Northeast,C0165,60,Female,1,24.00,0.05,22.80
+IF-01299,2025-12-19,Pulse Smartwatch,Electronics,Midwest,C0237,41,Non-binary,1,149.99,0.00,176.99
+IF-01300,2025-04-26,Summit Water Bottle,Outdoor,Southeast,C0116,52,Female,2,24.00,0.00,48.00
+IF-01301,2025-07-23,Aurora Headphones,Electronics,Southwest,C0395,28,Male,1,89.99,0.00,89.99
+IF-01302,2025-01-06,Trailblazer Backpack,Outdoor,Northeast,C0356,68,Male,3,64.95,0.10,175.37
+IF-01303,2025-02-10,Cedar Desk Lamp,Home,Southwest,C0378,26,Female,2,42.00,0.05,79.80
+IF-01304,2025-02-15,BrewMate Coffee Maker,Home,Southwest,C0242,21,Female,1,79.50,0.00,79.50
+IF-01305,2025-11-29,BrewMate Coffee Maker,Home,Midwest,C0391,50,Female,1,79.50,0.15,79.74
+IF-01306,2025-01-08,Aurora Headphones,Electronics,Southwest,C0082,35,Male,4,89.99,0.00,359.96
+IF-01307,2025-03-07,Aurora Headphones,Electronics,Midwest,C0059,39,Non-binary,2,89.99,0.10,161.98
+IF-01308,2025-11-12,Aurora Headphones,Electronics,Midwest,C0366,41,Female,1,89.99,0.00,106.19
+IF-01309,2025-10-05,Summit Water Bottle,Outdoor,West,C0259,60,Male,2,24.00,0.00,48.00
+IF-01310,2025-12-07,Summit Water Bottle,Outdoor,Northeast,C0184,31,Female,4,24.00,0.00,113.28
+IF-01311,2025-04-17,BrewMate Coffee Maker,Home,Southeast,C0266,50,Female,2,79.50,0.00,159.00
+IF-01312,2025-08-19,BrewMate Coffee Maker,Home,Southwest,C0162,28,Female,2,79.50,0.00,159.00
+IF-01313,2025-08-05,Summit Water Bottle,Outdoor,Northeast,C0072,51,Male,3,24.00,0.00,72.00
+IF-01314,2025-04-02,Pulse Smartwatch,Electronics,West,C0022,72,Male,1,149.99,0.15,127.49
+IF-01315,2025-03-13,Summit Water Bottle,Outdoor,Midwest,C0342,51,Female,1,24.00,0.05,22.80
+IF-01316,2025-02-15,Cedar Desk Lamp,Home,Midwest,C0208,71,Male,1,42.00,0.20,33.60
+IF-01317,2025-12-21,BrewMate Coffee Maker,Home,West,C0069,50,Male,1,79.50,0.10,84.43
+IF-01318,2025-01-02,Pulse Smartwatch,Electronics,Midwest,C0111,56,Female,3,149.99,0.05,427.47
+IF-01319,2025-12-10,Trailblazer Backpack,Outdoor,West,C0004,53,Male,1,64.95,0.00,76.64
+IF-01320,2025-01-01,Trailblazer Backpack,Outdoor,Northeast,C0075,66,Female,1,64.95,0.10,58.46
+IF-01321,2025-08-04,Cedar Desk Lamp,Home,Midwest,C0038,34,Male,3,42.00,0.05,119.70
+IF-01322,2025-02-26,BrewMate Coffee Maker,Home,Southeast,C0187,51,Male,2,79.50,0.00,159.00
+IF-01323,2025-04-25,Aurora Headphones,Electronics,West,C0167,62,Male,2,89.99,0.10,161.98
+IF-01324,2025-02-02,BrewMate Coffee Maker,Home,Northeast,C0249,46,Male,2,79.50,0.15,135.15
+IF-01325,2025-12-10,BrewMate Coffee Maker,Home,Northeast,C0050,74,Female,1,79.50,0.00,93.81
+IF-01326,2025-07-04,Trailblazer Backpack,Outdoor,Southwest,C0105,36,Male,3,64.95,0.05,185.11
+IF-01327,2025-04-28,Summit Water Bottle,Outdoor,Northeast,C0216,33,Female,4,24.00,0.10,86.40
+IF-01328,2025-10-30,Trailblazer Backpack,Outdoor,West,C0004,47,Male,2,64.95,0.00,129.90
+IF-01329,2025-07-31,Cedar Desk Lamp,Home,West,C0260,70,Non-binary,2,42.00,0.05,79.80
+IF-01330,2025-04-12,Cedar Desk Lamp,Home,Southeast,C0280,31,Female,1,42.00,0.10,37.80
+IF-01331,2025-02-12,Summit Water Bottle,Outdoor,West,C0316,34,Female,3,24.00,0.15,61.20
+IF-01332,2025-10-04,BrewMate Coffee Maker,Home,Southwest,C0132,59,Female,1,79.50,0.00,79.50
+IF-01333,2025-10-15,Pulse Smartwatch,Electronics,West,C0095,21,Male,1,149.99,0.10,134.99
+IF-01334,2025-05-19,Summit Water Bottle,Outdoor,Northeast,C0101,62,Male,1,24.00,0.00,24.00
+IF-01335,2025-05-11,Aurora Headphones,Electronics,Midwest,C0134,50,Female,2,89.99,0.00,179.98
+IF-01336,2025-04-25,Trailblazer Backpack,Outdoor,Northeast,C0201,30,Female,4,64.95,0.10,233.82
+IF-01337,2025-01-31,BrewMate Coffee Maker,Home,Southwest,C0004,29,Male,1,79.50,0.05,75.52
+IF-01338,2025-03-13,Aurora Headphones,Electronics,West,C0284,33,Female,1,89.99,0.00,89.99
+IF-01339,2025-11-28,Trailblazer Backpack,Outdoor,West,C0251,53,Male,2,64.95,0.10,137.95
+IF-01340,2025-06-01,Cedar Desk Lamp,Home,Midwest,C0156,55,Female,3,42.00,0.00,126.00
+IF-01341,2025-08-18,Pulse Smartwatch,Electronics,Midwest,C0286,44,Male,3,149.99,0.00,449.97
+IF-01342,2025-01-10,Summit Water Bottle,Outdoor,Southwest,C0057,50,Male,1,24.00,0.00,24.00
+IF-01343,2025-11-15,BrewMate Coffee Maker,Home,Southwest,C0274,60,Non-binary,1,79.50,0.10,84.43
+IF-01344,2025-10-01,Summit Water Bottle,Outdoor,Southwest,C0157,73,Female,1,24.00,0.00,24.00
+IF-01345,2025-11-10,Aurora Headphones,Electronics,Northeast,C0333,55,Non-binary,2,89.99,0.00,212.38
+IF-01346,2025-02-25,Summit Water Bottle,Outdoor,West,C0005,64,Female,1,24.00,0.05,22.80
+IF-01347,2025-05-10,BrewMate Coffee Maker,Home,Southwest,C0129,44,Female,2,79.50,0.00,159.00
+IF-01348,2025-11-14,Aurora Headphones,Electronics,Southeast,C0134,31,Male,2,89.99,0.00,212.38
+IF-01349,2025-12-08,Summit Water Bottle,Outdoor,West,C0256,29,Female,1,24.00,0.00,28.32
+IF-01350,2025-11-13,Pulse Smartwatch,Electronics,Southeast,C0247,54,Male,1,149.99,0.00,176.99
+IF-01351,2025-05-30,Cedar Desk Lamp,Home,Southeast,C0316,20,Male,1,42.00,0.15,35.70
+IF-01352,2025-10-11,Summit Water Bottle,Outdoor,Midwest,C0223,69,Male,1,24.00,0.00,24.00
+IF-01353,2025-04-14,Summit Water Bottle,Outdoor,Southeast,C0279,53,Male,1,24.00,0.00,24.00
+IF-01354,2025-08-12,Summit Water Bottle,Outdoor,Midwest,C0041,66,Male,1,24.00,0.00,24.00
+IF-01355,2025-04-30,Pulse Smartwatch,Electronics,Southeast,C0263,70,Female,1,149.99,0.00,149.99
+IF-01356,2025-08-04,Pulse Smartwatch,Electronics,West,C0251,52,Female,1,149.99,0.00,149.99
+IF-01357,2025-06-16,Summit Water Bottle,Outdoor,West,C0385,38,Female,1,24.00,0.10,21.60
+IF-01358,2025-08-09,Aurora Headphones,Electronics,Southeast,C0373,50,Female,4,89.99,0.00,359.96
+IF-01359,2025-08-02,Pulse Smartwatch,Electronics,Midwest,C0056,58,Female,3,149.99,0.00,449.97
+IF-01360,2025-07-01,BrewMate Coffee Maker,Home,Midwest,C0201,35,Male,1,79.50,0.00,79.50
+IF-01361,2025-12-08,Cedar Desk Lamp,Home,West,C0040,21,Female,2,42.00,0.00,99.12
+IF-01362,2025-08-16,Pulse Smartwatch,Electronics,West,C0128,34,Female,2,149.99,0.00,299.98
+IF-01363,2025-07-04,Pulse Smartwatch,Electronics,West,C0115,31,Female,2,149.99,0.00,299.98
+IF-01364,2025-01-23,Trailblazer Backpack,Outdoor,Northeast,C0044,73,Female,1,64.95,0.00,64.95
+IF-01365,2025-08-27,Pulse Smartwatch,Electronics,Southwest,C0087,20,Female,1,149.99,0.10,134.99
+IF-01366,2025-12-06,Summit Water Bottle,Outdoor,Southwest,C0091,68,Non-binary,1,24.00,0.00,28.32
+IF-01367,2025-12-21,Summit Water Bottle,Outdoor,West,C0265,57,Male,1,24.00,0.00,28.32
+IF-01368,2025-04-04,BrewMate Coffee Maker,Home,Midwest,C0293,71,Male,3,79.50,0.05,226.57
+IF-01369,2025-04-22,Aurora Headphones,Electronics,Southeast,C0390,53,Female,1,89.99,0.00,89.99
+IF-01370,2025-01-17,BrewMate Coffee Maker,Home,Midwest,C0223,31,Female,1,79.50,0.10,71.55
+IF-01371,2025-12-30,Pulse Smartwatch,Electronics,West,C0355,55,Female,1,149.99,0.00,176.99
+IF-01372,2025-04-13,Aurora Headphones,Electronics,Midwest,C0234,38,Male,1,89.99,0.10,80.99
+IF-01373,2025-02-07,BrewMate Coffee Maker,Home,Midwest,C0221,66,Female,2,79.50,0.05,151.05
+IF-01374,2025-04-28,Aurora Headphones,Electronics,Northeast,C0394,55,Female,1,89.99,0.00,89.99
+IF-01375,2025-02-15,Summit Water Bottle,Outdoor,Midwest,C0110,21,Female,2,24.00,0.00,48.00
+IF-01376,2025-04-22,Summit Water Bottle,Outdoor,Midwest,C0135,67,Male,1,24.00,0.00,24.00
+IF-01377,2025-11-02,Summit Water Bottle,Outdoor,Northeast,C0177,28,Female,3,24.00,0.00,84.96
+IF-01378,2025-04-08,Summit Water Bottle,Outdoor,West,C0256,31,Male,1,24.00,0.15,20.40
+IF-01379,2025-02-03,Trailblazer Backpack,Outdoor,West,C0205,69,Male,2,64.95,0.15,110.42
+IF-01380,2025-08-17,Trailblazer Backpack,Outdoor,Southwest,C0298,72,Female,4,64.95,0.00,259.80
+IF-01381,2025-05-29,Aurora Headphones,Electronics,Midwest,C0086,29,Female,3,89.99,0.00,269.97
+IF-01382,2025-04-04,Aurora Headphones,Electronics,Southwest,C0024,44,Male,1,89.99,0.10,80.99
+IF-01383,2025-04-03,Trailblazer Backpack,Outdoor,Southwest,C0366,70,Male,2,64.95,0.10,116.91
+IF-01384,2025-11-09,BrewMate Coffee Maker,Home,Southeast,C0267,47,Female,3,79.50,0.10,253.29
+IF-01385,2025-04-18,Summit Water Bottle,Outdoor,Northeast,C0362,22,Male,1,24.00,0.20,19.20
+IF-01386,2025-12-06,Cedar Desk Lamp,Home,Southeast,C0373,22,Male,1,42.00,0.20,39.65
+IF-01387,2025-05-20,Summit Water Bottle,Outdoor,Midwest,C0011,36,Female,1,24.00,0.05,22.80
+IF-01388,2025-05-08,Summit Water Bottle,Outdoor,Southwest,C0300,63,Male,1,24.00,0.15,20.40
+IF-01389,2025-03-04,Trailblazer Backpack,Outdoor,Northeast,C0262,47,Female,2,64.95,0.10,116.91
+IF-01390,2025-06-21,BrewMate Coffee Maker,Home,Midwest,C0289,39,Female,4,79.50,0.00,318.00
+IF-01391,2025-01-25,Trailblazer Backpack,Outdoor,Southeast,C0053,73,Male,1,64.95,0.00,64.95
+IF-01392,2025-08-30,Pulse Smartwatch,Electronics,Northeast,C0021,31,Male,1,149.99,0.00,149.99
+IF-01393,2025-03-14,Pulse Smartwatch,Electronics,West,C0125,39,Female,1,149.99,0.00,149.99
+IF-01394,2025-04-10,Aurora Headphones,Electronics,West,C0348,61,Female,1,89.99,0.10,80.99
+IF-01395,2025-03-02,Cedar Desk Lamp,Home,Southwest,C0010,29,Male,1,42.00,0.05,39.90
+IF-01396,2025-03-17,Aurora Headphones,Electronics,Southeast,C0314,29,Female,1,89.99,0.10,80.99
+IF-01397,2025-12-03,Summit Water Bottle,Outdoor,Northeast,C0323,26,Female,1,24.00,0.00,28.32
+IF-01398,2025-01-16,Pulse Smartwatch,Electronics,Northeast,C0213,57,Male,2,149.99,0.10,269.98
+IF-01399,2025-12-14,Aurora Headphones,Electronics,Midwest,C0089,70,Female,2,89.99,0.00,212.38
+IF-01400,2025-11-23,Cedar Desk Lamp,Home,Northeast,C0043,39,Male,1,42.00,0.00,49.56
+IF-01401,2025-02-28,Cedar Desk Lamp,Home,Southwest,C0224,53,Male,1,42.00,0.05,39.90
+IF-01402,2025-06-09,Aurora Headphones,Electronics,Southeast,C0124,21,Female,1,89.99,0.00,89.99
+IF-01403,2025-12-28,Pulse Smartwatch,Electronics,Southwest,C0111,71,Non-binary,3,149.99,0.00,530.96
+IF-01404,2025-04-16,BrewMate Coffee Maker,Home,Southeast,C0179,46,Male,1,79.50,0.00,79.50
+IF-01405,2025-07-09,Aurora Headphones,Electronics,Northeast,C0129,19,Female,1,89.99,0.00,89.99
+IF-01406,2025-02-23,Trailblazer Backpack,Outdoor,Southeast,C0124,36,Female,1,64.95,0.00,64.95
+IF-01407,2025-11-30,Aurora Headphones,Electronics,West,C0083,74,Male,4,89.99,0.00,424.75
+IF-01408,2025-11-27,Cedar Desk Lamp,Home,Southeast,C0105,65,Male,2,42.00,0.00,99.12
+IF-01409,2025-01-27,Cedar Desk Lamp,Home,West,C0167,38,Male,3,42.00,0.05,119.70
+IF-01410,2025-06-22,Pulse Smartwatch,Electronics,Southwest,C0349,61,Female,3,149.99,0.05,427.47
+IF-01411,2025-07-07,Trailblazer Backpack,Outdoor,Midwest,C0222,74,Male,1,64.95,0.00,64.95
+IF-01412,2025-10-12,Cedar Desk Lamp,Home,Midwest,C0394,34,Female,1,42.00,0.00,42.00
+IF-01413,2025-02-15,Trailblazer Backpack,Outdoor,Northeast,C0304,18,Male,1,64.95,0.10,58.46
+IF-01414,2025-05-12,Cedar Desk Lamp,Home,Southeast,C0379,46,Female,2,42.00,0.00,84.00
+IF-01415,2025-11-25,Cedar Desk Lamp,Home,West,C0177,43,Female,1,42.00,0.10,44.60
+IF-01416,2025-10-07,Cedar Desk Lamp,Home,Northeast,C0313,62,Non-binary,4,42.00,0.05,159.60
+IF-01417,2025-01-29,Trailblazer Backpack,Outdoor,West,C0346,63,Male,1,64.95,0.00,64.95
+IF-01418,2025-04-13,Aurora Headphones,Electronics,Midwest,C0045,67,Female,1,89.99,0.05,85.49
+IF-01419,2025-04-17,Aurora Headphones,Electronics,Midwest,C0278,21,Male,1,89.99,0.05,85.49
+IF-01420,2025-06-15,BrewMate Coffee Maker,Home,Southwest,C0270,44,Male,1,79.50,0.05,75.52
+IF-01421,2025-05-05,Pulse Smartwatch,Electronics,Southwest,C0050,51,Female,1,149.99,0.10,134.99
+IF-01422,2025-10-05,Summit Water Bottle,Outdoor,Southeast,C0332,59,Male,1,24.00,0.05,22.80
+IF-01423,2025-05-04,Summit Water Bottle,Outdoor,Southeast,C0087,73,Female,2,24.00,0.00,48.00
+IF-01424,2025-09-15,Pulse Smartwatch,Electronics,Midwest,C0124,71,Male,3,149.99,0.05,427.47
+IF-01425,2025-07-02,Summit Water Bottle,Outdoor,Southeast,C0182,57,Female,2,24.00,0.15,40.80
+IF-01426,2025-06-05,Trailblazer Backpack,Outdoor,Midwest,C0070,45,Female,2,64.95,0.15,110.42
+IF-01427,2025-06-04,BrewMate Coffee Maker,Home,Southwest,C0229,39,Male,1,79.50,0.20,63.60
+IF-01428,2025-10-03,Pulse Smartwatch,Electronics,Midwest,C0283,57,Male,1,149.99,0.10,134.99
+IF-01429,2025-06-08,Aurora Headphones,Electronics,Southeast,C0155,43,Male,1,89.99,0.00,89.99
+IF-01430,2025-09-07,Pulse Smartwatch,Electronics,Southeast,C0259,55,Female,1,149.99,0.00,149.99
+IF-01431,2025-12-28,Pulse Smartwatch,Electronics,Northeast,C0114,63,Male,2,149.99,0.00,353.98
+IF-01432,2025-07-30,Pulse Smartwatch,Electronics,Southeast,C0186,63,Male,1,149.99,0.00,149.99
+IF-01433,2025-08-30,Pulse Smartwatch,Electronics,West,C0208,70,Female,3,149.99,0.00,449.97
+IF-01434,2025-04-25,Trailblazer Backpack,Outdoor,Northeast,C0031,64,Male,2,64.95,0.00,129.90
+IF-01435,2025-01-29,BrewMate Coffee Maker,Home,Southeast,C0045,22,Male,1,79.50,0.05,75.52
+IF-01436,2025-11-16,Summit Water Bottle,Outdoor,Southwest,C0394,56,Female,1,24.00,0.00,28.32
+IF-01437,2025-02-23,Cedar Desk Lamp,Home,Midwest,C0391,65,Female,3,42.00,0.10,113.40
+IF-01438,2025-01-06,Summit Water Bottle,Outdoor,Midwest,C0398,31,Male,2,24.00,0.00,48.00
+IF-01439,2025-11-10,Cedar Desk Lamp,Home,Southeast,C0007,30,Male,1,42.00,0.00,49.56
+IF-01440,2025-05-13,Pulse Smartwatch,Electronics,Southeast,C0312,64,Male,1,149.99,0.15,127.49
+IF-01441,2025-03-30,Pulse Smartwatch,Electronics,Northeast,C0316,31,Male,2,149.99,0.05,284.98
+IF-01442,2025-09-09,Trailblazer Backpack,Outdoor,Southeast,C0260,51,Male,1,64.95,0.00,64.95
+IF-01443,2025-09-26,Cedar Desk Lamp,Home,Southwest,C0164,40,Male,1,42.00,0.10,37.80
+IF-01444,2025-09-27,Summit Water Bottle,Outdoor,Northeast,C0302,26,Female,1,24.00,0.00,24.00
+IF-01445,2025-04-26,Pulse Smartwatch,Electronics,Southeast,C0345,38,Male,1,149.99,0.00,149.99
+IF-01446,2025-04-27,Cedar Desk Lamp,Home,Midwest,C0027,20,Female,2,42.00,0.00,84.00
+IF-01447,2025-10-12,Aurora Headphones,Electronics,Southeast,C0389,73,Female,1,89.99,0.05,85.49
+IF-01448,2025-06-01,Pulse Smartwatch,Electronics,Southwest,C0097,45,Male,1,149.99,0.15,127.49
+IF-01449,2025-07-22,Trailblazer Backpack,Outdoor,West,C0342,53,Non-binary,1,64.95,0.10,58.46
+IF-01450,2025-10-30,BrewMate Coffee Maker,Home,Midwest,C0357,57,Male,1,79.50,0.00,79.50
+IF-01451,2025-10-13,Summit Water Bottle,Outdoor,Midwest,C0198,43,Female,1,24.00,0.00,24.00
+IF-01452,2025-06-11,Summit Water Bottle,Outdoor,Northeast,C0332,22,Female,3,24.00,0.00,72.00
+IF-01453,2025-07-09,Aurora Headphones,Electronics,Southwest,C0237,19,Male,2,89.99,0.15,152.98
+IF-01454,2025-11-18,BrewMate Coffee Maker,Home,Southwest,C0258,68,Female,1,79.50,0.15,79.74
+IF-01455,2025-11-17,Aurora Headphones,Electronics,Southwest,C0369,49,Female,1,89.99,0.10,95.57
+IF-01456,2025-10-01,Trailblazer Backpack,Outdoor,Southwest,C0032,66,Female,2,64.95,0.10,116.91
+IF-01457,2025-12-27,Cedar Desk Lamp,Home,Midwest,C0105,31,Female,3,42.00,0.00,148.68
+IF-01458,2025-09-20,Aurora Headphones,Electronics,Southeast,C0029,28,Female,3,89.99,0.00,269.97
+IF-01459,2025-09-19,Pulse Smartwatch,Electronics,West,C0091,28,Female,2,149.99,0.10,269.98
+IF-01460,2025-06-26,BrewMate Coffee Maker,Home,Northeast,C0136,65,Male,2,79.50,0.00,159.00
+IF-01461,2025-10-12,Cedar Desk Lamp,Home,Southwest,C0336,69,Female,2,42.00,0.00,84.00
+IF-01462,2025-10-21,Trailblazer Backpack,Outdoor,West,C0215,42,Female,2,64.95,0.05,123.41
+IF-01463,2025-11-06,BrewMate Coffee Maker,Home,Southwest,C0113,55,Female,1,79.50,0.10,84.43
+IF-01464,2025-08-09,BrewMate Coffee Maker,Home,Midwest,C0296,58,Female,2,79.50,0.00,159.00
+IF-01465,2025-08-26,Aurora Headphones,Electronics,Midwest,C0305,34,Female,1,89.99,0.15,76.49
+IF-01466,2025-06-16,BrewMate Coffee Maker,Home,Southwest,C0164,24,Male,2,79.50,0.10,143.10
+IF-01467,2025-11-12,Summit Water Bottle,Outdoor,Northeast,C0048,32,Female,1,24.00,0.00,28.32
+IF-01468,2025-07-29,Summit Water Bottle,Outdoor,West,C0220,66,Female,3,24.00,0.00,72.00
+IF-01469,2025-11-29,Aurora Headphones,Electronics,Northeast,C0221,36,Female,1,89.99,0.15,90.26
+IF-01470,2025-05-13,Cedar Desk Lamp,Home,Southwest,C0304,27,Female,1,42.00,0.00,42.00
+IF-01471,2025-04-29,Cedar Desk Lamp,Home,Northeast,C0189,30,Female,1,42.00,0.05,39.90
+IF-01472,2025-08-24,Pulse Smartwatch,Electronics,West,C0229,65,Female,1,149.99,0.00,149.99
+IF-01473,2025-02-13,Summit Water Bottle,Outdoor,Midwest,C0033,37,Male,1,24.00,0.15,20.40
+IF-01474,2025-04-02,BrewMate Coffee Maker,Home,West,C0035,53,Female,3,79.50,0.10,214.65
+IF-01475,2025-01-03,Summit Water Bottle,Outdoor,West,C0104,27,Male,1,24.00,0.00,24.00
+IF-01476,2025-10-17,Trailblazer Backpack,Outdoor,Southwest,C0398,24,Female,1,64.95,0.15,55.21
+IF-01477,2025-05-20,Cedar Desk Lamp,Home,Northeast,C0394,71,Male,4,42.00,0.00,168.00
+IF-01478,2025-07-28,Pulse Smartwatch,Electronics,Southwest,C0368,51,Male,3,149.99,0.05,427.47
+IF-01479,2025-03-07,BrewMate Coffee Maker,Home,Southwest,C0226,41,Female,3,79.50,0.05,226.57
+IF-01480,2025-04-17,BrewMate Coffee Maker,Home,Southwest,C0338,70,Male,2,79.50,0.00,159.00
+IF-01481,2025-10-20,Summit Water Bottle,Outdoor,Southwest,C0105,44,Male,3,24.00,0.00,72.00
+IF-01482,2025-11-02,Aurora Headphones,Electronics,Southeast,C0291,40,Male,1,89.99,0.05,100.88
+IF-01483,2025-03-01,Cedar Desk Lamp,Home,Southeast,C0223,38,Male,2,42.00,0.05,79.80
+IF-01484,2025-12-03,Summit Water Bottle,Outdoor,West,C0241,63,Male,4,24.00,0.10,101.95
+IF-01485,2025-01-09,Summit Water Bottle,Outdoor,Southwest,C0120,65,Female,4,24.00,0.00,96.00
+IF-01486,2025-08-25,Pulse Smartwatch,Electronics,Southwest,C0285,34,Female,2,149.99,0.10,269.98
+IF-01487,2025-01-05,BrewMate Coffee Maker,Home,West,C0281,25,Female,1,79.50,0.10,71.55
+IF-01488,2025-03-04,Cedar Desk Lamp,Home,Southwest,C0335,56,Female,1,42.00,0.10,37.80
+IF-01489,2025-12-08,Summit Water Bottle,Outdoor,West,C0044,68,Male,1,24.00,0.15,24.07
+IF-01490,2025-12-25,BrewMate Coffee Maker,Home,Midwest,C0054,18,Non-binary,1,79.50,0.15,79.74
+IF-01491,2025-02-01,Summit Water Bottle,Outdoor,Southeast,C0263,37,Male,1,24.00,0.00,24.00
+IF-01492,2025-01-02,Cedar Desk Lamp,Home,Midwest,C0028,75,Male,1,42.00,0.00,42.00
+IF-01493,2025-02-08,Trailblazer Backpack,Outdoor,Northeast,C0247,35,Female,1,64.95,0.00,64.95
+IF-01494,2025-04-22,Summit Water Bottle,Outdoor,Midwest,C0127,63,Female,2,24.00,0.05,45.60
+IF-01495,2025-04-17,Cedar Desk Lamp,Home,Southwest,C0329,70,Female,1,42.00,0.10,37.80
+IF-01496,2025-12-01,BrewMate Coffee Maker,Home,Southeast,C0139,52,Female,1,79.50,0.00,93.81
+IF-01497,2025-08-08,Pulse Smartwatch,Electronics,Southeast,C0104,37,Female,1,149.99,0.00,149.99
+IF-01498,2025-10-05,BrewMate Coffee Maker,Home,Midwest,C0377,27,Female,1,79.50,0.00,79.50
+IF-01499,2025-08-07,Pulse Smartwatch,Electronics,Midwest,C0181,59,Female,2,149.99,0.00,299.98
+IF-01500,2025-07-15,BrewMate Coffee Maker,Home,Midwest,C0088,56,Female,2,79.50,0.00,159.00
+IF-01501,2025-03-04,Pulse Smartwatch,Electronics,West,C0211,45,Female,2,149.99,0.00,299.98
+IF-01502,2025-01-22,Cedar Desk Lamp,Home,Southeast,C0137,38,Male,1,42.00,0.15,35.70
+IF-01503,2025-09-13,Trailblazer Backpack,Outdoor,West,C0261,72,Non-binary,2,64.95,0.10,116.91
+IF-01504,2025-02-10,Cedar Desk Lamp,Home,Southwest,C0297,24,Female,1,42.00,0.05,39.90
+IF-01505,2025-08-02,Pulse Smartwatch,Electronics,Northeast,C0254,23,Male,2,149.99,0.00,299.98
+IF-01506,2025-02-10,Pulse Smartwatch,Electronics,Southeast,C0305,57,Female,1,149.99,0.00,149.99
+IF-01507,2025-11-19,Cedar Desk Lamp,Home,Southwest,C0039,70,Female,1,42.00,0.10,44.60
+IF-01508,2025-09-14,Aurora Headphones,Electronics,Northeast,C0034,36,Male,1,89.99,0.10,80.99
+IF-01509,2025-12-22,Summit Water Bottle,Outdoor,Midwest,C0092,63,Male,1,24.00,0.10,25.49
+IF-01510,2025-03-09,Aurora Headphones,Electronics,Southeast,C0289,31,Female,4,89.99,0.00,359.96
+IF-01511,2025-02-05,BrewMate Coffee Maker,Home,Midwest,C0008,23,Female,1,79.50,0.00,79.50
+IF-01512,2025-05-29,Summit Water Bottle,Outdoor,Southeast,C0028,73,Male,1,24.00,0.00,24.00
+IF-01513,2025-07-28,Summit Water Bottle,Outdoor,Southeast,C0344,35,Male,1,24.00,0.05,22.80
+IF-01514,2025-06-03,Summit Water Bottle,Outdoor,Northeast,C0212,53,Non-binary,1,24.00,0.00,24.00
+IF-01515,2025-09-27,Pulse Smartwatch,Electronics,Northeast,C0308,52,Female,1,149.99,0.00,149.99
+IF-01516,2025-10-13,Pulse Smartwatch,Electronics,Midwest,C0260,50,Male,3,149.99,0.05,427.47
+IF-01517,2025-08-14,Aurora Headphones,Electronics,Northeast,C0088,57,Male,1,89.99,0.00,89.99
+IF-01518,2025-11-04,Cedar Desk Lamp,Home,Southeast,C0012,24,Male,1,42.00,0.05,47.08
+IF-01519,2025-12-28,Cedar Desk Lamp,Home,Southeast,C0340,74,Female,1,42.00,0.05,47.08
+IF-01520,2025-03-20,Cedar Desk Lamp,Home,Northeast,C0120,55,Female,1,42.00,0.15,35.70
+IF-01521,2025-03-12,Aurora Headphones,Electronics,Southeast,C0230,32,Female,1,89.99,0.05,85.49
+IF-01522,2025-04-20,Pulse Smartwatch,Electronics,Northeast,C0376,50,Female,1,149.99,0.00,149.99
+IF-01523,2025-05-08,Aurora Headphones,Electronics,Southwest,C0359,41,Female,1,89.99,0.05,85.49
+IF-01524,2025-08-19,Aurora Headphones,Electronics,Southwest,C0128,64,Male,2,89.99,0.05,170.98
+IF-01525,2025-05-30,Pulse Smartwatch,Electronics,West,C0311,56,Male,2,149.99,0.10,269.98
+IF-01526,2025-11-14,Summit Water Bottle,Outdoor,Southwest,C0023,74,Male,1,24.00,0.15,24.07
+IF-01527,2025-06-06,BrewMate Coffee Maker,Home,Southwest,C0349,48,Male,3,79.50,0.00,238.50
+IF-01528,2025-10-18,BrewMate Coffee Maker,Home,Midwest,C0277,44,Non-binary,2,79.50,0.00,159.00
+IF-01529,2025-08-29,Pulse Smartwatch,Electronics,Southwest,C0049,68,Male,1,149.99,0.05,142.49
+IF-01530,2025-12-10,Summit Water Bottle,Outdoor,Midwest,C0158,75,Male,1,24.00,0.00,28.32
+IF-01531,2025-08-10,Cedar Desk Lamp,Home,Northeast,C0161,40,Female,3,42.00,0.20,100.80
+IF-01532,2025-07-26,Pulse Smartwatch,Electronics,West,C0042,58,Female,1,149.99,0.05,142.49
+IF-01533,2025-05-24,Cedar Desk Lamp,Home,Southeast,C0181,43,Non-binary,1,42.00,0.20,33.60
+IF-01534,2025-08-25,Summit Water Bottle,Outdoor,Midwest,C0170,20,Female,3,24.00,0.20,57.60
+IF-01535,2025-10-06,Pulse Smartwatch,Electronics,Northeast,C0261,27,Female,1,149.99,0.10,134.99
+IF-01536,2025-10-16,Cedar Desk Lamp,Home,Northeast,C0366,72,Female,1,42.00,0.10,37.80
+IF-01537,2025-07-05,Summit Water Bottle,Outdoor,Southwest,C0165,28,Male,2,24.00,0.00,48.00
+IF-01538,2025-06-23,Summit Water Bottle,Outdoor,Midwest,C0216,57,Female,1,24.00,0.15,20.40
+IF-01539,2025-10-31,Summit Water Bottle,Outdoor,Southeast,C0307,58,Female,1,24.00,0.00,24.00
+IF-01540,2025-10-13,Cedar Desk Lamp,Home,West,C0113,66,Female,1,42.00,0.00,42.00
+IF-01541,2025-05-09,BrewMate Coffee Maker,Home,Southeast,C0223,72,Female,1,79.50,0.10,71.55
+IF-01542,2025-05-28,BrewMate Coffee Maker,Home,Northeast,C0115,71,Female,2,79.50,0.00,159.00
+IF-01543,2025-02-15,Summit Water Bottle,Outdoor,Northeast,C0220,37,Female,1,24.00,0.00,24.00
+IF-01544,2025-08-12,Aurora Headphones,Electronics,West,C0349,40,Male,1,89.99,0.00,89.99
+IF-01545,2025-09-05,Summit Water Bottle,Outdoor,Midwest,C0258,59,Female,1,24.00,0.10,21.60
+IF-01546,2025-01-12,BrewMate Coffee Maker,Home,Midwest,C0082,46,Male,1,79.50,0.20,63.60
+IF-01547,2025-07-04,Summit Water Bottle,Outdoor,Midwest,C0119,64,Male,4,24.00,0.05,91.20
+IF-01548,2025-12-29,Aurora Headphones,Electronics,Southeast,C0113,58,Male,1,89.99,0.10,95.57
+IF-01549,2025-06-06,Aurora Headphones,Electronics,Northeast,C0103,51,Male,1,89.99,0.00,89.99
+IF-01550,2025-01-20,Summit Water Bottle,Outdoor,Midwest,C0351,50,Male,1,24.00,0.05,22.80
+IF-01551,2025-02-13,Pulse Smartwatch,Electronics,Southeast,C0208,73,Female,1,149.99,0.00,149.99
+IF-01552,2025-09-21,Aurora Headphones,Electronics,Midwest,C0047,42,Female,1,89.99,0.00,89.99
+IF-01553,2025-11-29,Cedar Desk Lamp,Home,Northeast,C0118,55,Female,1,42.00,0.00,49.56
+IF-01554,2025-05-09,BrewMate Coffee Maker,Home,Southwest,C0224,72,Female,1,79.50,0.05,75.52
+IF-01555,2025-09-04,BrewMate Coffee Maker,Home,Southeast,C0074,44,Female,2,79.50,0.00,159.00
+IF-01556,2025-09-30,Summit Water Bottle,Outdoor,Southwest,C0254,62,Male,2,24.00,0.00,48.00
+IF-01557,2025-01-24,BrewMate Coffee Maker,Home,Southeast,C0341,66,Male,3,79.50,0.00,238.50
+IF-01558,2025-09-23,Pulse Smartwatch,Electronics,Midwest,C0215,56,Male,2,149.99,0.00,299.98
+IF-01559,2025-10-26,BrewMate Coffee Maker,Home,Northeast,C0315,25,Female,1,79.50,0.00,79.50
+IF-01560,2025-08-30,Aurora Headphones,Electronics,Midwest,C0152,38,Female,1,89.99,0.00,89.99
+IF-01561,2025-09-13,BrewMate Coffee Maker,Home,Midwest,C0384,52,Female,1,79.50,0.15,67.58
+IF-01562,2025-05-07,BrewMate Coffee Maker,Home,Northeast,C0394,71,Female,1,79.50,0.05,75.52
+IF-01563,2025-05-21,Aurora Headphones,Electronics,Midwest,C0353,43,Male,2,89.99,0.00,179.98
+IF-01564,2025-12-22,Aurora Headphones,Electronics,West,C0265,54,Female,1,89.99,0.00,106.19
+IF-01565,2025-08-19,Summit Water Bottle,Outdoor,Southwest,C0081,34,Female,1,24.00,0.00,24.00
+IF-01566,2025-03-09,BrewMate Coffee Maker,Home,Southeast,C0066,18,Male,1,79.50,0.00,79.50
+IF-01567,2025-08-30,Aurora Headphones,Electronics,Northeast,C0357,48,Male,3,89.99,0.15,229.47
+IF-01568,2025-07-06,Cedar Desk Lamp,Home,Southeast,C0201,37,Male,1,42.00,0.00,42.00
+IF-01569,2025-06-16,BrewMate Coffee Maker,Home,Midwest,C0369,37,Female,1,79.50,0.05,75.52
+IF-01570,2025-04-01,Trailblazer Backpack,Outdoor,Southeast,C0119,66,Female,1,64.95,0.00,64.95
+IF-01571,2025-11-28,Aurora Headphones,Electronics,West,C0062,47,Female,1,89.99,0.10,95.57
+IF-01572,2025-03-31,BrewMate Coffee Maker,Home,Midwest,C0307,60,Male,3,79.50,0.15,202.72
+IF-01573,2025-02-15,BrewMate Coffee Maker,Home,Midwest,C0338,30,Female,2,79.50,0.15,135.15
+IF-01574,2025-11-26,Cedar Desk Lamp,Home,Midwest,C0187,69,Female,1,42.00,0.00,49.56
+IF-01575,2025-04-25,Pulse Smartwatch,Electronics,Southeast,C0300,74,Male,2,149.99,0.00,299.98
+IF-01576,2025-12-12,Summit Water Bottle,Outdoor,Southwest,C0124,58,Male,1,24.00,0.05,26.90
+IF-01577,2025-05-01,Trailblazer Backpack,Outdoor,West,C0346,74,Male,1,64.95,0.10,58.46
+IF-01578,2025-04-20,Pulse Smartwatch,Electronics,Midwest,C0226,48,Female,1,149.99,0.00,149.99
+IF-01579,2025-06-07,Summit Water Bottle,Outdoor,Northeast,C0261,25,Female,2,24.00,0.05,45.60
+IF-01580,2025-08-28,Cedar Desk Lamp,Home,Northeast,C0123,44,Male,1,42.00,0.05,39.90
+IF-01581,2025-09-16,Trailblazer Backpack,Outdoor,West,C0355,39,Female,2,64.95,0.05,123.41
+IF-01582,2025-01-21,Cedar Desk Lamp,Home,Southeast,C0038,73,Female,1,42.00,0.00,42.00
+IF-01583,2025-09-22,BrewMate Coffee Maker,Home,West,C0299,32,Female,1,79.50,0.00,79.50
+IF-01584,2025-05-30,BrewMate Coffee Maker,Home,Southeast,C0139,40,Female,2,79.50,0.00,159.00
+IF-01585,2025-04-04,Cedar Desk Lamp,Home,Midwest,C0006,45,Female,2,42.00,0.05,79.80
+IF-01586,2025-12-17,Summit Water Bottle,Outdoor,Northeast,C0304,73,Female,2,24.00,0.00,56.64
+IF-01587,2025-06-12,Trailblazer Backpack,Outdoor,Midwest,C0168,49,Female,1,64.95,0.20,51.96
+IF-01588,2025-08-08,Summit Water Bottle,Outdoor,Southwest,C0342,70,Female,2,24.00,0.05,45.60
+IF-01589,2025-05-18,Cedar Desk Lamp,Home,Northeast,C0227,63,Female,1,42.00,0.05,39.90
+IF-01590,2025-12-23,BrewMate Coffee Maker,Home,Southwest,C0228,43,Non-binary,1,79.50,0.00,93.81
+IF-01591,2025-04-01,Aurora Headphones,Electronics,Southwest,C0268,28,Male,1,89.99,0.00,89.99
+IF-01592,2025-12-25,Trailblazer Backpack,Outdoor,Midwest,C0284,24,Male,1,64.95,0.05,72.81
+IF-01593,2025-10-28,Aurora Headphones,Electronics,Northeast,C0299,43,Male,1,89.99,0.00,89.99
+IF-01594,2025-12-21,Pulse Smartwatch,Electronics,Midwest,C0231,35,Female,3,149.99,0.00,530.96
+IF-01595,2025-10-26,Summit Water Bottle,Outdoor,Southeast,C0150,72,Female,1,24.00,0.00,24.00
+IF-01596,2025-07-25,Pulse Smartwatch,Electronics,Southwest,C0326,29,Male,1,149.99,0.15,127.49
+IF-01597,2025-02-25,BrewMate Coffee Maker,Home,Northeast,C0400,39,Male,3,79.50,0.00,238.50
+IF-01598,2025-08-06,Pulse Smartwatch,Electronics,Northeast,C0393,61,Female,1,149.99,0.00,149.99
+IF-01599,2025-09-18,Cedar Desk Lamp,Home,Southeast,C0270,28,Male,2,42.00,0.10,75.60
+IF-01600,2025-05-17,Cedar Desk Lamp,Home,Northeast,C0243,45,Male,1,42.00,0.00,42.00
+IF-01601,2025-03-22,Cedar Desk Lamp,Home,West,C0235,41,Female,1,42.00,0.05,39.90
+IF-01602,2025-09-02,Summit Water Bottle,Outdoor,Southwest,C0389,42,Male,2,24.00,0.10,43.20
+IF-01603,2025-05-11,Pulse Smartwatch,Electronics,Midwest,C0279,37,Female,2,149.99,0.05,284.98
+IF-01604,2025-02-04,Cedar Desk Lamp,Home,Midwest,C0178,29,Female,3,42.00,0.00,126.00
+IF-01605,2025-09-04,Summit Water Bottle,Outdoor,Southeast,C0357,41,Female,3,24.00,0.10,64.80
+IF-01606,2025-05-16,Trailblazer Backpack,Outdoor,Southwest,C0112,54,Non-binary,1,64.95,0.00,64.95
+IF-01607,2025-06-13,Trailblazer Backpack,Outdoor,Southwest,C0290,74,Female,1,64.95,0.15,55.21
+IF-01608,2025-08-26,Cedar Desk Lamp,Home,West,C0140,74,Male,1,42.00,0.00,42.00
+IF-01609,2025-06-28,Aurora Headphones,Electronics,Southeast,C0142,29,Female,1,89.99,0.00,89.99
+IF-01610,2025-12-26,Cedar Desk Lamp,Home,West,C0249,25,Male,1,42.00,0.00,49.56
+IF-01611,2025-06-24,BrewMate Coffee Maker,Home,West,C0185,24,Male,1,79.50,0.00,79.50
+IF-01612,2025-06-21,Trailblazer Backpack,Outdoor,Northeast,C0265,37,Male,1,64.95,0.05,61.70
+IF-01613,2025-02-01,BrewMate Coffee Maker,Home,West,C0163,60,Female,1,79.50,0.00,79.50
+IF-01614,2025-12-22,Summit Water Bottle,Outdoor,Southeast,C0384,55,Female,1,24.00,0.00,28.32
+IF-01615,2025-02-06,Pulse Smartwatch,Electronics,Midwest,C0353,55,Female,1,149.99,0.10,134.99
+IF-01616,2025-08-21,Pulse Smartwatch,Electronics,Southwest,C0275,41,Non-binary,1,149.99,0.00,149.99
+IF-01617,2025-09-10,Trailblazer Backpack,Outdoor,West,C0321,49,Female,1,64.95,0.05,61.70
+IF-01618,2025-03-26,Pulse Smartwatch,Electronics,Southwest,C0202,71,Female,2,149.99,0.10,269.98
+IF-01619,2025-05-01,Pulse Smartwatch,Electronics,Midwest,C0065,58,Female,2,149.99,0.00,299.98
+IF-01620,2025-11-25,Aurora Headphones,Electronics,Northeast,C0231,44,Female,1,89.99,0.05,100.88
+IF-01621,2025-06-03,Summit Water Bottle,Outdoor,Midwest,C0009,45,Female,1,24.00,0.10,21.60
+IF-01622,2025-05-16,Pulse Smartwatch,Electronics,Southwest,C0147,68,Female,1,149.99,0.15,127.49
+IF-01623,2025-07-29,Summit Water Bottle,Outdoor,Midwest,C0311,62,Female,1,24.00,0.00,24.00
+IF-01624,2025-12-31,Cedar Desk Lamp,Home,Northeast,C0061,24,Non-binary,1,42.00,0.10,44.60
+IF-01625,2025-03-04,BrewMate Coffee Maker,Home,Northeast,C0317,58,Male,2,79.50,0.05,151.05
+IF-01626,2025-10-31,Cedar Desk Lamp,Home,West,C0333,52,Male,1,42.00,0.00,42.00
+IF-01627,2025-01-18,Summit Water Bottle,Outdoor,Southeast,C0189,54,Female,2,24.00,0.05,45.60
+IF-01628,2025-02-12,Summit Water Bottle,Outdoor,West,C0281,56,Female,1,24.00,0.15,20.40
+IF-01629,2025-01-24,BrewMate Coffee Maker,Home,Northeast,C0377,46,Male,1,79.50,0.10,71.55
+IF-01630,2025-12-07,Trailblazer Backpack,Outdoor,Southeast,C0311,35,Female,3,64.95,0.15,195.43
+IF-01631,2025-04-09,BrewMate Coffee Maker,Home,Midwest,C0379,26,Male,1,79.50,0.00,79.50
+IF-01632,2025-07-11,BrewMate Coffee Maker,Home,Southeast,C0339,36,Male,1,79.50,0.00,79.50
+IF-01633,2025-10-04,Summit Water Bottle,Outdoor,Midwest,C0375,19,Female,1,24.00,0.00,24.00
+IF-01634,2025-07-25,Trailblazer Backpack,Outdoor,Southwest,C0342,36,Male,2,64.95,0.10,116.91
+IF-01635,2025-02-22,Cedar Desk Lamp,Home,Southeast,C0157,56,Male,1,42.00,0.00,42.00
+IF-01636,2025-03-30,Pulse Smartwatch,Electronics,West,C0033,39,Male,2,149.99,0.15,254.98
+IF-01637,2025-04-30,Cedar Desk Lamp,Home,Southeast,C0216,32,Male,2,42.00,0.00,84.00
+IF-01638,2025-09-24,Aurora Headphones,Electronics,Northeast,C0237,33,Male,2,89.99,0.15,152.98
+IF-01639,2025-05-28,Cedar Desk Lamp,Home,Southeast,C0040,36,Female,1,42.00,0.00,42.00
+IF-01640,2025-01-17,Pulse Smartwatch,Electronics,Midwest,C0158,36,Male,1,149.99,0.05,142.49
+IF-01641,2025-08-15,BrewMate Coffee Maker,Home,Southeast,C0335,39,Female,1,79.50,0.00,79.50
+IF-01642,2025-10-31,BrewMate Coffee Maker,Home,Southeast,C0006,52,Male,2,79.50,0.00,159.00
+IF-01643,2025-10-05,Cedar Desk Lamp,Home,Northeast,C0283,69,Male,1,42.00,0.20,33.60
+IF-01644,2025-08-12,Pulse Smartwatch,Electronics,West,C0222,64,Female,2,149.99,0.00,299.98
+IF-01645,2025-08-31,Trailblazer Backpack,Outdoor,Northeast,C0169,60,Female,2,64.95,0.05,123.41
+IF-01646,2025-07-16,Pulse Smartwatch,Electronics,Midwest,C0087,72,Female,1,149.99,0.15,127.49
+IF-01647,2025-01-22,Cedar Desk Lamp,Home,Northeast,C0203,40,Male,2,42.00,0.10,75.60
+IF-01648,2025-02-12,Cedar Desk Lamp,Home,Northeast,C0164,54,Female,1,42.00,0.00,42.00
+IF-01649,2025-02-04,Trailblazer Backpack,Outdoor,Southeast,C0110,21,Female,1,64.95,0.00,64.95
+IF-01650,2025-11-05,Pulse Smartwatch,Electronics,Southwest,C0252,24,Female,1,149.99,0.00,176.99
+IF-01651,2025-06-12,Summit Water Bottle,Outdoor,Northeast,C0179,53,Female,1,24.00,0.00,24.00
+IF-01652,2025-05-05,BrewMate Coffee Maker,Home,West,C0219,55,Male,1,79.50,0.05,75.52
+IF-01653,2025-06-26,Cedar Desk Lamp,Home,Midwest,C0352,28,Non-binary,1,42.00,0.00,42.00
+IF-01654,2025-08-15,Trailblazer Backpack,Outdoor,Northeast,C0217,70,Male,2,64.95,0.00,129.90
+IF-01655,2025-12-07,BrewMate Coffee Maker,Home,Southwest,C0105,52,Female,1,79.50,0.00,93.81
+IF-01656,2025-10-27,Aurora Headphones,Electronics,Southeast,C0187,30,Female,1,89.99,0.10,80.99
+IF-01657,2025-03-24,Aurora Headphones,Electronics,Southeast,C0299,19,Female,1,89.99,0.20,71.99
+IF-01658,2025-04-15,Cedar Desk Lamp,Home,Southwest,C0221,53,Male,3,42.00,0.00,126.00
+IF-01659,2025-03-30,Pulse Smartwatch,Electronics,Southwest,C0234,54,Male,1,149.99,0.00,149.99
+IF-01660,2025-05-04,BrewMate Coffee Maker,Home,Southeast,C0385,32,Male,1,79.50,0.05,75.52
+IF-01661,2025-11-09,Summit Water Bottle,Outdoor,Northeast,C0156,29,Female,1,24.00,0.00,28.32
+IF-01662,2025-06-26,Summit Water Bottle,Outdoor,Southwest,C0226,28,Female,1,24.00,0.05,22.80
+IF-01663,2025-02-08,BrewMate Coffee Maker,Home,Northeast,C0314,45,Female,1,79.50,0.10,71.55
+IF-01664,2025-09-14,Aurora Headphones,Electronics,West,C0194,27,Female,2,89.99,0.00,179.98
+IF-01665,2025-09-02,Summit Water Bottle,Outdoor,Southeast,C0183,52,Female,2,24.00,0.05,45.60
+IF-01666,2025-12-11,Cedar Desk Lamp,Home,Southeast,C0102,65,Male,1,42.00,0.15,42.13
+IF-01667,2025-02-22,BrewMate Coffee Maker,Home,Southwest,C0331,22,Female,2,79.50,0.15,135.15
+IF-01668,2025-07-19,BrewMate Coffee Maker,Home,Southeast,C0092,43,Female,2,79.50,0.10,143.10
+IF-01669,2025-11-06,Cedar Desk Lamp,Home,Southwest,C0170,72,Female,2,42.00,0.00,99.12
+IF-01670,2025-04-17,BrewMate Coffee Maker,Home,Midwest,C0388,29,Female,2,79.50,0.00,159.00
+IF-01671,2025-08-03,Summit Water Bottle,Outdoor,Southwest,C0008,46,Male,1,24.00,0.00,24.00
+IF-01672,2025-07-22,Cedar Desk Lamp,Home,Southeast,C0304,51,Non-binary,1,42.00,0.00,42.00
+IF-01673,2025-07-31,Aurora Headphones,Electronics,Midwest,C0147,31,Non-binary,1,89.99,0.00,89.99
+IF-01674,2025-10-10,Pulse Smartwatch,Electronics,West,C0368,37,Male,1,149.99,0.00,149.99
+IF-01675,2025-12-20,Pulse Smartwatch,Electronics,West,C0043,24,Female,2,149.99,0.15,300.88
+IF-01676,2025-07-21,Summit Water Bottle,Outdoor,West,C0131,38,Female,1,24.00,0.20,19.20
+IF-01677,2025-10-09,Pulse Smartwatch,Electronics,Southeast,C0392,63,Female,1,149.99,0.00,149.99
+IF-01678,2025-10-21,Aurora Headphones,Electronics,Southwest,C0355,28,Male,1,89.99,0.00,89.99
+IF-01679,2025-01-18,Trailblazer Backpack,Outdoor,Southeast,C0266,55,Male,2,64.95,0.00,129.90
+IF-01680,2025-09-11,BrewMate Coffee Maker,Home,Southwest,C0079,51,Female,1,79.50,0.00,79.50
+IF-01681,2025-08-02,Pulse Smartwatch,Electronics,West,C0099,67,Female,2,149.99,0.00,299.98
+IF-01682,2025-01-12,Cedar Desk Lamp,Home,Southwest,C0151,28,Male,3,42.00,0.00,126.00
+IF-01683,2025-03-18,BrewMate Coffee Maker,Home,Northeast,C0357,63,Male,1,79.50,0.05,75.52
+IF-01684,2025-11-27,Cedar Desk Lamp,Home,Southwest,C0068,44,Female,1,42.00,0.00,49.56
+IF-01685,2025-09-17,Summit Water Bottle,Outdoor,Midwest,C0338,24,Female,4,24.00,0.00,96.00
+IF-01686,2025-07-16,Aurora Headphones,Electronics,West,C0348,60,Non-binary,2,89.99,0.20,143.98
+IF-01687,2025-10-05,Aurora Headphones,Electronics,Northeast,C0138,49,Female,2,89.99,0.00,179.98
+IF-01688,2025-06-13,Aurora Headphones,Electronics,West,C0205,43,Female,1,89.99,0.15,76.49
+IF-01689,2025-08-05,Cedar Desk Lamp,Home,Northeast,C0123,65,Female,1,42.00,0.05,39.90
+IF-01690,2025-03-20,Cedar Desk Lamp,Home,Northeast,C0264,64,Female,3,42.00,0.05,119.70
+IF-01691,2025-03-27,Cedar Desk Lamp,Home,Northeast,C0213,19,Male,1,42.00,0.05,39.90
+IF-01692,2025-01-27,Summit Water Bottle,Outdoor,Midwest,C0016,39,Male,1,24.00,0.00,24.00
+IF-01693,2025-05-20,Trailblazer Backpack,Outdoor,Midwest,C0179,29,Female,1,64.95,0.00,64.95
+IF-01694,2025-03-05,BrewMate Coffee Maker,Home,Midwest,C0243,31,Male,2,79.50,0.00,159.00
+IF-01695,2025-10-26,Aurora Headphones,Electronics,West,C0272,59,Male,2,89.99,0.00,179.98
+IF-01696,2025-01-28,Summit Water Bottle,Outdoor,West,C0355,62,Male,1,24.00,0.10,21.60
+IF-01697,2025-10-28,BrewMate Coffee Maker,Home,West,C0353,72,Female,1,79.50,0.00,79.50
+IF-01698,2025-12-07,Cedar Desk Lamp,Home,Southeast,C0146,18,Male,2,42.00,0.00,99.12
+IF-01699,2025-07-22,BrewMate Coffee Maker,Home,Northeast,C0364,59,Female,1,79.50,0.05,75.52
+IF-01700,2025-09-23,Trailblazer Backpack,Outdoor,Northeast,C0184,71,Male,1,64.95,0.00,64.95
+IF-01701,2025-03-06,Cedar Desk Lamp,Home,West,C0080,38,Female,2,42.00,0.10,75.60
+IF-01702,2025-02-27,Summit Water Bottle,Outdoor,Southwest,C0365,35,Male,3,24.00,0.00,72.00
+IF-01703,2025-09-07,Summit Water Bottle,Outdoor,Southeast,C0070,72,Male,1,24.00,0.00,24.00
+IF-01704,2025-11-08,Pulse Smartwatch,Electronics,West,C0119,48,Male,2,149.99,0.20,283.18
+IF-01705,2025-01-15,Trailblazer Backpack,Outdoor,Northeast,C0219,20,Female,3,64.95,0.00,194.85
+IF-01706,2025-06-28,Summit Water Bottle,Outdoor,Midwest,C0302,24,Female,1,24.00,0.10,21.60
+IF-01707,2025-07-26,BrewMate Coffee Maker,Home,Northeast,C0308,51,Male,1,79.50,0.00,79.50
+IF-01708,2025-07-13,Trailblazer Backpack,Outdoor,Northeast,C0089,44,Female,2,64.95,0.00,129.90
+IF-01709,2025-10-19,BrewMate Coffee Maker,Home,West,C0117,22,Male,1,79.50,0.00,79.50
+IF-01710,2025-10-04,BrewMate Coffee Maker,Home,West,C0234,44,Female,1,79.50,0.05,75.52
+IF-01711,2025-06-02,Summit Water Bottle,Outdoor,Southeast,C0163,60,Male,2,24.00,0.05,45.60
+IF-01712,2025-07-27,Pulse Smartwatch,Electronics,West,C0343,23,Non-binary,1,149.99,0.05,142.49
+IF-01713,2025-11-08,Cedar Desk Lamp,Home,Midwest,C0094,41,Male,1,42.00,0.05,47.08
+IF-01714,2025-06-14,Cedar Desk Lamp,Home,West,C0005,28,Male,1,42.00,0.00,42.00
+IF-01715,2025-05-09,Pulse Smartwatch,Electronics,Northeast,C0369,42,Male,4,149.99,0.10,539.96
+IF-01716,2025-05-05,Pulse Smartwatch,Electronics,Southeast,C0298,35,Female,1,149.99,0.00,149.99
+IF-01717,2025-03-01,Aurora Headphones,Electronics,Northeast,C0064,41,Female,1,89.99,0.00,89.99
+IF-01718,2025-05-06,Trailblazer Backpack,Outdoor,Southwest,C0120,49,Male,1,64.95,0.00,64.95
+IF-01719,2025-12-19,BrewMate Coffee Maker,Home,Southwest,C0074,69,Male,1,79.50,0.15,79.74
+IF-01720,2025-07-01,Trailblazer Backpack,Outdoor,Southwest,C0089,57,Male,1,64.95,0.00,64.95
+IF-01721,2025-05-18,Pulse Smartwatch,Electronics,Midwest,C0009,33,Female,1,149.99,0.00,149.99
+IF-01722,2025-01-19,BrewMate Coffee Maker,Home,West,C0324,57,Female,3,79.50,0.00,238.50
+IF-01723,2025-12-21,Summit Water Bottle,Outdoor,West,C0065,72,Male,1,24.00,0.00,28.32
+IF-01724,2025-03-05,Summit Water Bottle,Outdoor,Southeast,C0400,24,Female,1,24.00,0.00,24.00
+IF-01725,2025-05-29,BrewMate Coffee Maker,Home,Southeast,C0289,56,Female,2,79.50,0.05,151.05
+IF-01726,2025-12-20,Summit Water Bottle,Outdoor,Southwest,C0363,72,Male,1,24.00,0.00,28.32
+IF-01727,2025-11-24,BrewMate Coffee Maker,Home,Southeast,C0359,42,Male,1,79.50,0.00,93.81
+IF-01728,2025-06-25,BrewMate Coffee Maker,Home,Northeast,C0251,45,Female,1,79.50,0.20,63.60
+IF-01729,2025-09-05,BrewMate Coffee Maker,Home,Southeast,C0160,20,Male,1,79.50,0.00,79.50
+IF-01730,2025-01-13,BrewMate Coffee Maker,Home,Southeast,C0292,23,Male,1,79.50,0.00,79.50
+IF-01731,2025-06-12,Trailblazer Backpack,Outdoor,West,C0262,40,Female,4,64.95,0.10,233.82
+IF-01732,2025-07-18,Trailblazer Backpack,Outdoor,Northeast,C0394,39,Male,1,64.95,0.00,64.95
+IF-01733,2025-11-21,Trailblazer Backpack,Outdoor,Northeast,C0272,50,Female,2,64.95,0.05,145.62
+IF-01734,2025-04-07,Pulse Smartwatch,Electronics,Southeast,C0331,35,Female,1,149.99,0.15,127.49
+IF-01735,2025-08-30,Trailblazer Backpack,Outdoor,Midwest,C0026,58,Female,3,64.95,0.00,194.85
+IF-01736,2025-09-05,Aurora Headphones,Electronics,Southeast,C0397,44,Female,1,89.99,0.00,89.99
+IF-01737,2025-08-22,Cedar Desk Lamp,Home,Southeast,C0279,59,Female,1,42.00,0.00,42.00
+IF-01738,2025-10-22,Aurora Headphones,Electronics,Midwest,C0268,21,Non-binary,1,89.99,0.00,89.99
+IF-01739,2025-04-27,Aurora Headphones,Electronics,Midwest,C0268,47,Male,1,89.99,0.00,89.99
+IF-01740,2025-02-27,Summit Water Bottle,Outdoor,Southeast,C0042,39,Female,1,24.00,0.15,20.40
+IF-01741,2025-06-08,Aurora Headphones,Electronics,Northeast,C0283,30,Female,2,89.99,0.00,179.98
+IF-01742,2025-08-17,Aurora Headphones,Electronics,Southeast,C0298,68,Female,4,89.99,0.00,359.96
+IF-01743,2025-10-24,Summit Water Bottle,Outdoor,Northeast,C0136,49,Female,3,24.00,0.05,68.40
+IF-01744,2025-04-05,Pulse Smartwatch,Electronics,Northeast,C0336,24,Non-binary,1,149.99,0.00,149.99
+IF-01745,2025-08-02,Cedar Desk Lamp,Home,Northeast,C0302,74,Female,2,42.00,0.10,75.60
+IF-01746,2025-03-13,BrewMate Coffee Maker,Home,West,C0144,28,Male,1,79.50,0.00,79.50
+IF-01747,2025-06-07,Pulse Smartwatch,Electronics,Southeast,C0069,36,Female,1,149.99,0.00,149.99
+IF-01748,2025-03-30,BrewMate Coffee Maker,Home,Southwest,C0293,61,Female,1,79.50,0.00,79.50
+IF-01749,2025-02-02,Aurora Headphones,Electronics,Northeast,C0328,62,Female,1,89.99,0.00,89.99
+IF-01750,2025-04-01,Summit Water Bottle,Outdoor,Northeast,C0351,61,Male,3,24.00,0.10,64.80
+IF-01751,2025-02-13,Summit Water Bottle,Outdoor,Northeast,C0369,57,Male,1,24.00,0.00,24.00
+IF-01752,2025-10-22,Aurora Headphones,Electronics,Northeast,C0127,37,Male,1,89.99,0.05,85.49
+IF-01753,2025-01-26,Aurora Headphones,Electronics,Northeast,C0202,32,Male,1,89.99,0.05,85.49
+IF-01754,2025-08-12,Cedar Desk Lamp,Home,Southeast,C0002,30,Male,2,42.00,0.05,79.80
+IF-01755,2025-10-29,Pulse Smartwatch,Electronics,Midwest,C0394,64,Female,1,149.99,0.00,149.99
+IF-01756,2025-07-01,Trailblazer Backpack,Outdoor,Midwest,C0299,44,Male,1,64.95,0.10,58.46
+IF-01757,2025-10-01,Aurora Headphones,Electronics,Southeast,C0231,40,Female,1,89.99,0.00,89.99
+IF-01758,2025-03-23,Summit Water Bottle,Outdoor,West,C0046,24,Male,1,24.00,0.00,24.00
+IF-01759,2025-01-22,Trailblazer Backpack,Outdoor,Midwest,C0165,36,Non-binary,1,64.95,0.00,64.95
+IF-01760,2025-04-08,Aurora Headphones,Electronics,Midwest,C0385,74,Female,2,89.99,0.00,179.98
+IF-01761,2025-12-26,Cedar Desk Lamp,Home,West,C0150,40,Female,1,42.00,0.10,44.60
+IF-01762,2025-08-20,Pulse Smartwatch,Electronics,Northeast,C0031,26,Female,1,149.99,0.00,149.99
+IF-01763,2025-11-22,Pulse Smartwatch,Electronics,West,C0155,61,Male,2,149.99,0.05,336.28
+IF-01764,2025-02-05,Cedar Desk Lamp,Home,West,C0346,64,Male,1,42.00,0.00,42.00
+IF-01765,2025-12-18,Pulse Smartwatch,Electronics,Southwest,C0058,28,Female,1,149.99,0.00,176.99
+IF-01766,2025-01-20,Cedar Desk Lamp,Home,Southeast,C0387,35,Female,2,42.00,0.15,71.40
+IF-01767,2025-03-08,Pulse Smartwatch,Electronics,Midwest,C0081,65,Female,1,149.99,0.00,149.99
+IF-01768,2025-08-10,Cedar Desk Lamp,Home,Midwest,C0133,48,Male,1,42.00,0.00,42.00
+IF-01769,2025-07-14,Aurora Headphones,Electronics,West,C0243,64,Female,1,89.99,0.15,76.49
+IF-01770,2025-04-27,BrewMate Coffee Maker,Home,Southeast,C0049,64,Male,1,79.50,0.10,71.55
+IF-01771,2025-12-15,Pulse Smartwatch,Electronics,Southwest,C0377,63,Male,1,149.99,0.00,176.99
+IF-01772,2025-12-03,Pulse Smartwatch,Electronics,Southwest,C0038,25,Female,3,149.99,0.00,530.96
+IF-01773,2025-11-13,Aurora Headphones,Electronics,Northeast,C0169,31,Male,1,89.99,0.00,106.19
+IF-01774,2025-03-12,Cedar Desk Lamp,Home,Southwest,C0341,64,Female,1,42.00,0.15,35.70
+IF-01775,2025-02-11,Summit Water Bottle,Outdoor,West,C0379,24,Female,2,24.00,0.00,48.00
+IF-01776,2025-02-08,Summit Water Bottle,Outdoor,Northeast,C0126,47,Female,1,24.00,0.05,22.80
+IF-01777,2025-11-08,Aurora Headphones,Electronics,Southwest,C0343,23,Male,1,89.99,0.00,106.19
+IF-01778,2025-06-04,BrewMate Coffee Maker,Home,Southeast,C0068,55,Male,3,79.50,0.00,238.50
+IF-01779,2025-12-29,Trailblazer Backpack,Outdoor,Southeast,C0054,74,Female,1,64.95,0.00,76.64
+IF-01780,2025-06-12,Cedar Desk Lamp,Home,Southeast,C0057,55,Male,1,42.00,0.00,42.00
+IF-01781,2025-10-07,Aurora Headphones,Electronics,Northeast,C0324,21,Female,1,89.99,0.10,80.99
+IF-01782,2025-06-30,Aurora Headphones,Electronics,Southwest,C0222,49,Female,4,89.99,0.00,359.96
+IF-01783,2025-12-06,Pulse Smartwatch,Electronics,West,C0244,50,Male,1,149.99,0.15,150.44
+IF-01784,2025-03-12,BrewMate Coffee Maker,Home,West,C0192,65,Female,1,79.50,0.15,67.58
+IF-01785,2025-11-13,Aurora Headphones,Electronics,Northeast,C0180,68,Male,3,89.99,0.05,302.64
+IF-01786,2025-10-01,Aurora Headphones,Electronics,Northeast,C0152,51,Male,3,89.99,0.05,256.47
+IF-01787,2025-06-21,Summit Water Bottle,Outdoor,Southeast,C0336,20,Non-binary,2,24.00,0.00,48.00
+IF-01788,2025-12-04,Cedar Desk Lamp,Home,Midwest,C0123,70,Female,1,42.00,0.05,47.08
+IF-01789,2025-01-08,Aurora Headphones,Electronics,Midwest,C0025,69,Female,2,89.99,0.05,170.98
+IF-01790,2025-03-01,Pulse Smartwatch,Electronics,West,C0072,35,Female,1,149.99,0.00,149.99
+IF-01791,2025-09-08,Trailblazer Backpack,Outdoor,Southwest,C0037,41,Female,3,64.95,0.10,175.37
+IF-01792,2025-12-27,Pulse Smartwatch,Electronics,Southwest,C0001,29,Male,1,149.99,0.00,176.99
+IF-01793,2025-04-07,Cedar Desk Lamp,Home,Northeast,C0151,27,Male,1,42.00,0.05,39.90
+IF-01794,2025-08-13,Aurora Headphones,Electronics,Northeast,C0120,53,Female,1,89.99,0.05,85.49
+IF-01795,2025-09-08,Summit Water Bottle,Outdoor,West,C0089,68,Female,1,24.00,0.05,22.80
+IF-01796,2025-12-28,Aurora Headphones,Electronics,Midwest,C0027,36,Female,1,89.99,0.00,106.19
+IF-01797,2025-05-11,Trailblazer Backpack,Outdoor,West,C0333,48,Male,1,64.95,0.00,64.95
+IF-01798,2025-06-09,Aurora Headphones,Electronics,Southeast,C0166,22,Male,1,89.99,0.05,85.49
+IF-01799,2025-09-11,Trailblazer Backpack,Outdoor,Southwest,C0214,62,Male,2,64.95,0.05,123.41
+IF-01800,2025-11-08,Summit Water Bottle,Outdoor,Northeast,C0021,47,Female,1,24.00,0.15,24.07

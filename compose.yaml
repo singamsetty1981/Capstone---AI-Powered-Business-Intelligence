@@ -1,0 +1,29 @@
+services:
+  api:
+    image: insightforge:local
+    build: .
+    env_file:
+      - .env
+    ports:
+      - "127.0.0.1:8001:8000"
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+
+  web:
+    image: insightforge:local
+    command: ["streamlit", "run", "app.py", "--server.address=0.0.0.0", "--server.port=8501"]
+    environment:
+      INSIGHTFORGE_API_URL: http://api:8000
+    ports:
+      - "127.0.0.1:8502:8501"
+    depends_on:
+      api:
+        condition: service_healthy
